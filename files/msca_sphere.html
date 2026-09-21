@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SPHERE is Michael Pons' Marie Skłodowska-Curie Postdoctoral Fellowship project at Roma Tre University, exploring how surface processes influence plate tectonic regimes on Earth.">
+  <meta property="og:title" content="MSCA SPHERE | Michael Pons">
+  <meta property="og:description" content="Surface Processes driving sHifts in platE tectonic Regimes on Earth.">
+  <meta property="og:type" content="website">
+  <title>MSCA SPHERE | Michael Pons</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #050a14;
+      --surface: rgba(10, 22, 40, 0.88);
+      --line: rgba(151, 195, 255, 0.2);
+      --text: #f5f8fc;
+      --muted: #b5c2d4;
+      --accent: #79c8ff;
+      --warm: #ff806a;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(circle at 78% 18%, rgba(44, 106, 164, 0.2), transparent 32rem),
+        radial-gradient(circle at 12% 78%, rgba(207, 80, 58, 0.12), transparent 28rem),
+        var(--background);
+      color: var(--text);
+    }
+
+    a { color: inherit; }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.25rem 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+    }
+
+    .home-link {
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .home-link:hover,
+    .home-link:focus-visible {
+      border-color: var(--accent);
+      color: var(--text);
+    }
+
+    main {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: clamp(3rem, 8vw, 7rem) 0 5rem;
+    }
+
+    .hero {
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(3rem, 9vw, 7rem);
+      line-height: 0.92;
+      letter-spacing: -0.05em;
+    }
+
+    .expanded-title {
+      max-width: 760px;
+      margin: 1.35rem 0 0;
+      color: var(--muted);
+      font-size: clamp(1.15rem, 2.4vw, 1.65rem);
+      line-height: 1.45;
+    }
+
+    .intro {
+      max-width: 720px;
+      margin: 2rem 0 0;
+      font-size: clamp(1rem, 1.7vw, 1.2rem);
+      line-height: 1.75;
+    }
+
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      margin-top: clamp(3rem, 7vw, 6rem);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: var(--line);
+    }
+
+    .detail {
+      min-height: 9rem;
+      padding: 1.35rem;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+    }
+
+    .detail h2 {
+      margin: 0 0 0.65rem;
+      color: var(--accent);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .detail p {
+      margin: 0;
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .overview {
+      max-width: 780px;
+      margin-top: clamp(3rem, 7vw, 6rem);
+      padding: clamp(1.5rem, 4vw, 2.5rem);
+      border-left: 3px solid var(--warm);
+      background: rgba(5, 12, 24, 0.78);
+      backdrop-filter: blur(16px);
+    }
+
+    .overview h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+    }
+
+    .overview p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    footer {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1.5rem 0 2.5rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 720px) {
+      .details { grid-template-columns: 1fr; }
+      .detail { min-height: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html">Dr. Michael Pons</a>
+    <a class="home-link" href="../index.html">← Main website</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="project-title">
+      <p class="eyebrow">Marie Skłodowska-Curie Postdoctoral Fellowship</p>
+      <h1 id="project-title">SPHERE</h1>
+      <p class="expanded-title">Surface Processes driving sHifts in platE tectonic Regimes on Earth</p>
+      <p class="intro">
+        SPHERE investigates how climate-driven erosion and sedimentation interact with subduction,
+        mantle convection, and the long-term evolution of plate tectonic regimes.
+      </p>
+    </section>
+
+    <section class="details" aria-label="Project details">
+      <article class="detail">
+        <h2>Researcher</h2>
+        <p>Dr. Michael Pons</p>
+      </article>
+      <article class="detail">
+        <h2>Host institution</h2>
+        <p>Roma Tre University<br>Laboratory of Experimental Tectonics</p>
+      </article>
+      <article class="detail">
+        <h2>Approach</h2>
+        <p>Coupled ASPECT–FastScape numerical models</p>
+      </article>
+    </section>
+
+    <section class="overview">
+      <h2>Connecting the surface and deep Earth</h2>
+      <p>
+        The project examines how erosion–sedimentation feedbacks can influence subduction dynamics,
+        mantle circulation, and the supercontinent cycle. SPHERE combines numerical geodynamic modelling
+        with the experimental tectonics environment at Roma Tre and collaborations with Colorado State
+        University, GFZ Potsdam, and the University of Milano-Bicocca.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    SPHERE project website · Initial project information · Further content will be added as the project develops.
+  </footer>
+</body>
+</html>
