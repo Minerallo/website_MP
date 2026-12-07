@@ -1,0 +1,7 @@
+{
+  "sourceProject": "SPHERE_website",
+  "sourceEntry": "standalone-games/main.tsx",
+  "rebuild": "node scripts/export-outreach-games.mjs <website_MP/public/games>",
+  "base": "/website_MP/games/",
+  "exportedAt": "2026-12-07T14:12:40.962Z"
+}
