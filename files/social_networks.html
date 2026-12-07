@@ -20,7 +20,7 @@
     .banner {
       position: relative;
       text-align: center;
-      background: url('img/background_fire_ice.png') no-repeat center center/cover;
+      background: url('/website_MP/img/background_fire_ice.png') no-repeat center center/cover;
       padding: 100px 20px 80px 20px;
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
     }
@@ -111,16 +111,6 @@
       transform: translateY(-2px);
     }
 
-    /* === Twitter Embed === */
-    .twitter-timeline {
-      margin-top: 30px;
-      border-radius: 10px;
-      overflow: hidden;
-      background-color: #ffffff;
-      border: 1px solid #ddd;
-      padding: 5px;
-    }
-
     /* === Responsive === */
     @media (max-width: 700px) {
       .social-networks-content {
@@ -157,13 +147,11 @@
       <a href="https://www.facebook.com/michaelpons.geo" target="_blank">📘 Facebook</a>
     </div>
 
-    <h3>Latest Tweets</h3>
-    <center>
-      <a class="twitter-timeline" data-height="500" data-theme="light" href="https://twitter.com/MichaPons">
-        Tweets by @MichaPons
-      </a>
-      <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-    </center>
+    <section id="linkedin-updates" aria-labelledby="linkedin-updates-title">
+      <h3 id="linkedin-updates-title">Research updates on LinkedIn</h3>
+      <p>I share research news, publications, upcoming sessions and teaching activities on LinkedIn.</p>
+      <div class="social-links"><a href="https://www.linkedin.com/in/michael-pons/recent-activity/all/" target="_blank" rel="noopener noreferrer">View my latest LinkedIn posts →</a></div>
+    </section>
 
   </div>
 </body>
