@@ -1,6 +1,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<h2 class="news-title-main">News & Highlights</h2>
+<main class="news-page">
+<header class="news-banner"><h1>News &amp; Highlights</h1><p>Research · Talks · Community</p></header>
 
 <div class="news-container">
 <div class="news-frame" id="egu27-sessions"><h3>December 2026 — Leading and co-organising three EGU27 sessions</h3><div class="news-summary"><p>I am helping shape three sessions at the <strong>EGU General Assembly 2027, in Vienna and online, 4–9 April 2027</strong>: leading subduction dynamics, co-leading geoscientific visualization, and co-convening surface fingerprints of deep Earth dynamics.</p><ul class="egu27-session-list"><li><strong>Lead convener</strong><br><a href="https://meetingorganizer.copernicus.org/EGU27/session/59791" target="_blank" rel="noopener noreferrer"><strong>GD2.5 — Subduction dynamics: initiation, evolution and interactions from the surface to the deep mantle</strong></a><p>Observations, experiments and models of the complete subduction system, from slab dynamics and mantle flow to plate-interface processes and overriding-plate deformation.</p></li><li><strong>Co-leading organisation · Co-convener</strong><br><a href="https://meetingorganizer.copernicus.org/EGU27/session/61841" target="_blank" rel="noopener noreferrer"><strong>GS1.18 — Exploring new dimensions in geoscientific visualization and interaction</strong></a><p>Visualization and interactive exploration of geoscientific data and models, including 3D approaches, web-based tools and virtual or augmented reality.</p></li><li><strong>Co-convener</strong><br><a href="https://meetingorganizer.copernicus.org/EGU27/session/59810" target="_blank" rel="noopener noreferrer"><strong>GD4.5 · Co-organized by TS4 — Surface fingerprints of deep Earth dynamics: integrating geological records, geophysical observations and geodynamic models</strong></a><p>How deep mantle and slab dynamics affect surface deformation, topography, basins and magmatism—and how to distinguish these signals from crustal, lithospheric and climatic controls.</p></li></ul><p><strong>Abstract deadline: <time datetime="2027-01-12T13:00:00+01:00">12 January 2027, 13:00 CET</time>.</strong></p><p class="egu27-rule">As a GS-led special session, GS1.18 allows an additional regular first-author abstract alongside one in another session (maximum two abstracts in total). <a href="https://www.egu27.eu/authors/how-to-submit.html#one-abstract-rule" target="_blank" rel="noopener noreferrer">EGU submission rules →</a></p><p>We welcome contributions from colleagues and students across disciplines. Please share the call with anyone who might be interested.</p></div><div class="egu27-posters"><figure class="egu27-poster"><a href="/website_MP/img/egu27-subduction.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full GD2.5 flyer"><img src="/website_MP/img/egu27-subduction.jpg" alt="EGU27 GD2.5 call for abstracts: Subduction dynamics: initiation, evolution and interactions from the surface to the deep mantle" loading="lazy" width="1086" height="1536"></a><figcaption>Session flyer supplied by Michaël Pons. Bathymetry: NOAA/NCEI; numerical model: Michaël Pons, using ASPECT.</figcaption></figure><figure class="egu27-poster"><a href="/website_MP/img/egu27-visualisation.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full GS1.18 flyer"><img src="/website_MP/img/egu27-visualisation.jpg" alt="EGU27 GS1.18 call for abstracts: Exploring new dimensions in geoscientific visualization and interaction" loading="lazy" width="1086" height="1536"></a><figcaption>Session flyer supplied by Michaël Pons. Image credits: OpenLEM — Liebl et al. (2023), CC BY 4.0; AR photo — Sandra Scholz / University of Potsdam; collaboration photo — Tobias Hopfgarten; Unreal globe — Michaël Pons; virtual outcrop — Fonic Geoscience.</figcaption></figure></div></div>
@@ -779,23 +780,27 @@
 <p class="news-footer">Updated: November 2025</p>
 
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
-  * { font-family: 'Poppins', sans-serif; box-sizing: border-box; }
-  .news-title-main {
+.news-page{margin:0;width:100%;background:#f7f7f7;color:#111;line-height:1.7}
+.news-page .news-banner{background:linear-gradient(#0003,#0006),url('/website_MP/img/background_fire_ice.png') center/cover;text-align:center;padding:90px 24px 70px;box-shadow:0 2px 8px #0004}
+.news-page .news-banner h1{font-size:clamp(32px,4vw,48px);font-weight:700;line-height:1.2;margin:0 0 14px;color:#fff;text-shadow:0 2px 8px #0006}
+.news-page .news-banner p{font-size:clamp(16px,2vw,22px);font-weight:500;color:#fdd835;margin:0;text-align:center;text-shadow:0 2px 6px #0008}
+.news-page .news-container{margin-top:0;padding:40px 0 60px}
+.news-page, .news-page * { font-family: 'Poppins', sans-serif; box-sizing: border-box; }
+.news-title-main {
     text-align: center;
     color: #002b5b;
     font-weight: 600;
     font-size: 1.6rem;
     margin-top: 0;
   }
-  .news-container {
+.news-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
     margin-top: 10px;
   }
-  .news-frame {
+.news-frame {
     background: #fff;
     border-radius: 12px;
     padding: 16px 20px;
@@ -806,16 +811,16 @@
     overflow: hidden;
     position: relative;
   }
-  .news-frame:hover {
+.news-frame:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.12);
   }
-  .news-frame h3 {
+.news-frame h3 {
     color: #002b5b;
     font-size: 1.05rem;
     margin-bottom: 8px;
   }
-  .news-summary p {
+.news-summary p {
   color: #333;
   font-size: 0.93rem;
   line-height: 1.6;
@@ -826,7 +831,7 @@
   /* max-height: 160px; */
   /* overflow: hidden; */
 }
-  /* .news-summary p {
+/* .news-summary p {
     color: #333;
     font-size: 0.93rem;
     line-height: 1.6;
@@ -836,21 +841,21 @@
     overflow: hidden;
     transition: max-height 0.4s ease;
   } */
-  .news-frame.expanded .news-summary p {
+.news-frame.expanded .news-summary p {
     max-height: 2000px;
   }
-  a {
+.news-page a {
     color: #1a73e8 !important;
     font-weight: 500;
     font-style: italic;
     text-decoration: none;
     transition: color 0.2s ease;
   }
-  a:hover {
+.news-page a:hover {
     color: #ff8c00 !important;
     text-decoration: underline;
   }
-  .news-image {
+.news-image {
     display: block;
     width: 100%;
     max-height: 220px;
@@ -859,7 +864,7 @@
     margin-bottom: 10px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
   }
-  .expand-btn {
+.expand-btn {
     display: none;
     background: #002b5b;
     color: #fff;
@@ -871,15 +876,15 @@
     cursor: pointer;
     transition: background 0.2s ease;
   }
-  .expand-btn:hover { background: #004b8b; }
-  .news-footer {
+.expand-btn:hover { background: #004b8b; }
+.news-footer {
     font-size: 0.85rem;
     text-align: center;
     color: #666;
     margin-top: 25px;
   }
-  /* === Lightbox Styles === */
-  .lightbox-overlay {
+/* === Lightbox Styles === */
+.lightbox-overlay {
   position: fixed;
   top: 0; left: 0;
   width: 100vw;
@@ -891,14 +896,14 @@
   z-index: 9999;
   animation: fadeIn 0.3s ease;
 }
-  .lightbox-image {
+.lightbox-image {
   max-width: 90%;
   max-height: 85vh;
   border-radius: 10px;
   box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
   animation: zoomIn 0.3s ease;
 }
-  .lightbox-close {
+.lightbox-close {
   position: fixed;
   top: 20px;
   right: 35px;
@@ -908,21 +913,21 @@
   font-weight: 400;
   transition: color 0.2s ease;
 }
-  .lightbox-close:hover { color: #ff8c00; }
-  .video-container {
+.lightbox-close:hover { color: #ff8c00; }
+.video-container {
   position: relative;
   padding-bottom: 56.25%; /* 16:9 */
   height: 0;
   overflow: hidden;
 }
-  .video-container iframe {
+.video-container iframe {
   position: absolute;
   top: 0;
   left: 0;
   width: 100%;
   height: 100%;
 }
-  .photo-credit {
+.photo-credit {
   font-size: 0.72rem;
   color: #777;
   text-align: right;
@@ -930,10 +935,10 @@
   margin-bottom: 10px;
   font-style: italic;
 }
-  @keyframes fadeIn {
+@keyframes fadeIn {
   from { opacity: 0; } to { opacity: 1; }
 }
-  @keyframes zoomIn {
+@keyframes zoomIn {
   from { transform: scale(0.9); opacity: 0; }
   to { transform: scale(1); opacity: 1; }
 }
@@ -1011,3 +1016,5 @@
 .egu27-rule{font-size:.9rem;line-height:1.6}
 @media(max-width:650px){.egu27-posters{grid-template-columns:1fr}}
 </style>
+
+</main>
