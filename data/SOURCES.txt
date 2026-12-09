@@ -1,0 +1,15 @@
+PB2002 plate boundaries: Peter Bird (2003), An updated digital model of plate boundaries, Geochemistry Geophysics Geosystems 4(3), 1027, doi:10.1029/2001GC000252.
+GeoJSON conversion: Hugo Ahlenius, Nordpil. Open Data Commons Attribution License.
+Source: https://github.com/fraxen/tectonicplates
+File: https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+Retrieved 2026-12-09. See plate-boundaries-LICENSE.txt.
+
+Earth cloud texture: Three.js example asset, https://raw.githubusercontent.com/mrdoob/three.js/master/examples/textures/planets/earth_clouds_1024.png
+Displayed as illustrative moving clouds, not current weather.
+
+Earthquakes are requested from USGS on user activation, not stored in this directory:
+https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/4.5_month.geojson
+The interface reports the feed generation date and retrieval time. Epicentres are shown at exaggerated surface altitude for visibility.
+
+Maat Mons location: IAU/USGS Gazetteer, https://planetarynames.wr.usgs.gov/Feature/3550 (0.5 N, 194.6 E).
+Andes research marker: representative Southern Central Andes location, 22 S, 69 W; not a precise model-domain boundary.
