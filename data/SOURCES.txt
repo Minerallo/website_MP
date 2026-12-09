@@ -13,3 +13,5 @@ The interface reports the feed generation date and retrieval time. Epicentres ar
 
 Maat Mons location: IAU/USGS Gazetteer, https://planetarynames.wr.usgs.gov/Feature/3550 (0.5 N, 194.6 E).
 Andes research marker: representative Southern Central Andes location, 22 S, 69 W; not a precise model-domain boundary.
+
+Ganymede surface: NASA / JPL / USGS, Voyager and Galileo mosaic. NASA SVS Moon Makeover (#11533), https://science.nasa.gov/svs/moon-makeover/ . Source s2-original-Gamymede_glo_G29-resize.tif, reduced to 2048 x 1024 JPEG for browser display on 9 December 2026.
