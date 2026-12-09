@@ -1,0 +1,1 @@
+import{i as e,r as t}from"./main-CXGCZPQM.js";var n=e(t(),1);function r(){let[e,t]=(0,n.useState)(`en`);return(0,n.useEffect)(()=>{try{let e=localStorage.getItem(`sphere-lab-language`);(e===`en`||e===`it`)&&t(e)}catch{}},[]),[e,(0,n.useCallback)(e=>{t(t=>{let n=typeof e==`function`?e(t):e;try{localStorage.setItem(`sphere-lab-language`,n)}catch{}return n})},[])]}export{r as t};
