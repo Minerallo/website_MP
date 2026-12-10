@@ -26,3 +26,6 @@ Original map credits: Ivanov & Head (1996), Price (2006), Bilotti & Suppe (1999)
 scripts/build-venus-structure-mask.py classifies coloured pixels and resamples the
 Mollweide projection centred at 120°E onto a longitude–latitude grid.
 This is a colour-derived approximation. Graticule, overlap and image artefacts can affect the extracted coverage.
+
+Earth surface lithology: Hartmann, J. and Moosdorf, N. (2012), Global Lithological Map Database v1.0, 0.5° grid, https://doi.org/10.1594/PANGAEA.788537. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Display PNG uses custom colours and omits ocean/no-data cells.
+Earth mapped active faults: GEM Global Active Faults Database, Styron and Pagani (2020), https://doi.org/10.1177/8755293020944182. https://github.com/GEMScienceTools/gem-global-active-faults (master GeoJSON, retrieved 2026-12-10). Display JSON keeps trace coordinates rounded to four decimal places. Derived trace data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
