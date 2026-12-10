@@ -41,3 +41,5 @@ Earth satellite weather playback: NASA GIBS EPSG:4326 WMS, clean infrared Band 1
 Latest infrared weather fills gaps in the NASA GIBS composite with EUMETSAT EUMETView Meteosat FCI IR10.5 (0°) and SEVIRI IR10.8 (Indian Ocean) images when available. Meteosat requests use each product's observation cadence at or before the NASA timestamp. Rendering converts brightness to illustrative cloud density.
 
 Earth land ice and glaciers: GLiM v1.0, the ig (code 16) class isolated from the 0.5° grid without resampling. Hartmann and Moosdorf (2012), https://doi.org/10.1594/PANGAEA.788537 (CC BY 3.0). Blue shading and elevation offset are illustrative.
+
+Earth sea ice: daily NASA GIBS GHRSST_L4_MUR_Sea_Ice_Concentration imagery, sourced from JPL MUR v4.1 and EUMETSAT OSI SAF sea-ice analysis (https://podaac.jpl.nasa.gov/dataset/MUR-JPL-L4-GLOB-v4.1). Display decodes the NASA GHRSST_Sea_Ice_Concentration v1.3 palette and draws concentrations at or above 15% in blue. Elevation is illustrative.
