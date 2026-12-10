@@ -26,6 +26,7 @@ Original map credits: Ivanov & Head (1996), Price (2006), Bilotti & Suppe (1999)
 scripts/build-venus-structure-mask.py classifies coloured pixels and resamples the
 Mollweide projection centred at 120°E onto a longitude–latitude grid.
 This is a colour-derived approximation. Graticule, overlap and image artefacts can affect the extracted coverage.
+The Venus base texture is flipped on both axes at load time to align with the north-up, east-positive overlay. Orientation checked against the USGS Magellan C3-MDIR mosaic shown at https://docs.planetary-coverage.org/1.0.0/maps/index.html#venus.
 
 Earth surface lithology: Hartmann, J. and Moosdorf, N. (2012), Global Lithological Map Database v1.0, 0.5° grid, https://doi.org/10.1594/PANGAEA.788537. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Display PNG uses custom colours and omits ocean/no-data cells.
 Earth mapped active faults: GEM Global Active Faults Database, Styron and Pagani (2020), https://doi.org/10.1177/8755293020944182. https://github.com/GEMScienceTools/gem-global-active-faults (master GeoJSON, retrieved 2026-12-10). Display JSON keeps trace coordinates rounded to four decimal places. Derived trace data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
@@ -46,3 +47,13 @@ Earth sea ice: daily NASA GIBS GHRSST_L4_MUR_Sea_Ice_Concentration imagery, sour
 
 Earth wind overlay: NOAA NCEP GFS 1.0° analysis, 2026-12-10 06 UTC, f000, UGRD/VGRD at 10 m above ground, units m/s. https://www.nco.ncep.noaa.gov/pmb/products/gfs/nomads/
 Display binary stores interleaved signed little-endian int16 eastward/northward velocity in hundredths of m/s from 90°N southward, starting at 180°W. Motion is illustrative advection in a fixed analysis.
+
+earth-ocean-hycom.bin
+HYCOM ESPC-D-V02 Best Time Series, water_u and water_v, 0 m depth, 2026-12-09 12:00 UTC (model run 2026-12-09 12:00 UTC).
+https://ncss.hycom.org/thredds/ncss/grid/FMRC_ESPC-D-V02_uv3z/FMRC_ESPC-D-V02_uv3z_best.ncd?var=water_u&var=water_v&north=89&south=-79&west=0&east=360&horizStride=6&vertCoord=0&time=2026-12-09T12:00:00Z&accept=netcdf
+Resampled by nearest neighbor to a global 0.5-degree grid of 720 columns (180 W eastward) by 361 rows (90 N southward).
+Little-endian signed int16 eastward and northward components interleaved in millimetres per second. -32768 means no data.
+
+earth-volcanoes-pleistocene.json: Smithsonian Global Volcanism Program, Volcanoes of the World v5.4.1, https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4. Pleistocene volcanoes from GVP-VOTW:Smithsonian_VOTW_Pleistocene_Volcanoes, retrieved 2026-12-10. Display snapshot retains volcano ID, name, country, type and coordinates. 1,457 locations.
+
+Ganymede interactive viewer: original self-contained FATbox HTML supplied by Michaël Pons. Work in progress with Gianluca Frasca, Sascha Brune, and Pauline Gayrin.
