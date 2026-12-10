@@ -31,3 +31,7 @@ Earth surface lithology: Hartmann, J. and Moosdorf, N. (2012), Global Lithologic
 Earth mapped active faults: GEM Global Active Faults Database, Styron and Pagani (2020), https://doi.org/10.1177/8755293020944182. https://github.com/GEMScienceTools/gem-global-active-faults (master GeoJSON, retrieved 2026-12-10). Display JSON keeps trace coordinates rounded to four decimal places. Derived trace data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
 
 Earth volcanoes: Global Volcanism Program, 2026. Volcanoes of the World v5.4.1 (15 Nov 2026), Smithsonian Institution, compiled by E. Venzke. https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4. Holocene volcanoes from Smithsonian WFS, retrieved 2026-12-10. Display snapshot retains volcano ID, name, country, type and coordinates. 1,209 locations.
+
+Optional ETOPO shading: NOAA NCEI ETOPO 2022 v1, 60 arc-second global ice-surface elevation and bathymetry (https://doi.org/10.25921/fd45-gt74).
+Source: https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif
+Averaged to 8192 × 4096, scaled from −11,000 to +9,000 m into 8-bit grayscale, encoded as JPEG. The 4K fallback is downsampled from this texture. These files are intended for bump shading, not elevation analysis.
