@@ -29,3 +29,5 @@ This is a colour-derived approximation. Graticule, overlap and image artefacts c
 
 Earth surface lithology: Hartmann, J. and Moosdorf, N. (2012), Global Lithological Map Database v1.0, 0.5° grid, https://doi.org/10.1594/PANGAEA.788537. CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Display PNG uses custom colours and omits ocean/no-data cells.
 Earth mapped active faults: GEM Global Active Faults Database, Styron and Pagani (2020), https://doi.org/10.1177/8755293020944182. https://github.com/GEMScienceTools/gem-global-active-faults (master GeoJSON, retrieved 2026-12-10). Display JSON keeps trace coordinates rounded to four decimal places. Derived trace data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+Earth volcanoes: Global Volcanism Program, 2026. Volcanoes of the World v5.4.1 (15 Nov 2026), Smithsonian Institution, compiled by E. Venzke. https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4. Holocene volcanoes from Smithsonian WFS, retrieved 2026-12-10. Display snapshot retains volcano ID, name, country, type and coordinates. 1,209 locations.
