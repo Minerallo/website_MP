@@ -57,3 +57,11 @@ Little-endian signed int16 eastward and northward components interleaved in mill
 earth-volcanoes-pleistocene.json: Smithsonian Global Volcanism Program, Volcanoes of the World v5.4.1, https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4. Pleistocene volcanoes from GVP-VOTW:Smithsonian_VOTW_Pleistocene_Volcanoes, retrieved 2026-12-10. Display snapshot retains volcano ID, name, country, type and coordinates. 1,457 locations.
 
 Ganymede interactive viewer: original self-contained FATbox HTML supplied by Michaël Pons. Work in progress with Gianluca Frasca, Sascha Brune, and Pauline Gayrin.
+
+Moon geology overlay: Fortezzo, Spudis and Harrel (2020), USGS Unified Geologic Map of the Moon, 1:5,000,000.
+Map documentation: https://www.usgs.gov/news/astrogeology-releases-new-map-moon
+Source polygons and display palette: https://services.arcgis.com/v01gqwM5QqNysAAi/ArcGIS/rest/services/Features_Fortezzo_et_al_2020_Unified_Map_of_the_Moon/FeatureServer/7
+All 10,617 features of the GeoUnits_Mercator layer were retrieved with a 900 m simplification tolerance. GDAL transformed the source spherical Mercator (lunar radius 1,737,400 m, central meridian 0°) to east-positive geographic coordinates. Output is 2048 × 1024 over 180°W to 180°E, 90°S to 90°N with unmapped pixels transparent. This polygon service covers 60°S to 60°N. The original UnitSymbol display colours are retained.
+
+Galilean moon textures: NASA/JPL Solar System Simulator, https://space.jpl.nasa.gov/tmaps/jupiter.html . Io (jup1vss2.jpg), Europa (jup2vss2.jpg), Callisto (jup4vss2.jpg). Display mosaics based on Voyager and, for Io, Galileo imagery.
+Date-based planet positions: NASA/JPL approximate orbital elements, Table 1, https://ssd.jpl.nasa.gov/planets/approx_pos.html . Each planet orbit uses an illustrative display scale. Moon phases are illustrative.
