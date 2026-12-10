@@ -15,3 +15,6 @@ Maat Mons location: IAU/USGS Gazetteer, https://planetarynames.wr.usgs.gov/Featu
 Andes research marker: representative Southern Central Andes location, 22 S, 69 W; not a precise model-domain boundary.
 
 Ganymede surface: NASA / JPL / USGS, Voyager and Galileo mosaic. NASA SVS Moon Makeover (#11533), https://science.nasa.gov/svs/moon-makeover/ . Source s2-original-Gamymede_glo_G29-resize.tif, reduced to 2048 x 1024 JPEG for browser display on 9 December 2026.
+
+Classified boundary steps added 2026-12-10: https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_steps.json
+Derived plate-boundary-steps.json retains the endpoints and STEPCLASS of all 5824 digitization steps. Intermediate densification vertices omitted for compact globe rendering. Same PB2002 / Bird (2003) and ODC-By attribution above. OTF/CTF: transform; OSR/CRB: spreading/rifting; SUB: subduction; OCB/CCB: other convergence.
