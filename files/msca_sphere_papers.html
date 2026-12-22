@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="theme-color" content="#f7faf9">
+<meta name="description" content="Search SPHERE manuscripts, earlier journal articles and related conference contributions.">
+<meta property="og:title" content="Papers | SPHERE">
+<meta property="og:description" content="Search SPHERE manuscripts, earlier journal articles and related conference contributions.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwNjE2MjIiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTBmNGZjIiBzdHJva2Utd2lkdGg9IjMiLz48Y2xpcFBhdGggaWQ9Im8iPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjIzIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjbykiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNSAyNmgxM2MxNSAwIDEzIDI2IDM3IDI2IiBzdHJva2U9IiM2MWRkZGEiLz48cGF0aCBkPSJNMzQgMjhsNy03IDYgNWgxNCIgc3Ryb2tlPSIjZmZiMTc0Ii8+PC9nPjwvc3ZnPg==">
+<title>Papers | SPHERE · Michaël Pons</title>
+<link rel="license" type="text/plain" href="./sphere/fonts.txt">
+<style>@font-face{font-family:"DM Sans";font-weight:100 900;font-style:normal;font-display:swap;src:url("./sphere/dm-sans.woff2") format("woff2")}
+@font-face{font-family:"Newsreader";font-weight:200 800;font-style:normal;font-display:swap;src:url("./sphere/newsreader.woff2") format("woff2")}
+:root{
+ color-scheme:light;--ink:#102e35;--muted:#48616a;--sea:#006b60;--soft:#e0eeeb;--tint:#c6f7e2;
+ --paper:#f7faf9;--type:"DM Sans",system-ui,sans-serif;--display:Newsreader,Georgia,serif;
+ font:100%/1.56 var(--type);background:var(--paper);color:var(--ink);
+ -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ul,ol{margin:0}
+[hidden]{display:none!important}
+a{color:inherit;text-decoration:none}
+button{color:inherit;padding:0;cursor:pointer;background:none;font:inherit;border:0}
+button,a,summary{-webkit-tap-highlight-color:transparent;transition:color .18s,background-color .18s,opacity .18s}
+:focus-visible{outline:3px solid #d8833b;outline-offset:3px}
+a:hover,button:hover{color:var(--sea)}
+svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;width:1.18em;height:1.18em;flex:none}
+.icons,.sr,.skip:not(:focus){position:absolute;width:0!important;height:0!important;overflow:hidden}
+.skip:focus{position:absolute;background:white;color:#06121d;padding:.6rem;z-index:50}
+.wrap,.head-inner{width:min(89%,1280px);margin-inline:auto}
+.sitehead{position:relative;z-index:10;color:var(--ink);--active:#006554;--activebg:#dbede7}
+.head-inner,.wordmark,.primary,#navbtn,.menu-owner,.sitefoot,.eu{display:flex;align-items:center}
+.head-inner{min-height:82px;justify-content:space-between;gap:1.5rem}
+.wordmark{font-size:1.24rem;line-height:1;font-weight:750;letter-spacing:.075em;gap:.54rem}
+.wordmark svg:not(.eu svg){height:2.15rem;width:2.15rem;stroke-width:1.96;color:var(--active)}
+.wordmark:hover,.primary a:hover,.menu-owner:hover{color:var(--active)}
+.primary{gap:clamp(.45rem,1.6vw,1.8rem);font-size:.98rem;font-weight:530}
+.primary a{padding:.58rem .7rem;border-radius:9px}
+.primary [aria-current]{color:var(--active);background:var(--activebg)}
+.menu-owner{gap:.48rem;font-size:.95rem;font-weight:550;white-space:nowrap}
+.menu-owner svg:not(.eu svg){width:1.25rem;height:1.25rem}
+#navbtn,.primary .nav-owner{display:none}
+.project .sitehead,.explorer .sitehead{--active:#b6f6de;--activebg:#36645b80;color:#fff}
+.project .sitehead{position:absolute;inset:0 0 auto}
+.project .sitehead a{text-shadow:0 1px 6px #071c2660}
+.sitefoot{gap:1.7rem 3.1rem;justify-content:space-between;flex-wrap:wrap;padding:2.75rem 0 2.3rem;margin-top:clamp(2rem,4vw,4rem);font-size:.92rem;color:var(--muted)}
+.sitefoot .eu{gap:.85rem;font:600 1rem/1.15 Arial,sans-serif;color:var(--ink)}
+.eu svg{width:3.9rem;display:block}
+.sitefoot .grant{flex:1;line-height:1.55}
+.sitefoot .grant a{display:block;font-weight:560;color:var(--ink)}
+.sitefoot .footlink{color:var(--sea);font-weight:600;min-height:36px;padding:.42rem 0}
+.sitefoot .disclaimer{font-size:.875rem;max-width:105ch}
+.sitefoot a:hover,.attribution a:hover{text-decoration:underline;text-underline-offset:4px}
+.textlink,.more,.explanation a{display:inline-block;padding:.25rem 0;font-size:1rem;font-weight:600;line-height:1.5;color:var(--sea)}
+.textlink:hover,.more:hover,.explanation a:hover,.fellow a:hover{text-decoration:underline;text-underline-offset:.26em;text-decoration-thickness:1.5px}
+@media(max-width:1050px){.wrap,.head-inner{width:92%}.primary{gap:.3rem}.primary a{padding:.52rem .57rem}.head-inner{gap:.85rem}.menu-owner{font-size:.88rem}}
+@media(max-width:905px){
+ .menu-owner{display:none}.primary .nav-owner{display:block}
+ .head-inner{min-height:68px}.wordmark{font-size:1.15rem}
+ .wordmark svg:not(.eu svg){height:1.96rem;width:1.96rem}
+ #navbtn{display:flex;gap:.54rem;font-size:1rem;font-weight:580;min-height:46px;padding:0 .12rem 0 .6rem}
+ #navbtn svg:not(.eu svg){height:1.35rem;width:1.35rem}
+ .primary{display:none}
+ .primary.is-open{display:flex;flex-direction:column;position:absolute;top:calc(100% - 2px);right:4%;align-items:stretch;width:min(91%,330px);background:#fff;box-shadow:0 10px 46px #00202c40;border-radius:15px;padding:.68rem;gap:1px;--active:#006554;--activebg:#dfefe9;color:#112e36;z-index:100}
+ .primary a,.project .sitehead .primary a{text-shadow:none;padding:.76rem 1.05rem;font-size:1.08rem}
+ .primary .nav-owner{color:#497070;font-size:1rem}
+ .sitefoot{gap:1.35rem 1.8rem;margin-top:1.1rem;padding:2rem 0}
+}
+@media(max-width:630px){.wrap,.head-inner{width:89.5%}.sitefoot{align-items:flex-start;flex-direction:column;gap:1.07rem}.sitefoot .grant{font-size:.9rem}.sitefoot .disclaimer{font-size:.85rem}.sitefoot .footlink{min-height:32px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+body{background:radial-gradient(ellipse at 81% -200px,#d5ede8 0%,#f7faf9 52%) no-repeat;background-size:100% 990px}
+.editorial{padding-block:clamp(2rem,4.5vw,4.5rem) 1.8rem;min-height:65svh}
+.pageheading h1{font:465 clamp(3.6rem,6.6vw,6.2rem)/1.04 var(--display);letter-spacing:-.055em;margin:0 0 .55rem -.04em}
+.pageheading p{color:var(--muted);font-size:clamp(1.06rem,1.4vw,1.22rem);max-width:65ch;line-height:1.55;text-wrap:pretty}
+.filterhead,.switch,.switch a,.query{display:flex;align-items:center}
+.filterhead,.switch{flex-wrap:wrap;gap:.45rem}
+.filterhead{justify-content:space-between;gap:.96rem 2rem}
+.filterhead,.editorial>.switch{margin:1.8rem 0 2.25rem}
+.switch a{min-height:42px;line-height:1.25;padding:.58rem 1.08rem;border-radius:2rem;font-size:.99rem;color:#36555b;gap:.48rem;font-weight:540}
+.switch a:hover{background:#e3efec}
+.switch a[aria-current]{background:#104441;color:white}
+.switch a span{font-size:.86rem;opacity:.82}
+h2,.editorial h3{font:500 clamp(1.68rem,2.48vw,2.22rem)/1.17 var(--display);letter-spacing:-.033em}
+.tag,.kicker{font-size:.82rem;font-weight:650;letter-spacing:.095em;line-height:1.4;color:var(--sea);text-transform:uppercase;display:block;margin-bottom:.6rem}
+.entry h3 button,.editorial .method-list h3,.editorial .person h3{font:620 clamp(1.2rem,1.53vw,1.46rem)/1.3 var(--type);letter-spacing:-.026em}
+.sub,.editorial [data-section]>p,.method-list p,.copy p{color:var(--muted);line-height:1.65;font-size:1.04rem}
+.sub,.editorial [data-section]>p{margin-top:.6rem;max-width:75ch}
+.notes{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(2.4rem,5vw,5.4rem);align-items:start}
+.entry{padding:1rem 0 1.3rem;position:relative}
+.entry:first-child{padding-top:.25rem}
+.entry h3 button{display:block;width:100%;padding:0 2.5rem 0 0;text-align:left;position:relative}
+.entry h3 button:after{position:absolute;content:'+';right:.24rem;top:50%;transform:translateY(-50%);font-weight:400;font-size:1.49rem;color:var(--muted)}
+.entry:not(.active) .tag{color:var(--muted)}
+.entry.active h3 button:after{content:'−';color:var(--sea)}
+.copy{padding-top:.75rem;max-width:55ch}
+.copy a{margin-top:.68rem}
+.experiments{display:flex;align-items:center;gap:0 1.3rem;flex-wrap:wrap}
+.visual figcaption{font-size:.96rem;line-height:1.5;color:var(--muted);padding-top:.87rem;max-width:61ch}
+.copy .visual{margin-top:1.2rem}
+.display{min-width:0;align-self:start;position:sticky;top:2rem;padding-top:.4rem}
+.enlarge{display:grid;place-items:center;position:relative;width:100%;cursor:zoom-in;overflow:hidden;border-radius:12px;background:white;aspect-ratio:2.02}
+.enlarge img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.enlarge.logos img{width:60%;margin:auto}
+.enlarge span{display:grid;place-items:center;position:absolute;bottom:.6rem;right:.6rem;min-width:40px;min-height:40px;background:#06121ddd;color:white;border-radius:50%}
+.enlarge:hover span{background:#006b60}
+.science{display:grid;grid-template-columns:36% auto;gap:9%;padding-top:.45rem}
+.method-list a,.method-list span{display:block}
+.method-list a+a{margin-top:2.25rem}
+.method-list p{margin-top:.55rem}
+.method-list span{color:var(--sea);font-size:.98rem;margin-top:.6rem}
+.query{background:#e7f0ee;color:#305e5c;border-radius:1.8rem;padding:.62rem 1rem;gap:.6rem}
+.query:focus-within{outline:2px solid var(--sea)}
+.query input{width:13rem;max-width:100%;min-width:0;font:inherit;background:none;border:0;outline:0;color:inherit}
+.query input::placeholder{color:#466765}
+.paperlist{padding:0;margin:1.4rem 0 0;list-style:none}
+.paperlist li{display:grid;grid-template-columns:minmax(9.1rem,18%) 1fr 6.5rem;gap:1.2rem;align-items:baseline;padding:1.03rem 0}
+.paperlist .topic{min-width:0;align-self:start}
+.topic summary{font-weight:540;font-size:1.11rem;line-height:1.48;letter-spacing:-.01em;color:var(--ink);list-style:none;position:relative;padding-left:1.5rem}
+.topic summary::-webkit-details-marker{display:none}
+.topic summary:before{content:"+";font-size:1.16rem;color:var(--sea);position:absolute;top:-.06rem;left:0}
+.topic[open] summary:before{content:"−"}
+.topic summary:hover{color:var(--sea)}
+.topic strong{display:block;font-size:1rem;font-weight:420;color:var(--muted);margin:.55rem 0 0 1.5rem;line-height:1.52}
+.topic strong:before{content:"";display:block}
+@media print{.topic>strong{display:block!important}}
+.paperlist span{color:#346862;font-weight:570}.paperlist a{color:var(--sea);font-size:.99rem;text-align:right;font-weight:625}
+.paperlist a:hover,.conference a:hover,.person h3 a:hover,.portraitCredits a:hover{text-decoration:underline;text-underline-offset:.21rem}
+.editorial [data-section]>.statusNote{font-size:.95rem;padding-block:1rem}
+.papers .editorial>.textlink{margin-top:1.7rem}
+#emptyPapers{color:#815432;margin-top:1.3rem}
+.conference{max-width:48rem;margin-top:1.65rem}
+.conference span{display:block;color:var(--muted);margin-bottom:.55rem}
+.conference a{font-size:1.2rem;font-weight:570;line-height:1.41}
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.35rem 2.1rem;margin-top:1.65rem}
+#team section+section{margin-top:3.75rem}
+.person{display:grid;grid-template-columns:clamp(86px,7.5vw,105px) auto;gap:1.1rem;align-items:start}
+.portrait{display:block;aspect-ratio:1;width:100%;overflow:hidden;border-radius:50%;background:#d5e8e4}
+.portrait img{display:block;object-fit:cover;width:100%;height:100%}
+.person:hover .portrait{box-shadow:0 0 0 3px var(--paper),0 0 0 5px #7cbbad}
+.editorial .person h3{margin:.22rem 0 .35rem;font-size:clamp(1.17rem,1.5vw,1.32rem)}
+.specialty{color:var(--sea);font-size:.94rem;font-weight:610}.org{line-height:1.38}.location{display:flex;align-items:center;gap:.27rem;color:#526a71;font-size:.94rem;margin-top:.22rem;line-height:1.4}
+.location svg{width:1rem;height:1rem}.research-area{font-size:1rem;color:#415d64;line-height:1.47;margin-top:.72rem;max-width:38ch}
+#software .people,#external .people{grid-template-columns:repeat(2,minmax(0,1fr))}
+#external .specialty{color:#91541e}.portraitCredits{margin-top:3.1rem}
+summary{cursor:pointer;color:var(--sea);font-weight:600}
+.portraitCredits ul{list-style:none;padding:0;line-height:1.8;font-size:.96rem;color:var(--muted);margin-top:.72rem}
+.portraitCredits a{color:var(--ink)}
+@media(min-width:891px){.entry.active h3 button{cursor:default}.entry.active h3 button:hover{color:inherit}.entry.active h3 button:after{display:none}}
+@media(min-width:801px) and (max-width:1160px){#team section:not(#software) .person{grid-template-columns:auto}#team section:not(#software) .portrait{width:120px}}
+@media(max-width:890px){
+ .notes{display:block}.display{display:none}.entry .copy{max-width:none}
+ .science{grid-template-columns:1fr;gap:2rem}
+ .paperlist li{grid-template-columns:minmax(8rem,20%) 1fr 5rem}
+}
+@media(max-width:800px){
+ .people,#software .people,#external .people{grid-template-columns:1fr;gap:1.9rem}
+ .person{grid-template-columns:clamp(79px,21vw,124px) auto;gap:1.14rem}
+ .research-area{max-width:52ch}#team section+section{margin-top:2.7rem}
+ .filterhead,.editorial>.switch{margin:1.4rem 0 1.8rem}
+ .switch a{font-size:.94rem;padding:.57rem .88rem}
+}
+@media(max-width:620px){
+ .pageheading h1{font-size:clamp(2.76rem,11.6vw,4.1rem)}.pageheading p{font-size:1.04rem}
+ .editorial{padding-top:1.8rem}.tag{font-size:.79rem}.paperlist li{grid-template-columns:1fr auto;gap:.35rem}
+ .paperlist .topic{grid-row:2;grid-column:1/-1}.topic summary{font-size:1.045rem}.paperlist a{grid-column:2;grid-row:1}
+ .paperlist span,.paperlist a{font-size:.94rem}.paperlist{margin-top:1.2rem}
+ .query{width:100%}.query input{flex:auto}.switch{gap:.17rem}.switch a{padding:.54rem .7rem;font-size:.91rem;gap:.33rem}
+ .switch a span{font-size:.82rem}.entry{padding:.75rem 0 1.35rem}.entry .tag{margin-bottom:.4rem}
+ .visual figcaption{font-size:.9rem}.editorial .person h3{font-size:1.21rem}.person{gap:.93rem}
+ .sub,.editorial [data-section]>p,.method-list p,.copy p{font-size:1rem}
+}
+@media(max-width:410px){.switch a{font-size:.885rem;padding:.5rem .59rem}.switch a span{display:none}}
+</style>
+</head>
+<body class="papers" id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
+  <symbol id="riverIcon" viewBox="0 0 24 24"><path d="M2 12 8 3l5 7 4-6 5 8M4.9 8 8 9l2.7-2M2 14h13c3 0 3.5 2 1 2.5l-7 1.4c-2.8.6-2.8 3 1 3H22"/></symbol>
+  <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.35"/><ellipse cx="12" cy="12" rx="4.1" ry="9.35"/><path d="M2.8 12h18.4M4.5 6.5Q12 10 19.5 6.5M4.5 17.5Q12 14 19.5 17.5"/></symbol>
+  <symbol id="flat" viewBox="0 0 24 24"><path d="M2 5.5 9 3l6 2.5 7-2.5v15.5L15 21l-6-2.5L2 21Z M9 3v15.5M15 5.5V21"/></symbol>
+  <symbol id="split" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M11 4v16"/></symbol>
+  <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3.3 7l8.7 5 8.7-5M12 12v10"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+  <symbol id="reset" viewBox="0 0 24 24"><path d="M3 5v6h6M3.5 10a9 9 0 1 1 2.2 8"/></symbol>
+  <symbol id="drag" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 9C-8 15 13 20 21 13c2-2 2-3-1-4M7 6q6 4 2 13"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+  <symbol id="slice" viewBox="0 0 24 24"><path d="M2 8h6l4 2 6-7 4 4v13H2Zm0 4h5c5 0 6 5 11 8M12 10l10 5"/></symbol>
+  <symbol id="pauseTrace" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.9a.8.8 0 0 1 1.2-.68l13.1 8.1a.8.8 0 0 1 0 1.36l-13.1 8.1a.8.8 0 0 1-1.2-.68z"/></symbol>
+  <symbol id="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17.8"/><path d="M2.6 16.4H9c8 0 11.6 5.2 14.8 10.2 2.5 4 5 5.1 8.2 6" stroke="#f8a06a" stroke-width="2.55"/><path d="M3 20.8h6c5.8 0 8.1 3.6 11 8.1 2.5 4 4.7 5.6 7.5 7m-6.2-18.7 6-5.3 4.9 4.5h5.3"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M3 3v17h18M6 14l4-5 4 3 6-8"/></symbol>
+  <symbol id="snow" viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3m-6 16 3-3 3 3M4 11l4-1-1-4m10 12-1-4 4-1M4 13l4 1-1 4m10-12-1 4 4 1"/></symbol>
+  <symbol id="cloud" viewBox="0 0 24 24"><path d="M7 16a4 4 0 0 1-.7-7.95 6 6 0 0 1 11.6 1.07A3.5 3.5 0 0 1 18 16H7zm2 3-1 2m5-2-1 2m5-2-1 2"/></symbol>
+  <symbol id="movie" viewBox="0 0 24 24"><rect x="2" y="4" height="16" width="20" rx="3"/><path d="M10 9v6l5-3z"/></symbol>
+  <symbol id="methods" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.9"/><path d="m16 16 5 5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="sitehead">
+ <div class="head-inner">
+  <a href="msca_sphere.html" class="wordmark" aria-label="SPHERE project"><svg aria-hidden="true"><use href="#mark"/></svg>SPHERE</a>
+  <button id="navbtn" aria-controls="navlinks" aria-expanded="false">Menu<svg aria-hidden="true"><use href="#menu"/></svg></button>
+  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html">Progress</a><a href="msca_sphere_papers.html" aria-current="page">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
+  <a class="menu-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a>
+ </div>
+</header>
+<main id="main"><div class="wrap editorial">
+ <div class="pageheading"><h1>Papers</h1><p>Open a question to see the paper title or research topic.</p></div>
+ <div class="filterhead">
+  <nav class="switch" aria-label="Papers"><a href="#sphere" data-pane="sphere">SPHERE <span>7</span></a><a href="#other" data-pane="other">Earlier work <span>13</span></a><a href="#conference" data-pane="conference">Conferences</a></nav>
+  <label class="query"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" id="paperQuery" aria-label="Search by author, question or title" placeholder="Search this list"></label>
+ </div>
+ <section data-section="sphere" id="sphere">
+  <h2>Work in progress</h2>
+  <p>These manuscripts acknowledge SPHERE. Some are still being written. Others have been sent to a journal.</p>
+ <ol class="paperlist">
+ <li><span>Koptev et al.</span><details class="topic"><summary>Why is East Africa splitting apart?</summary><strong>A multicomponent geodynamic framework for the development of the East African Rift System</strong></details><a href="https://doi.org/10.17632/6gf3grtv6g.2" target="_blank" rel="noopener noreferrer">Dataset</a></li>
+ <li><span>Yuan et al.</span><details class="topic"><summary>How did layers of rock stack up and flow deep inside the growing Himalayas?</summary><strong>Coevolution of duplexing and crustal flow during Himalayan growth</strong></details><a href="https://doi.org/10.21203/rs.3.rs-6922355/v1" target="_blank" rel="noopener noreferrer">Preprint</a></li>
+ <li><span>Dong et al.</span><details class="topic"><summary>How can a rising column of hot rock inside Earth split into branches?</summary><strong>Branching mantle plumes in convection models</strong></details></li>
+ <li><span>C. Luo et al.</span><details class="topic"><summary>How have the Himalayas and Tibet risen and worn away over time?</summary><strong>Cenozoic uplift and erosion across the Himalaya and Tibet</strong></details></li>
+ <li><span>Su et al.</span><details class="topic"><summary>How do moving faults, flowing rock and erosion shape southeastern Tibet?</summary><strong>Lower-crustal flow, fault propagation and erosion in southeastern Tibet</strong></details></li>
+ <li><span>Fisch et al.</span><details class="topic"><summary>How does a sinking plate affect the way rock is squeezed together behind it?</summary><strong>Slab dynamics and shortening within the trailing plate</strong></details></li>
+ <li><span>T. Luo et al.</span><details class="topic"><summary>How can rising mountains shift the places where the greatest variety of species live?</summary><strong>Mountain growth and the migration of biodiversity hotspots</strong></details></li>
+ </ol>
+ <p class="statusNote">As of December 2026, the project has no journal articles listed as published.</p>
+ </section>
+ <section data-section="other" id="other" hidden><h2>Earlier publications</h2><p>These published papers provide background for the project.</p>
+ <ol class="paperlist">
+   <li><span>Sharma et al. · 2026</span><details class="topic"><summary>What happens when different kinds of crust sink together beneath another plate?</summary><strong>Subduction dynamics driven by crustal heterogeneities in the subducting plate</strong></details><a href="https://doi.org/10.3389/feart.2026.1843183" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Lei et al. · 2026</span><details class="topic"><summary>How does the breakup of a continent shape the shallow seafloor where coral reefs can grow?</summary><strong>Geodynamic controls on the habitable basement of shallow coral reefs at rifted continental margins</strong></details><a href="https://doi.org/10.1016/j.epsl.2026.120073" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Li et al. · 2026</span><details class="topic"><summary>Could sinking plates and rising hot rock explain volcanoes far from plate boundaries?</summary><strong>Intraplate volcanism driven by slab‐plume interaction: Numerical modeling and its application to the Eifel, Massif Central and Hainan volcanic areas</strong></details><a href="https://doi.org/10.1029/2025JB032799" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Li et al. · 2026</span><details class="topic"><summary>How do old mountain belts influence where a continent begins to split?</summary><strong>The impact of orogenic inheritance on rifted margin formation</strong></details><a href="https://doi.org/10.1029/2025TC009156" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Koptev et al. · 2026</span><details class="topic"><summary>Can rising hot rock deep inside Earth break a continent apart?</summary><strong>Numerical modeling of purely active (plume-produced) continental rifting and break-up</strong></details><a href="https://doi.org/10.1029/2025JB033048" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Roy et al. · 2025</span><details class="topic"><summary>What can earthquake waves tell us about how rock flows near Earth’s core?</summary><strong>Lowermost mantle flow at thermochemical piles constrained by shear wave anisotropy: Insights from combined geodynamic and mantle fabric simulations at global scale</strong></details><a href="https://doi.org/10.1029/2025GC012510" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Roy et al. · 2025</span><details class="topic"><summary>Why is rising mantle rock less hot than the temperature jump near Earth’s core might suggest?</summary><strong>Modeling anisotropic signature of slab-induced mantle plumes from thermochemical piles in the lowermost mantle</strong></details><a href="https://doi.org/10.1029/2024GL113299" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Steinberger et al. · 2025</span><details class="topic"><summary>Why do rising columns of hot rock lose so much of their temperature contrast?</summary><strong>Why are plume excess temperatures much less than the temperature drop across the lowermost-mantle thermal boundary layer?</strong></details><a href="https://doi.org/10.1029/2024JB030111" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Yuan et al. · 2024</span><details class="topic"><summary>How do rainfall, erosion and the movement of rock interact as mountains grow?</summary><strong>Coordination between deformation, precipitation, and erosion during orogenic growth</strong></details><a href="https://doi.org/10.1038/s41467-024-54690-4" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Pons et al. · 2023</span><details class="topic"><summary>Why does the land far from the Andes break into separate mountain ranges and basins?</summary><strong>Localization of deformation in a non-collisional subduction orogen: The roles of dip geometry and plate strength on the evolution of the broken Andean foreland, Sierras Pampeanas, Argentina</strong></details><a href="https://doi.org/10.1029/2023TC007765" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Pons et al. · 2022</span><details class="topic"><summary>How could a steeper sinking plate have helped build the Central Andes?</summary><strong>Hindered trench migration due to slab steepening controls the formation of the Central Andes</strong></details><a href="https://doi.org/10.1029/2022JB025229" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Rodriguez Piceda et al. · 2022</span><details class="topic"><summary>What controls temperatures in the rocks beneath the southern Central Andes?</summary><strong>Controls of the lithospheric thermal field of an ocean-continent subduction zone: the southern Central Andes</strong></details><a href="https://doi.org/10.2113/2022/2237272" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Liu et al. · 2022</span><details class="topic"><summary>What determines where rocks in front of a mountain belt buckle or slide over each other?</summary><strong>Controls of the Foreland Deformation Pattern in the Orogen–Foreland Shortening System: Constraints from High-Resolution Geodynamic Models</strong></details><a href="https://doi.org/10.1029/2021TC007121" target="_blank" rel="noopener noreferrer">DOI</a></li>
+  </ol>
+ </section>
+ <section data-section="conference" id="conference" hidden><h2>Conference abstracts</h2><p>Could climate help explain how networks of sinking plates formed around Earth?</p><div class="conference"><span>Related conference abstract · EGU 2026</span><a href="https://doi.org/10.5194/egusphere-egu26-11861" target="_blank" rel="noopener noreferrer">Formation of global subduction networks and large-scale convection facilitated by climate-induced weakening of convergent plate boundaries</a></div></section>
+ <p id="emptyPapers" hidden role="status">No matches in this list. Try a different name or topic.</p>
+ <a class="textlink" href="https://minerallo.github.io/website_MP/files/publications.html#record-papers" target="_blank" rel="noopener noreferrer">Full publication list</a>
+</div>
+</main>
+<footer class="wrap sitefoot">
+ <div class="eu"><svg role="img" aria-label="European Union emblem" viewBox="0 0 120 80"><rect width="120" height="80" fill="#003399"/><defs><path id="star" d="M0-4.44 1-1.38 4.22-1.37 1.61.52 2.61 3.59 0 1.7-2.61 3.59-1.61.52-4.22-1.37-1-1.38Z" fill="#fc0"/></defs><g transform="translate(60 40)"><use href="#star" y="-26.667"/><use href="#star" y="26.667"/><use href="#star" x="-26.667"/><use href="#star" x="26.667"/><use href="#star" x="-13.333" y="-23.094"/><use href="#star" x="13.333" y="-23.094"/><use href="#star" x="-13.333" y="23.094"/><use href="#star" x="13.333" y="23.094"/><use href="#star" x="-23.094" y="-13.333"/><use href="#star" x="23.094" y="-13.333"/><use href="#star" x="-23.094" y="13.333"/><use href="#star" x="23.094" y="13.333"/></g></svg><strong>Funded by<br>the European Union</strong></div>
+
+ <div class="grant"><a href="https://cordis.europa.eu/project/id/101266362" target="_blank" rel="noopener noreferrer">Marie Skłodowska-Curie Postdoctoral Fellowship</a>Grant 101266362 · September 2026 to August 2028</div>
+ <a class="footlink" href="msca_sphere.html">About SPHERE</a>
+
+</footer>
+
+<script>(()=>{
+ const one=id=>document.getElementById(id),nav=one('navlinks'),toggle=one('navbtn');
+ function setMenu(open){
+  nav.classList.toggle('is-open',open);
+  toggle.setAttribute('aria-expanded',open);
+  toggle.querySelector('use').setAttribute('href',open?'#cross':'#menu');
+ }
+ toggle.onclick=()=>setMenu(!nav.classList.contains('is-open'));
+ document.addEventListener('click',e=>{if(!toggle.contains(e.target))setMenu(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('is-open')){setMenu(false);toggle.focus()}});
+ document.addEventListener('focusin',e=>{if(!e.target.closest('.sitehead'))setMenu(false)});
+ window.addEventListener('pageshow',()=>setMenu(false));
+ const panes=[...document.querySelectorAll('[data-section]')], links=[...document.querySelectorAll('[data-pane]')];
+ const search=one('paperQuery');
+ function filter(){
+  const all=[...document.querySelectorAll('.paperlist li,.conference')],fold=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const terms=fold(search.value.trim()).split(/\s+/);
+  for(const li of all){
+    const s=fold([...li.children].slice(0,2).map(e=>e.textContent).join(' '));
+    li.hidden=terms.some(t=>!s.includes(t));
+    const topic=li.querySelector('.topic');
+    if(topic&&terms[0]&&!li.hidden&&terms.some(t=>fold(topic.querySelector('strong').textContent).includes(t)&&!fold(topic.querySelector('summary').textContent).includes(t)))topic.open=true;
+  }
+  one('emptyPapers').hidden=all.some(e=>!e.hidden&&!e.closest('[data-section]').hidden);
+ }
+ if(search)search.oninput=filter;
+ if(!panes.length)return;
+ function select(hash,scroll=false){
+  const section=panes.find(el=>el.dataset.section===hash||el.querySelector('[id="'+CSS.escape(hash)+'"]'))||panes[0];
+  for(const pane of panes)pane.hidden=pane!==section;
+  for(const a of links)if(a.dataset.pane===section.dataset.section)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+  if(search)filter();
+  if(scroll){window.scrollTo({top:0,behavior:'instant'})}
+ }
+ links.forEach(a=>a.onclick=e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+  e.preventDefault();if(location.hash!==a.hash)history.pushState(null,'',a.hash);
+  select(a.dataset.pane,true);
+ });
+ select(location.hash.slice(1));
+ window.addEventListener('hashchange',()=>select(location.hash.slice(1),true));
+})();
+</script>
+
+
+</body>
+</html>
