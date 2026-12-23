@@ -1,0 +1,296 @@
+.trenches main a{color:#20598e;text-decoration:underline;text-underline-offset:3px}
+.trenches h1{font-size:clamp(2.7rem,6vw,5.7rem)}
+.trenches h2{font:500 2.2rem/1.15 var(--display);margin-bottom:1rem}
+.trenches main p{max-width:85ch;margin-bottom:1rem}
+.trenches section{border-top:1px solid #bdccd4;padding-top:2rem;margin-top:2.5rem}
+.filters{display:flex;align-items:end;gap:.8rem;flex-wrap:wrap}
+.filters{margin-bottom:1.3rem}
+.filters label{flex:1;font-size:.88rem;font-weight:600}
+.filters :is(input,select,button){display:block;padding:.65rem .8rem;font:400 1rem var(--type);border:1px solid #b1c4d3;background:white;color:var(--ink);border-radius:3px;height:44px}
+.filters :is(input,select){margin-top:.35rem;width:100%;min-width:155px}
+.filters #export{background:var(--ink);color:white}
+.trenches button{cursor:pointer}
+.atlasGrid{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(280px,1fr);gap:1.75rem}
+#worldMap{background:#e6f0f6;display:block;width:100%;height:auto}
+#dots [data-id]{cursor:pointer}
+.note,figcaption,#stats,#count{color:var(--muted);font-size:.91rem;margin-top:.7rem}
+#detail{background:#102d46;color:white;padding:1.35rem;font-size:.95rem}
+#detail h2{font-size:1.9rem;margin:.4rem 0}
+#detail a{color:#c9e6ff}
+#detail dl{margin:1rem 0;border-top:1px solid #ffffff50}
+#detail dl div{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid #ffffff36}
+#detail dd{margin:0;text-align:right}
+.scroll{max-height:400px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.68rem;white-space:nowrap;border-bottom:1px solid #d2dfe7}
+th{position:sticky;top:0;background:#e7eff4}
+tbody tr{cursor:pointer}
+tbody tr:hover,tr.selected{background:#d9e9f7}
+td button{color:#154e88;text-decoration:underline}
+#sections ul{padding-left:1.15rem;line-height:2}
+#sections .enlarge{aspect-ratio:1817/720;border-radius:0}
+@media(max-width:850px){.atlasGrid{grid-template-columns:1fr}.filters label{flex-basis:45%}.filters input{min-width:0}}
+.trenches [hidden],.embedded .sitehead,.embedded .sitefoot,.embedded .pageheading{display:none!important}
+.embedded main.wrap{width:95%;padding:1rem 0}
+.trenches .switch{flex-wrap:wrap}
+.areaTools label{max-width:230px}
+#openPlot,#brush[aria-pressed=true]{background:#184e78;color:white}
+#worldMap.drawing,#worldMap.drawing *{cursor:crosshair;touch-action:none}
+#analysis{margin:1.5rem 0;background:white;padding:clamp(12px,2vw,30px);border:1px solid #ccd9e3;border-radius:6px}
+.trenches summary{cursor:pointer;color:#184e78;font-weight:600;padding:.6rem 0}
+#analysis summary{font:500 1.8rem var(--display);color:var(--ink)}
+#metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:1rem;margin:1rem 0}
+#metrics div{padding:.8rem 1rem;background:#eef4f8;font-size:.94rem}
+#metrics b{display:block}
+#chart svg{width:100%;height:auto;display:block;stroke:none}
+#chart text{font:14px var(--type);fill:#425a71;stroke:none;text-anchor:middle;font-variant-numeric:tabular-nums}
+#chart .yTick{text-anchor:end}
+#chart .axisLabel{font-weight:600;fill:var(--ink)}
+#chart .line{cursor:crosshair}
+#chart .line circle{cursor:inherit}
+#chart circle,#chart rect{cursor:pointer}
+#chart :is(circle,rect):hover{fill:#d5612b}
+#probe{display:block;text-align:center;font-weight:600;color:#184e78}
+#detail a{display:inline-block;margin:.4rem .6rem 0 0}
+.trenches .filters label{min-width:0;flex-basis:155px}
+.trenches .filters :is(input,select){min-width:0}
+#analysis .filters label:has(#viewPlot){flex-basis:260px}
+#mechanics tbody tr{cursor:default}
+@media(max-width:600px){.trenches .filters label{flex-basis:100%}.trenches .switch{gap:1rem}.trenches .atlasGrid>*{min-width:0}}
+.trenches main.wrap{width:min(95%,1580px);padding-top:1.5rem}
+.trenches .pageheading h1{font-size:clamp(2.3rem,4vw,3.6rem)}
+.trenches .pageheading p{font-size:1rem;max-width:100ch}
+.trenches .editorial>.switch{margin:.5rem 0 1rem}
+.trenches .filters{margin-bottom:.55rem;gap:.55rem}
+.trenches .filters :is(button,input,select){font-size:.91rem;height:39px;padding:.35rem .6rem}
+.trenches button:hover,.trenches .filters button[aria-pressed=true]{background:#16496f;color:white}
+.trenches button:disabled{opacity:.45;cursor:default}
+.workspace{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1rem;align-items:start}
+.workspace>*{min-width:0}
+.mapPanel,#analysis{background:white;border:1px solid #ccd9e3;padding:1rem;border-radius:6px;margin:0}
+.mapFrame{overflow:hidden;border:1px solid #cadce7}
+#worldMap{aspect-ratio:2;user-select:none;-webkit-user-select:none}
+#worldMap image{pointer-events:none}
+#worldMap.drawing *{pointer-events:none}
+.plotHeading{display:flex;align-items:center;justify-content:space-between;gap:.65rem;margin:1rem 0 .35rem;scroll-margin-top:1rem}
+#plotSample:not(:empty){display:block;margin-top:.15rem;font:500 .82rem/1.4 var(--type);color:#456079;font-variant-numeric:tabular-nums}
+.dock #plotSample{color:#9fddce}
+#analysis h3{font:600 1.04rem/1.35 var(--type);letter-spacing:0;margin:0}
+#resizePlot{display:inline-flex;align-items:center;gap:.4rem;flex:none;color:#184e78;border:1px solid #b1c4d3;border-radius:3px;min-height:36px;padding:.36rem .65rem;font:600 .86rem var(--type)}
+#resizePlot:hover,#analysis.wide #resizePlot{color:white;background:#184e78}
+#analysis.wide #resizePlot:hover{background:#102d46}
+@media(min-width:971px){
+ .workspace:has(#analysis.wide[open]){grid-template-columns:minmax(0,1fr)}
+ .workspace #analysis.wide[open]{grid-row:1}
+ .workspace:has(#analysis.wide[open]) .mapPanel{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);column-gap:1.2rem;align-items:start}
+ .workspace .mapPanel>*{grid-column:1}
+ .workspace .mapPanel #detail{grid-column:2;grid-row:2/4}
+ .workspace .mapPanel .mapTools:last-of-type{grid-column:2;grid-row:1}
+}
+@media(max-width:480px){
+ #chart text{font-size:12px}
+ #resizePlot{padding:.45rem;font-size:.8rem}
+ .plotHeading{flex-wrap:wrap}
+}
+#analysis summary{padding-top:0;font-size:1.55rem}
+#metrics{grid-template-columns:1fr 1fr;font-size:.86rem;gap:.4rem;margin:.6rem 0}
+#metrics div{font-size:.83rem;padding:.6rem}
+.workspace .filters.mapTools button{font-size:.84rem;height:34px;padding:.32rem .6rem}
+.trenches .workspace .note{font-size:.83rem;margin:.4rem 0 .6rem}
+#detail{padding:.9rem 1rem;font-size:.88rem}
+#detail h2{display:inline;font:600 1rem var(--type);margin:0 .7rem}
+#detail dl{margin:.5rem 0;display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+#detail p{margin:0}
+#detail dl div{padding:.25rem 0}
+#count{max-width:none;font-weight:600}
+#mapFields{padding:.65rem .9rem .8rem;background:#e9f0f6;border-block:1px solid #cad9e5;margin-bottom:1rem}
+#mapFields .filters{margin:0;gap:.5rem .85rem}
+#mapFields .quakeToggle{display:flex;align-items:center;gap:.5rem;min-height:39px;flex:0 0 auto;cursor:pointer}
+#mapFields input[type=checkbox]{width:17px;height:17px;margin:0;accent-color:#16496f;cursor:pointer}
+#mapFields #resetLayers{font-size:.85rem}
+#mapFields #eqTools{margin-top:.55rem;border-top:1px solid #cad9e5}
+#eqTools summary{font-size:.84rem;padding:.4rem 0 0}
+#eqTools[open] summary{margin-bottom:.2rem}
+#mapFields #eqTools label{flex-basis:130px}
+.mapFrame{position:relative}
+#mapReadout{position:absolute;bottom:.35rem;left:.35rem;right:.35rem;pointer-events:none;width:fit-content;max-width:calc(100% - .7rem);padding:.3rem .6rem;background:#112d45ed;color:white;font-size:.81rem;line-height:1.38;border-radius:3px}
+#mapReadout:empty{display:none}
+#mapReadout.top{bottom:auto;top:.35rem}
+#worldMap.seismic #dots [data-id]{fill-opacity:.72}
+#worldMap.seismic #dots [data-id]:hover{fill-opacity:1}
+#mapKey{margin-top:.6rem;font-size:.84rem;font-variant-numeric:tabular-nums}
+.keyRow,.keyRow span{display:flex;align-items:center;gap:.35rem}
+.keyRow{flex-wrap:wrap;gap:.16rem .8rem;padding:.18rem 0}
+.keyRow span{white-space:nowrap}
+.keyRow i{display:inline-block;flex:none;width:var(--d,10px);height:var(--d,10px);border-radius:50%;background:var(--c,#395773)}
+.keyRow .unknown{border-radius:0}
+.keyRow .diamond{transform:rotate(45deg);border-radius:0;background:none;border:3px solid var(--c);margin:0 .12rem}
+#modelKey,#quakeKey{margin-top:.25rem;padding-top:.35rem;border-top:1px solid #d8e2eb}
+#quakeKey:before{content:"";width:8px;height:8px;flex:none;border-radius:50%;background:#d41656}
+#modelMarks path{pointer-events:stroke}
+#quakes circle:hover,#modelMarks path:hover{stroke:#142b43;opacity:1}
+#detail dl div{flex-wrap:wrap;gap:0 .5rem}
+#worldMap.drawing #modelMarks path{pointer-events:none}
+.mapDisplay{min-width:0}
+@media(max-width:840px){
+ #mapFields{padding:.55rem .65rem}
+ #mapFields .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem .65rem}
+ #mapFields .filters :is(input,select,button){font-size:.84rem;padding-inline:.3rem}
+ #mapFields .quakeToggle{justify-self:center}
+ #mapFields #resetLayers{grid-column:1/-1;justify-self:end;height:30px;padding-inline:.55rem}
+ #mapFields #eqTools label:last-child{grid-column:1/-1}
+}
+@media(max-width:359px){
+ #mapFields .filters{grid-template-columns:minmax(0,1fr)}
+ #mapFields .quakeToggle{justify-self:start}
+ #mapFields #resetLayers{justify-self:stretch}
+}
+#analysis #cursor{padding:0}
+@media(max-width:970px){.workspace{grid-template-columns:1fr}.mapPanel{display:contents}.workspace #analysis{grid-row:4}.workspace{gap:.4rem}.workspace .mapTools{margin:0}.workspace .note{margin:0}.workspace #detail{grid-row:6}}
+@media(max-width:580px){#detail dl{grid-template-columns:1fr}.trenches .filters label{flex-basis:135px}.workspace .filters.mapTools{gap:.25rem}.workspace .filters.mapTools button{padding:.2rem .38rem}#metrics div{font-size:.79rem}#analysis{padding:.7rem}}
+#worldMap{stroke:none}
+#worldMap [data-id]:hover{stroke:#07192a;stroke-width:3}
+#chart svg path{pointer-events:none}
+#analysis .filters button[aria-pressed=true]{background:#174d74;color:white}
+.embedded{background:#f7fafd}
+.embeddedHeading{display:none}
+.embedded .embeddedHeading{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1rem;flex-wrap:wrap}
+.embeddedHeading h2{margin:0;font-size:clamp(1.75rem,3.2vw,2.25rem)}
+.trenches #standaloneAtlas{display:inline-flex;align-items:center;gap:.55rem;min-height:42px;padding:.5rem .9rem;border-radius:4px;color:white;background:#142f48;font-size:.94rem;font-weight:580;text-decoration:none}
+.trenches #standaloneAtlas:hover{background:#23578b}
+.trenches .pageheading .kicker{font-size:.83rem}
+.embedded .switch{margin-top:0}
+
+#pairControls{padding:.65rem;background:#eef4f8;margin:.7rem 0}
+#pairStats{font-size:.9rem;font-variant-numeric:tabular-nums;color:#254965}
+#pairControls .filters label{flex-basis:115px}
+#pairFields #swapAxes{font-size:1.1rem}
+#pairControls #mapPair{color:white;background:#174d74}
+:is(#pairFields,#pairControls) select{font-size:.84rem}
+@media(max-width:460px){#pairControls .filters label{flex-basis:100%}#pairFields #swapAxes{height:30px}}
+
+.multiTools{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin:.6rem 0}
+.multiTools details{min-width:0;background:white;border:1px solid #c9d8e3;border-radius:4px;padding:.45rem .65rem;align-self:start}
+#analysis .multiTools summary{font:600 .9rem var(--type);color:#15466c;padding:.25rem 0}
+.multiTools label{display:flex;align-items:baseline;gap:.5rem;padding:.32rem .15rem;font-size:.86rem;cursor:pointer;line-height:1.35}
+.multiTools label:has(:checked){background:#e4f2fa}
+.multiTools input[type=checkbox]{flex:none;accent-color:#15588a}
+#sourcePick,.statList{max-height:13rem;overflow:auto;overflow-wrap:anywhere}
+#sourceSearch{flex:1;min-width:100px}
+.statList div{margin:.28rem 0}
+.statList i{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;margin-right:.45rem}
+@media(max-width:720px){.multiTools{grid-template-columns:1fr}}
+
+/* Earth Explorer analysis dock. Standalone atlas and export retain their own styling. */
+html:has(.dock),body.trenches.dock{color-scheme:dark;background:#0b202e;color:#dbeaf1;--ink:#edf6fb;--muted:#adc5d4;--paper:#0b202e;--line:#2d485b;--sea:#8bddce;font-size:14px;line-height:1.45}
+.dock main.wrap{width:100%;padding:0 14px 1rem}
+.dock #dockTabs{display:flex;position:sticky;top:0;z-index:5;align-items:stretch;gap:clamp(6px,2.4vw,22px);border-bottom:1px solid #365164;margin:0 -14px .65rem;padding:0 14px;background:#0b202e}
+.dock #dockTabs button{flex:0 1 auto;font:580 clamp(12px,3.05vw,15px)/1.24 var(--type);letter-spacing:0;color:#afc6d3;min-height:44px;padding:.36rem 0;border-bottom:2px solid transparent}
+.dock #dockTabs button[aria-pressed=true]{border-color:#89dfcc;color:#b1f9e8}
+.dock .embeddedHeading,.dock .switch,.dock #analysisName,.dock main>section,
+.dock:not([data-dock=filters]) :is(#map,#mapFields,.extras,#count),.dock:not([data-dock=plot]) #analysis{display:none}
+.dock[data-dock=profiles] #profiles,.dock[data-dock=sources] :is(#sections,#mechanics,#atlasMethods),.dock .workspace{display:block}
+.dock main>section,.dock .mapPanel,.dock #analysis{background:transparent;border:0;margin:0;padding:0;scroll-margin-top:52px}
+.dock main>section+section{padding-top:.75rem}
+.dock main a,.dock td button,.dock #probe,.dock #pairStats,.dock #strengthStats,.dock main summary,.dock #analysis .multiTools summary{color:#b1def3}
+.dock main a:hover{color:white}
+.dock main h2:not(#detail h2){font-size:1.45rem}
+.dock main p,.dock main section,.dock main summary,.dock #analysis summary{font:400 .91rem/1.5 var(--type);letter-spacing:0;color:#c9dfeb}
+.dock main summary,.dock #analysis summary{font-weight:600;cursor:pointer}
+.dock .filters{margin:0 0 .56rem;gap:.48rem}
+.dock .filters label{font-size:.78rem;color:#b9d2df;flex-basis:126px}
+.dock .filters :is(input,select,button),.dock #resizePlot,.dock .filters #export{color:#e2f1f9;background:#122f42;min-width:0;border:1px solid #375569;height:34px;padding:.34rem .45rem;font-size:.84rem;border-radius:5px}
+.dock .filters :is(input,select){margin-top:.15rem}
+.dock .filters button:hover,.dock #resizePlot:hover{background:#22506a}
+.dock :is(#metrics div,#mapFields,.multiTools details,#detail,th,.multiTools label:has(:checked),tbody tr:hover,tr.selected){background:#123044;border-color:#325266;color:#e4f1f7}
+.dock #detail,.dock #mapFields{margin-bottom:.7rem}
+.dock td,.dock th{border-color:#304759;font-size:.82rem}
+.dock .plotContent{display:flex;flex-direction:column}
+.dock:not([data-dock=plot]) #analysis{display:none!important}
+.dock .plotContent>.filters:has(#viewPlot){order:-10;display:grid;grid-template-columns:minmax(0,1fr) auto}
+.dock :is(#pairFields,#pairControls):not([hidden]){display:contents}
+.dock #pairFields .filters:has(#pairX){order:-9;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.dock #pairFields #swapAxes{height:34px}
+.dock #analysis .multiTools{order:-8;margin:0;grid-template-columns:1fr 1fr}
+.dock #analysis .multiTools details{padding:.22rem .46rem;overflow-wrap:anywhere}
+.dock #analysis .multiTools details[open]{grid-column:1/-1}
+.dock #analysis .multiTools summary{font-size:.8rem;line-height:1.35}
+.dock #analysis .plotHeading{order:-7;margin:.56rem 0 .1rem;gap:5px}
+.dock #analysis h3{font-size:.89rem;color:#e3f2fa}
+.dock #resizePlot{font-size:.78rem;min-height:29px;height:29px;padding:.24rem .5rem}
+.dock #chart{order:-6;font-size:.9rem}
+.dock #chart text{fill:#bdd5e1}
+.dock #chart path[stroke="#d0dce6"]{stroke:#2b4658}
+.dock #chart circle[stroke="#081d29"]{stroke:white;stroke-width:2}
+.dock #chart :is(rect,circle):hover{fill:#ffdf9d}
+.dock #chart [stroke="#126e77"]{stroke:#77d4c3}
+.dock #chart [fill="#126e77"]{fill:#77d4c3}
+.dock #chart [fill="#24669a"]{fill:#5eaccf}
+.dock #probe{order:-5;font-size:.84rem;overflow-wrap:anywhere}
+.dock #pairStats,.dock #timeTools{order:-4;font-size:.83rem}
+.dock .plotContent>details{border-block:1px solid #284659;margin:.52rem 0;padding:.48rem 0}
+.dock #eqTools{padding:.4rem 0}
+.dock #analysis .filters a{display:none}
+.dock #analysis .note,.dock main .note{color:#acc6d5}
+.dock #chartNote{order:2}
+.dock .mapDisplay,.dock .mapPanel,.dock #analysis,.dock .filters>*{min-width:0}
+.dock :focus-visible{outline:2px solid #f5c67c;outline-offset:2px}
+
+.dock .plotContent>*{min-width:0}
+.dock .plotContent>.filters:has(#viewPlot){margin-bottom:.24rem}
+.dock .plotContent>.filters:has(#viewPlot) label{font-size:0}
+.dock #pairFields .filters:has(#pairX){margin-bottom:.42rem}
+.dock #pairStats{border-top:1px solid #284659;padding-top:.32rem}
+.dock #probe:empty{display:none}
+.dock #probe{margin:.26rem 0;color:#a4e9d8}
+.dock #analysis .filters .quakeToggle,.dock .filters input[type=checkbox]{width:auto}
+.dock .filters button:disabled{opacity:.55}
+.dock #analysis .plotHeading{margin:.36rem 0 0}
+.dock #analysis .multiTools details:not([open]){white-space:nowrap;overflow:hidden}
+.dock #analysis .multiTools details:not([open]) summary{overflow:hidden;text-overflow:ellipsis}
+.dock #analysis .multiTools details[open]{order:1}
+.dock #analysis .multiTools:has(details[open]) details:not([open]){grid-column:1/-1}
+.dock main>section{overflow-wrap:anywhere}
+@media(max-width:380px){
+ .dock main.wrap{padding-inline:9px}
+ .dock #dockTabs{margin-inline:-9px;padding-inline:9px}
+ .dock #analysis .multiTools summary{font-size:.75rem}
+ .dock #analysis .filters select{padding:.15rem;font-size:.8rem}
+}
+
+.dock .workspace .mapPanel{display:none!important}
+.dock #map>label:has(#margin),.dock #map #clearAtlas{display:none}
+.dock .filters button[aria-pressed=true]{color:#d1ffef;background:#1a524d}
+.dock #analysis .plotContent>.filters:has(#viewPlot) label{font-size:0}
+.dock main :is(#sourcePick,#extraFields) label{color:#dbe9f1}
+
+.dock #chart .linkedPoint{fill:#ffe391;stroke:#fff1b8;stroke-width:3px;opacity:1}
+.dock #plotHover,.dock #gridWarning{order:-5;color:#ffdb98;font-size:.84rem;overflow-wrap:anywhere}
+.dock #plotHover{padding:.35rem 0}
+
+#mapFields .quickPair{flex-basis:240px;grid-column:1/-1}
+#mapFields .quickPair select{color:#154c78;background-color:#fff;border-color:#87a8c2}
+.dock #mapFields .quickPair{display:none}
+#analysis #viewPlot optgroup{font-style:normal}
+
+#pairControls h4{margin:1rem 0 .65rem;font:600 1rem/1.3 var(--type)}
+body:not(.dock) .plotContent{padding-top:.65rem}
+body:not(.dock) #analysis .filters:has(#viewPlot),
+body:not(.dock) #pairFields .filters{display:grid;align-items:end;gap:.55rem;grid-template-columns:minmax(0,1fr) auto;margin-bottom:.6rem}
+body:not(.dock) #pairFields .filters{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+body:not(.dock) #pairFields #swapAxes{height:39px}
+body:not(.dock) #pairFields label,body:not(.dock) #analysis label:has(#viewPlot){min-width:0}
+body:not(.dock) #pairFields .multiTools{grid-template-columns:repeat(2,minmax(0,1fr));margin:.45rem 0}
+body:not(.dock) #pairFields details[open]{grid-column:1/-1}
+body:not(.dock) #pairFields .multiTools summary{padding:.1rem 0;font-size:.85rem}
+body:not(.dock) #pairStats{border-bottom:1px solid #c9d8e3;padding-bottom:.7rem}
+body:not(.dock) #pairControls{margin-top:.65rem}
+body:not(.dock) .plotHeading{margin-top:.65rem}
+body:not(.dock) #analysis summary#analysisName{font-size:1.48rem}
+body:not(.dock) #analysis #eqTools summary{font:600 .92rem/1.3 var(--type)}
+@media(max-width:580px){
+ body:not(.dock) #pairFields .filters,body:not(.dock) #analysis .filters:has(#viewPlot){gap:.32rem}
+ body:not(.dock) #analysis :is(#viewPlot,#pairX,#pairY,#plotCSV,#swapAxes){font-size:.8rem;padding-inline:.34rem}
+ body:not(.dock) #pairFields .multiTools details{padding:.4rem}
+ body:not(.dock) #pairFields .multiTools summary{font-size:.76rem}
+}

@@ -1,0 +1,8 @@
+Institutional marks remain the property of their respective owners. Used for affiliation identification only.
+Roma Tre and LET — institutional artwork supplied in the GeoMod 2027 website assets.
+gfz.svg https://www.gfz.de/_assets/addb558b1d0e21da17cab6423afccec8/Images/AtomicDesign/v1.5/logos/gfz/default_en.svg
+graz.svg https://static.uni-graz.at/_assets/ad3b1d899ce171dcc9754695b3eee153/Icons/UniGraz/Header/universitaet_graz_we_work_for_tomorrow_logo.svg
+csu.svg https://static.colostate.edu/logo/reslogo-v2/assets/img/csu-responsive-symbol.min.svg
+bicocca.png https://www.disat.unimib.it/sites/default/files/logo.png
+cnrs.svg https://www.cnrs.fr/sites/default/files/logo/logo.svg
+cerege.png https://www.cerege.fr/wp-content/uploads/2022/05/Logo-CEREGE-Sans-Baseline_300x100px.png

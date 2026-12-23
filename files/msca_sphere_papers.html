@@ -176,6 +176,9 @@ summary{cursor:pointer;color:var(--sea);font-weight:600}
 }
 @media(max-width:410px){.switch a{font-size:.885rem;padding:.5rem .59rem}.switch a span{display:none}}
 </style>
+<link rel="stylesheet" href="./sphere/editorial.css">
+<link rel="stylesheet" href="./sphere/navigation.css">
+<script defer src="./sphere/navigation.js"></script>
 </head>
 <body class="papers" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -209,49 +212,49 @@ summary{cursor:pointer;color:var(--sea);font-weight:600}
  <div class="head-inner">
   <a href="msca_sphere.html" class="wordmark" aria-label="SPHERE project"><svg aria-hidden="true"><use href="#mark"/></svg>SPHERE</a>
   <button id="navbtn" aria-controls="navlinks" aria-expanded="false">Menu<svg aria-hidden="true"><use href="#menu"/></svg></button>
-  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html">Progress</a><a href="msca_sphere_papers.html" aria-current="page">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
+  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html">Updates</a><a href="msca_sphere_papers.html" aria-current="page">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
   <a class="menu-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a>
  </div>
 </header>
 <main id="main"><div class="wrap editorial">
- <div class="pageheading"><h1>Papers</h1><p>Open a question to see the paper title or research topic.</p></div>
+ <div class="pageheading"><h1>Papers</h1><p>Research supported by SPHERE and earlier publications on tectonics, mantle dynamics and surface processes.</p></div>
  <div class="filterhead">
   <nav class="switch" aria-label="Papers"><a href="#sphere" data-pane="sphere">SPHERE <span>7</span></a><a href="#other" data-pane="other">Earlier work <span>13</span></a><a href="#conference" data-pane="conference">Conferences</a></nav>
-  <label class="query"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" id="paperQuery" aria-label="Search by author, question or title" placeholder="Search this list"></label>
+  <label class="query"><svg aria-hidden="true"><use href="#search"/></svg><input type="search" id="paperQuery" aria-label="Search all papers and abstracts by author, topic or title" placeholder="Search all papers and abstracts"></label>
  </div>
+ <div id="spResults" hidden><span role="status"></span><button type="button">Clear search</button></div>
  <section data-section="sphere" id="sphere">
-  <h2>Work in progress</h2>
-  <p>These manuscripts acknowledge SPHERE. Some are still being written. Others have been sent to a journal.</p>
+  <h2>Manuscripts in preparation or submitted</h2>
+  <p>These manuscripts acknowledge support from the SPHERE fellowship.</p>
  <ol class="paperlist">
- <li><span>Koptev et al.</span><details class="topic"><summary>Why is East Africa splitting apart?</summary><strong>A multicomponent geodynamic framework for the development of the East African Rift System</strong></details><a href="https://doi.org/10.17632/6gf3grtv6g.2" target="_blank" rel="noopener noreferrer">Dataset</a></li>
- <li><span>Yuan et al.</span><details class="topic"><summary>How did layers of rock stack up and flow deep inside the growing Himalayas?</summary><strong>Coevolution of duplexing and crustal flow during Himalayan growth</strong></details><a href="https://doi.org/10.21203/rs.3.rs-6922355/v1" target="_blank" rel="noopener noreferrer">Preprint</a></li>
- <li><span>Dong et al.</span><details class="topic"><summary>How can a rising column of hot rock inside Earth split into branches?</summary><strong>Branching mantle plumes in convection models</strong></details></li>
- <li><span>C. Luo et al.</span><details class="topic"><summary>How have the Himalayas and Tibet risen and worn away over time?</summary><strong>Cenozoic uplift and erosion across the Himalaya and Tibet</strong></details></li>
- <li><span>Su et al.</span><details class="topic"><summary>How do moving faults, flowing rock and erosion shape southeastern Tibet?</summary><strong>Lower-crustal flow, fault propagation and erosion in southeastern Tibet</strong></details></li>
- <li><span>Fisch et al.</span><details class="topic"><summary>How does a sinking plate affect the way rock is squeezed together behind it?</summary><strong>Slab dynamics and shortening within the trailing plate</strong></details></li>
- <li><span>T. Luo et al.</span><details class="topic"><summary>How can rising mountains shift the places where the greatest variety of species live?</summary><strong>Mountain growth and the migration of biodiversity hotspots</strong></details></li>
+ <li><span>Koptev et al.</span><details class="topic"><summary>Tectonic controls on the East African Rift System</summary><strong>A multicomponent geodynamic framework for the development of the East African Rift System</strong></details><a href="https://doi.org/10.17632/6gf3grtv6g.2" target="_blank" rel="noopener noreferrer">Dataset</a></li>
+ <li><span>Yuan et al.</span><details class="topic"><summary>Duplexing and crustal flow in the Himalayas</summary><strong>Coevolution of duplexing and crustal flow during Himalayan growth</strong></details><a href="https://doi.org/10.21203/rs.3.rs-6922355/v1" target="_blank" rel="noopener noreferrer">Preprint</a></li>
+ <li><span>Dong et al.</span><details class="topic"><summary>Branching of mantle plumes</summary><strong>Branching mantle plumes in convection models</strong></details></li>
+ <li><span>C. Luo et al.</span><details class="topic"><summary>Cenozoic uplift and erosion of the Himalayan–Tibetan orogen</summary><strong>Cenozoic uplift and erosion across the Himalaya and Tibet</strong></details></li>
+ <li><span>Su et al.</span><details class="topic"><summary>Fault propagation, crustal flow and erosion in southeastern Tibet</summary><strong>Lower-crustal flow, fault propagation and erosion in southeastern Tibet</strong></details></li>
+ <li><span>Fisch et al.</span><details class="topic"><summary>Slab dynamics and intraplate shortening</summary><strong>Slab dynamics and shortening within the trailing plate</strong></details></li>
+ <li><span>T. Luo et al.</span><details class="topic"><summary>Mountain building and the migration of biodiversity hotspots</summary><strong>Mountain growth and the migration of biodiversity hotspots</strong></details></li>
  </ol>
- <p class="statusNote">As of December 2026, the project has no journal articles listed as published.</p>
+ <p class="statusNote">Publication status updated in December 2026.</p>
  </section>
  <section data-section="other" id="other" hidden><h2>Earlier publications</h2><p>These published papers provide background for the project.</p>
  <ol class="paperlist">
-   <li><span>Sharma et al. · 2026</span><details class="topic"><summary>What happens when different kinds of crust sink together beneath another plate?</summary><strong>Subduction dynamics driven by crustal heterogeneities in the subducting plate</strong></details><a href="https://doi.org/10.3389/feart.2026.1843183" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Lei et al. · 2026</span><details class="topic"><summary>How does the breakup of a continent shape the shallow seafloor where coral reefs can grow?</summary><strong>Geodynamic controls on the habitable basement of shallow coral reefs at rifted continental margins</strong></details><a href="https://doi.org/10.1016/j.epsl.2026.120073" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Li et al. · 2026</span><details class="topic"><summary>Could sinking plates and rising hot rock explain volcanoes far from plate boundaries?</summary><strong>Intraplate volcanism driven by slab‐plume interaction: Numerical modeling and its application to the Eifel, Massif Central and Hainan volcanic areas</strong></details><a href="https://doi.org/10.1029/2025JB032799" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Li et al. · 2026</span><details class="topic"><summary>How do old mountain belts influence where a continent begins to split?</summary><strong>The impact of orogenic inheritance on rifted margin formation</strong></details><a href="https://doi.org/10.1029/2025TC009156" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Koptev et al. · 2026</span><details class="topic"><summary>Can rising hot rock deep inside Earth break a continent apart?</summary><strong>Numerical modeling of purely active (plume-produced) continental rifting and break-up</strong></details><a href="https://doi.org/10.1029/2025JB033048" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Roy et al. · 2025</span><details class="topic"><summary>What can earthquake waves tell us about how rock flows near Earth’s core?</summary><strong>Lowermost mantle flow at thermochemical piles constrained by shear wave anisotropy: Insights from combined geodynamic and mantle fabric simulations at global scale</strong></details><a href="https://doi.org/10.1029/2025GC012510" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Roy et al. · 2025</span><details class="topic"><summary>Why is rising mantle rock less hot than the temperature jump near Earth’s core might suggest?</summary><strong>Modeling anisotropic signature of slab-induced mantle plumes from thermochemical piles in the lowermost mantle</strong></details><a href="https://doi.org/10.1029/2024GL113299" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Steinberger et al. · 2025</span><details class="topic"><summary>Why do rising columns of hot rock lose so much of their temperature contrast?</summary><strong>Why are plume excess temperatures much less than the temperature drop across the lowermost-mantle thermal boundary layer?</strong></details><a href="https://doi.org/10.1029/2024JB030111" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Yuan et al. · 2024</span><details class="topic"><summary>How do rainfall, erosion and the movement of rock interact as mountains grow?</summary><strong>Coordination between deformation, precipitation, and erosion during orogenic growth</strong></details><a href="https://doi.org/10.1038/s41467-024-54690-4" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Pons et al. · 2023</span><details class="topic"><summary>Why does the land far from the Andes break into separate mountain ranges and basins?</summary><strong>Localization of deformation in a non-collisional subduction orogen: The roles of dip geometry and plate strength on the evolution of the broken Andean foreland, Sierras Pampeanas, Argentina</strong></details><a href="https://doi.org/10.1029/2023TC007765" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Pons et al. · 2022</span><details class="topic"><summary>How could a steeper sinking plate have helped build the Central Andes?</summary><strong>Hindered trench migration due to slab steepening controls the formation of the Central Andes</strong></details><a href="https://doi.org/10.1029/2022JB025229" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Rodriguez Piceda et al. · 2022</span><details class="topic"><summary>What controls temperatures in the rocks beneath the southern Central Andes?</summary><strong>Controls of the lithospheric thermal field of an ocean-continent subduction zone: the southern Central Andes</strong></details><a href="https://doi.org/10.2113/2022/2237272" target="_blank" rel="noopener noreferrer">DOI</a></li>
-   <li><span>Liu et al. · 2022</span><details class="topic"><summary>What determines where rocks in front of a mountain belt buckle or slide over each other?</summary><strong>Controls of the Foreland Deformation Pattern in the Orogen–Foreland Shortening System: Constraints from High-Resolution Geodynamic Models</strong></details><a href="https://doi.org/10.1029/2021TC007121" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Sharma et al. · 2026</span><details class="topic"><summary>Crustal heterogeneity in subducting plates</summary><strong>Subduction dynamics driven by crustal heterogeneities in the subducting plate</strong></details><a href="https://doi.org/10.3389/feart.2026.1843183" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Lei et al. · 2026</span><details class="topic"><summary>Rifted margin evolution and coral reef habitats</summary><strong>Geodynamic controls on the habitable basement of shallow coral reefs at rifted continental margins</strong></details><a href="https://doi.org/10.1016/j.epsl.2026.120073" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Li et al. · 2026</span><details class="topic"><summary>Slab–plume interactions and intraplate volcanism</summary><strong>Intraplate volcanism driven by slab‐plume interaction: Numerical modeling and its application to the Eifel, Massif Central and Hainan volcanic areas</strong></details><a href="https://doi.org/10.1029/2025JB032799" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Li et al. · 2026</span><details class="topic"><summary>Structural inheritance during continental rifting</summary><strong>The impact of orogenic inheritance on rifted margin formation</strong></details><a href="https://doi.org/10.1029/2025TC009156" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Koptev et al. · 2026</span><details class="topic"><summary>Plume-driven continental breakup</summary><strong>Numerical modeling of purely active (plume-produced) continental rifting and break-up</strong></details><a href="https://doi.org/10.1029/2025JB033048" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Roy et al. · 2025</span><details class="topic"><summary>Seismic constraints on flow in the lowermost mantle</summary><strong>Lowermost mantle flow at thermochemical piles constrained by shear wave anisotropy: Insights from combined geodynamic and mantle fabric simulations at global scale</strong></details><a href="https://doi.org/10.1029/2025GC012510" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Roy et al. · 2025</span><details class="topic"><summary>Seismic anisotropy associated with slab-induced plumes</summary><strong>Modeling anisotropic signature of slab-induced mantle plumes from thermochemical piles in the lowermost mantle</strong></details><a href="https://doi.org/10.1029/2024GL113299" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Steinberger et al. · 2025</span><details class="topic"><summary>Plume excess temperatures and the basal thermal boundary layer</summary><strong>Why are plume excess temperatures much less than the temperature drop across the lowermost-mantle thermal boundary layer?</strong></details><a href="https://doi.org/10.1029/2024JB030111" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Yuan et al. · 2024</span><details class="topic"><summary>Feedbacks between precipitation, erosion and orogenic deformation</summary><strong>Coordination between deformation, precipitation, and erosion during orogenic growth</strong></details><a href="https://doi.org/10.1038/s41467-024-54690-4" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Pons et al. · 2023</span><details class="topic"><summary>Slab geometry and deformation in the Andean foreland</summary><strong>Localization of deformation in a non-collisional subduction orogen: The roles of dip geometry and plate strength on the evolution of the broken Andean foreland, Sierras Pampeanas, Argentina</strong></details><a href="https://doi.org/10.1029/2023TC007765" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Pons et al. · 2022</span><details class="topic"><summary>Slab steepening and trench migration in the Central Andes</summary><strong>Hindered trench migration due to slab steepening controls the formation of the Central Andes</strong></details><a href="https://doi.org/10.1029/2022JB025229" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Rodriguez Piceda et al. · 2022</span><details class="topic"><summary>Thermal structure of the southern Central Andes</summary><strong>Controls of the lithospheric thermal field of an ocean-continent subduction zone: the southern Central Andes</strong></details><a href="https://doi.org/10.2113/2022/2237272" target="_blank" rel="noopener noreferrer">DOI</a></li>
+   <li><span>Liu et al. · 2022</span><details class="topic"><summary>Strain localisation in orogen–foreland systems</summary><strong>Controls of the Foreland Deformation Pattern in the Orogen–Foreland Shortening System: Constraints from High-Resolution Geodynamic Models</strong></details><a href="https://doi.org/10.1029/2021TC007121" target="_blank" rel="noopener noreferrer">DOI</a></li>
   </ol>
  </section>
- <section data-section="conference" id="conference" hidden><h2>Conference abstracts</h2><p>Could climate help explain how networks of sinking plates formed around Earth?</p><div class="conference"><span>Related conference abstract · EGU 2026</span><a href="https://doi.org/10.5194/egusphere-egu26-11861" target="_blank" rel="noopener noreferrer">Formation of global subduction networks and large-scale convection facilitated by climate-induced weakening of convergent plate boundaries</a></div></section>
- <p id="emptyPapers" hidden role="status">No matches in this list. Try a different name or topic.</p>
+ <section data-section="conference" id="conference" hidden><h2>Conference abstracts</h2><p>Climate and the development of global subduction networks</p><div class="conference"><span>Related conference abstract · EGU 2026</span><a href="https://doi.org/10.5194/egusphere-egu26-11861" target="_blank" rel="noopener noreferrer">Formation of global subduction networks and large-scale convection facilitated by climate-induced weakening of convergent plate boundaries</a></div></section>
  <a class="textlink" href="https://minerallo.github.io/website_MP/files/publications.html#record-papers" target="_blank" rel="noopener noreferrer">Full publication list</a>
 </div>
 </main>
@@ -276,25 +279,12 @@ summary{cursor:pointer;color:var(--sea);font-weight:600}
  document.addEventListener('focusin',e=>{if(!e.target.closest('.sitehead'))setMenu(false)});
  window.addEventListener('pageshow',()=>setMenu(false));
  const panes=[...document.querySelectorAll('[data-section]')], links=[...document.querySelectorAll('[data-pane]')];
- const search=one('paperQuery');
- function filter(){
-  const all=[...document.querySelectorAll('.paperlist li,.conference')],fold=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const terms=fold(search.value.trim()).split(/\s+/);
-  for(const li of all){
-    const s=fold([...li.children].slice(0,2).map(e=>e.textContent).join(' '));
-    li.hidden=terms.some(t=>!s.includes(t));
-    const topic=li.querySelector('.topic');
-    if(topic&&terms[0]&&!li.hidden&&terms.some(t=>fold(topic.querySelector('strong').textContent).includes(t)&&!fold(topic.querySelector('summary').textContent).includes(t)))topic.open=true;
-  }
-  one('emptyPapers').hidden=all.some(e=>!e.hidden&&!e.closest('[data-section]').hidden);
- }
- if(search)search.oninput=filter;
  if(!panes.length)return;
  function select(hash,scroll=false){
   const section=panes.find(el=>el.dataset.section===hash||el.querySelector('[id="'+CSS.escape(hash)+'"]'))||panes[0];
   for(const pane of panes)pane.hidden=pane!==section;
   for(const a of links)if(a.dataset.pane===section.dataset.section)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
-  if(search)filter();
+  document.dispatchEvent(new Event('sphere:section'));
   if(scroll){window.scrollTo({top:0,behavior:'instant'})}
  }
  links.forEach(a=>a.onclick=e=>{

@@ -16,12 +16,12 @@
     forwardBookmark();
    })();</script>
 <meta name="theme-color" content="#06151f">
-<meta name="description" content="Can erosion change how plates move? Discover SPHERE, Michaël Pons’s research project at Roma Tre University.">
-<meta property="og:title" content="Project | SPHERE">
-<meta property="og:description" content="Can erosion change how plates move? Discover SPHERE, Michaël Pons’s research project at Roma Tre University.">
+<meta name="description" content="SPHERE explores the links between climate, erosion, plate motion and true polar wander.">
+<meta property="og:title" content="SPHERE | Surface Processes driving sHifts in platE tectonic Regimes on Earth">
+<meta property="og:description" content="SPHERE explores the links between climate, erosion, plate motion and true polar wander.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwNjE2MjIiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTBmNGZjIiBzdHJva2Utd2lkdGg9IjMiLz48Y2xpcFBhdGggaWQ9Im8iPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjIzIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjbykiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNSAyNmgxM2MxNSAwIDEzIDI2IDM3IDI2IiBzdHJva2U9IiM2MWRkZGEiLz48cGF0aCBkPSJNMzQgMjhsNy03IDYgNWgxNCIgc3Ryb2tlPSIjZmZiMTc0Ii8+PC9nPjwvc3ZnPg==">
-<title>Project | SPHERE · Michaël Pons</title>
+<title>SPHERE | Surface Processes driving sHifts in platE tectonic Regimes on Earth</title>
 <link rel="license" type="text/plain" href="./sphere/fonts.txt">
 <style>@font-face{font-family:"DM Sans";font-weight:100 900;font-style:normal;font-display:swap;src:url("./sphere/dm-sans.woff2") format("woff2")}
 @font-face{font-family:"Newsreader";font-weight:200 800;font-style:normal;font-display:swap;src:url("./sphere/newsreader.woff2") format("woff2")}
@@ -95,7 +95,10 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
 .cover:before{z-index:1;background:linear-gradient(180deg,#02131eed,rgba(2,19,30,.47) 12%,transparent 30%,transparent 65%,#03131ca6 100%)}
 .coverIn{z-index:2}
 .overline,.tag,.kicker{font-size:.82rem;line-height:1.45;font-weight:650;letter-spacing:.125em;text-transform:uppercase;color:var(--sea)}
-.story .overline{color:#bdf4de;letter-spacing:.155em}
+.projectName{display:flex;align-items:center;gap:1rem;color:#e2eef8;font-size:clamp(1rem,1.25vw,1.15rem);line-height:1.38;text-wrap:balance}
+.projectName strong{font-size:1.08em;letter-spacing:.12em;color:#ffbc83}
+.projectName span[aria-hidden]{max-width:35ch;border-left:1px solid #ffffff65;padding-left:1rem}
+.projectName b{color:#ffbc83;font-weight:800}
 .story h1{font:400 clamp(4.7rem,6.4vw,6.9rem)/.98 var(--display);letter-spacing:-.045em;margin:1.65rem 0 1.1rem -.05em}
 .story em{font-weight:400;color:#b7f0dc}
 .summary{font-size:clamp(1.04rem,1.34vw,1.22rem);color:#f1f6f8;line-height:1.57;max-width:44ch;text-wrap:pretty}
@@ -123,8 +126,13 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
 .about{padding:clamp(3.1rem,6.2vw,6rem) 0 1.4rem;display:grid;grid-template-columns:1fr 1.5fr;gap:10%;align-items:start}
 .identity h2{font-weight:700;font-size:clamp(2.5rem,4vw,4rem);line-height:1;letter-spacing:.03em;margin:.85rem 0 1rem}
 .longname{color:#3d5a60;max-width:32ch;font-size:1.14rem;line-height:1.5}
-.fellow{margin:1.5rem 0 .65rem;color:#456067;font-size:1.01rem}
-.fellow a{font-weight:650;color:#132e37}
+.fellow{display:grid;grid-template-columns:clamp(5.25rem,28%,7.5rem) 1fr;gap:0 1rem;align-items:start;margin-top:1.55rem;color:var(--muted);font-size:.94rem;line-height:1.45}
+.fellow .portrait{grid-row:1/3;border-radius:4px}
+.fellow .portrait:is(:hover,:focus-visible){outline:2px solid var(--sea);outline-offset:2px}
+.fellow img{display:block;width:100%;height:auto;border-radius:inherit}
+.fellow .name{display:block;font-weight:650;color:var(--ink);font-size:1.12rem}
+.fellow .role{display:block;margin:.1rem 0 .35rem;color:var(--ink)}
+.fellow .textlink{grid-column:2;justify-self:start;margin-top:.25rem}
 .explanation h2,.explanation h3{font:480 clamp(2rem,3.1vw,3rem)/1.12 var(--display);letter-spacing:-.036em;text-wrap:balance}
 .explanation h3{font-size:1.75rem;margin-top:1.82rem}
 .explanation p{font-size:1.095rem;line-height:1.71;color:#334f57;margin:1rem 0}
@@ -144,7 +152,6 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
  .coverIn{display:block;min-height:0;padding:clamp(295px,48vw,388px) 0 2.4rem}
  .story h1{font-size:clamp(3rem,8.9vw,4.5rem);margin:1.11rem 0 .8rem}
  .story h1 br:first-of-type{display:none}
- .story .overline{font-size:.78rem;letter-spacing:.125em}
  .story .summary{max-width:51ch;font-size:1rem}
  .story .choices{margin-top:1.38rem;gap:.55rem 1.25rem}
  .locate{top:clamp(246px,41vw,333px);bottom:auto}
@@ -152,12 +159,14 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
  .glacier{top:22%;left:58%}.river{top:40%;left:75%}.plume{top:57%;left:63%}
  .about{grid-template-columns:1fr;gap:2.3rem;padding-top:2.7rem}
  .identity h2{font-size:2.5rem}.longname{max-width:45ch}
- .explanation p{font-size:1.03rem}.identity .fellow{margin:1rem 0 .5rem}
+ .explanation p{font-size:1.03rem}.identity .fellow{margin-top:1.25rem}
 }
 @media(max-width:520px){
  .story h1 br:first-of-type{display:block}
  .story h1{font-size:clamp(3.38rem,13vw,4.7rem)}
- .story .overline{font-size:.74rem;letter-spacing:.11em}
+ .projectName{display:block;font-size:1rem}
+ .projectName strong{display:block;font-size:.9rem;margin-bottom:.35rem}
+ .projectName span[aria-hidden]{display:block;border:0;padding:0}
  .launch,.more{font-size:.93rem}.launch{padding:.75rem 1.07rem;min-height:49px}
  .locate{top:258px}.scene{right:-6%}
  .story .summary{line-height:1.5}
@@ -174,6 +183,48 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
 .projectNote p{font-size:1.02rem}
 @media(max-width:365px){.story .choices{gap:.6rem}.story .launch{font-size:.86rem;padding-inline:.65rem}.story .launch svg{display:none}}
 </style>
+<style>
+.story h1{max-width:15ch;font-size:clamp(3.4rem,5.1vw,5.6rem);text-wrap:balance}
+@media(max-width:890px){.story h1{font-size:clamp(2.5rem,9.4vw,4rem);max-width:17ch}}
+.story .more{padding:.65rem 0;text-decoration:underline;text-underline-offset:.32em;text-decoration-color:#ffffff80}
+.story .more:hover{ text-decoration-color:currentColor }
+.projectTools{margin-top:2.35rem}
+.projectTools h3{margin-bottom:.8rem}
+.projectTools a{display:grid;grid-template-columns:auto 1fr auto;gap:.85rem;align-items:start;border-top:1px solid #c6d2df;padding:1rem 0;color:var(--sea)}
+.projectTools svg{width:1.35rem;height:1.35rem;margin-top:.08rem}
+.projectTools span{font-size:.94rem;line-height:1.45;color:var(--muted);text-wrap:pretty}
+.projectTools strong{display:block;font-size:1.05rem;color:var(--sea);margin-bottom:.15rem}
+.projectTools a::after{content:"";width:.44rem;height:.44rem;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin:.55rem .2rem 0 0}
+.projectTools a:is(:hover,:focus-visible) strong{text-decoration:underline;text-underline-offset:.2em}
+.story .choices{gap:.8rem 1rem}
+.story .atlasButton.launch{background:#0a2238d9;border:1px solid #daeafa;color:#fff}
+.story .atlasButton.launch:is(:hover,:focus-visible){background:#d5e8fd;color:#132d48}
+@media(max-width:520px){
+ .story .choices{display:grid;grid-template-columns:1fr 1fr;gap:.35rem .55rem}
+ .story .launch{padding-inline:.42rem;justify-content:center;gap:.38rem}
+ .story .more{grid-column:1/-1;justify-self:start}
+}
+@media(max-width:370px){.story .launch svg{display:none}}
+
+.project .story .summary{text-align:left;text-wrap:pretty;hyphens:none}
+.story h1 em{display:block}
+.spot:after{content:attr(data-label);position:absolute;left:calc(100% + .15rem);white-space:nowrap;background:#061c2ed9;color:white;letter-spacing:.01em;font-size:.83rem;font-weight:550;line-height:1.4;padding:.27rem .56rem;border-radius:.28rem}
+.spot:is(:hover,:focus-visible,[aria-expanded=true]):after{background:#e5f4fb;color:#11334e}
+.projectLinks{display:grid;justify-items:start;gap:.72rem;border-top:1px solid #c6d2df;margin-top:1.55rem;padding-top:1.2rem}
+nav.projectTools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem 2.3rem;margin-block:clamp(2rem,4vw,4.2rem)}
+#toolsTitle{grid-column:1/-1;scroll-margin:1rem;font:500 clamp(2rem,3.6vw,3.25rem)/1.12 var(--display);margin-bottom:.8rem;letter-spacing:-.028em;color:var(--ink)}
+nav.projectTools a{padding-block:1.1rem}
+@media(max-width:980px){nav.projectTools{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}}
+@media(max-width:800px){
+ .spot.river:after{left:auto;right:100%}
+ .spot.plume:after{left:100%}
+ .spot:after{font-size:.78rem}
+}
+@media(max-width:620px){nav.projectTools{grid-template-columns:1fr;row-gap:0}}
+@media(max-width:355px){.spot.plume:after{font-size:.72rem;padding-inline:.38rem}.spot.river:after{right:99%}}
+</style><link rel="stylesheet" href="./sphere/editorial.css">
+<link rel="stylesheet" href="./sphere/navigation.css">
+<script defer src="./sphere/navigation.js"></script>
 </head>
 <body class="project" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -207,7 +258,7 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
  <div class="head-inner">
   <a href="msca_sphere.html" class="wordmark" aria-label="SPHERE project"><svg aria-hidden="true"><use href="#mark"/></svg>SPHERE</a>
   <button id="navbtn" aria-controls="navlinks" aria-expanded="false">Menu<svg aria-hidden="true"><use href="#menu"/></svg></button>
-  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html" aria-current="page">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html">Progress</a><a href="msca_sphere_papers.html">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
+  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html" aria-current="page">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html">Updates</a><a href="msca_sphere_papers.html">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
   <a class="menu-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a>
  </div>
 </header>
@@ -215,17 +266,21 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
  <div class="scene">
   <img src="./sphere/copper-river.jpg" width="2400" height="1599" fetchpriority="high" alt="Landsat image of mountain glaciers and the braided channels of the Copper River carrying pale sediment into the Gulf of Alaska.">
   <div class="pins" role="group" aria-label="Explore the satellite image">
-   <button class="spot glacier" aria-label="Glacial erosion" aria-expanded="false" aria-controls="fieldnote"><span></span></button>
-   <button class="spot river" aria-label="River channels" aria-expanded="false" aria-controls="fieldnote"><span></span></button>
-   <button class="spot plume" aria-label="Sediment plume" aria-expanded="false" aria-controls="fieldnote"><span></span></button>
+   <button class="spot glacier" data-label="Glacier" aria-label="Glacial erosion" aria-expanded="false" aria-controls="fieldnote"><span></span></button>
+   <button class="spot river" data-label="River channels" aria-label="River channels" aria-expanded="false" aria-controls="fieldnote"><span></span></button>
+   <button class="spot plume" data-label="Sediment plume" aria-label="Sediment plume" aria-expanded="false" aria-controls="fieldnote"><span></span></button>
   </div>
  </div>
  <div class="wrap coverIn">
   <div class="story">
-   <p class="overline">Earth science at Roma Tre University</p>
-   <h1 id="question">Can erosion <br>change how <br><em>plates move?</em></h1>
-   <p class="summary">Rivers carry tiny pieces of rock from mountains to the sea. Could this sediment make it easier for one tectonic plate to slide beneath another?</p>
-   <div class="choices"><a class="launch" href="msca_sphere_explorer.html#sediment"><svg aria-hidden="true"><use href="#riverIcon"/></svg>Try the experiment</a><a href="msca_sphere_explorer.html" class="more">Earth Explorer</a></div>
+   <p class="projectName"><strong>SPHERE</strong> <span aria-hidden="true"><b>S</b>urface <b>P</b>rocesses driving s<b>H</b>ifts in plat<b>E</b> tectonic <b>R</b>egimes on <b>E</b>arth</span><span class="sr"> stands for Surface Processes driving shifts in plate tectonic regimes on Earth.</span></p>
+   <h1 id="question">Can rain and ice <em>change how plates move?</em></h1>
+   <p class="summary">Rivers and glaciers wear down mountains and carry sediment towards the ocean. SPHERE investigates whether that sediment can reduce friction between tectonic plates and change how fast they move.</p>
+   <nav class="choices" aria-label="Explore SPHERE">
+    <a class="launch" href="msca_sphere_explorer.html#discover"><svg aria-hidden="true"><use href="#world"/></svg>Earth Explorer</a>
+    <a class="launch atlasButton" href="msca_sphere_trenches.html" target="_blank" rel="noopener" aria-label="Open trench atlas in a new tab"><svg aria-hidden="true"><use href="#flat"/></svg>Trench atlas <span aria-hidden="true">↗</span></a>
+    <a class="more" href="#toolsTitle">All tools ↓</a>
+   </nav>
   </div>
   <div class="locate">
    <aside hidden id="fieldnote" aria-live="polite"><button id="hideNote" aria-label="Close image note"><svg aria-hidden="true"><use href="#cross"/></svg></button><strong></strong><p></p></aside>
@@ -237,27 +292,92 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
  <div class="identity">
   <p class="overline">The project</p>
   <h2>SPHERE</h2>
-  <p class="longname">Surface Processes driving sHifts in platE tectonic Regimes on Earth</p>
-  <p class="fellow"><a href="https://minerallo.github.io/website_MP/">Dr Michaël Pons</a><br>Laboratory of Experimental Tectonics<br>Roma Tre University, Italy</p>
-  <a class="textlink" href="msca_sphere_collaborators.html">Meet the team</a>
+  <p class="longname">Geodynamics · Roma Tre University</p>
+  <div class="fellow">
+   <a class="portrait" href="msca_sphere_collaborators.html" aria-label="Michaël Pons and the SPHERE collaborators">
+    <img src="../img/me.png" alt="Portrait of Michaël Pons" width="420" height="452">
+   </a>
+   <p><a class="name" href="https://minerallo.github.io/website_MP/">Dr Michaël Pons</a>
+    <span class="role">Marie Skłodowska-Curie Fellow</span>
+    Laboratory of Experimental Tectonics<br>Roma Tre University, Italy</p>
+   <a class="textlink" href="msca_sphere_collaborators.html">Meet the collaborators <span aria-hidden="true">→</span></a>
+  </div>
+  <nav class="projectLinks" aria-label="More about SPHERE">
+   <a class="textlink" href="msca_sphere_progress.html#updates">Project news →</a>
+   <a class="textlink" href="msca_sphere_papers.html">Papers and abstracts →</a>
+   <a class="textlink" href="msca_sphere_explorer.html#history">Research workspace →</a>
+  </nav>
  </div>
  <div class="explanation">
-  <h2>From mountains to ocean trenches</h2>
-  <p>Earth’s hard outer shell is broken into moving pieces called tectonic plates. Where one plate bends and sinks beneath another, it forms a deep valley in the seafloor called a trench. Scientists call this sinking process <strong>subduction</strong>.</p>
-  <p>Rain and ice wear away mountains. Rivers carry the loosened rock towards the sea, and some of it reaches a trench. If this sediment makes it easier for plates to slide, could a change in climate eventually change how whole continents move?</p>
-  <h3>How can we test that?</h3>
-  <p>At Roma Tre University, Michaël Pons and his collaborators combine laboratory experiments with computer models. They can change how quickly mountains erode, follow the sediment and test whether the plates respond. The ice ages of <a href="msca_sphere_explorer.html#snowball">Snowball Earth</a> give the team a chance to compare that idea with Earth’s history.</p>
-  <details class="projectNote"><summary>What do we know so far?</summary><p>We can estimate where plates were in the past from the record preserved in rocks. SPHERE is testing whether changes in sediment supply helped drive their motion. The <a href="msca_sphere_explorer.html#sediment">sediment experiment</a> estimates how much rock arrives at a trench. The <a href="msca_sphere_explorer.html#rms-ratio">plate speeds</a> come from a separate reconstruction.</p><a class="textlink" href="https://cordis.europa.eu/project/id/101266362" target="_blank" rel="noopener noreferrer">Read the project summary on CORDIS</a></details>
-  <div class="choices"><a class="textlink" href="msca_sphere_explorer.html#profile">Look inside a trench</a><a class="textlink" href="msca_sphere_progress.html">Follow the research</a></div>
+  <h2>Sediment supply and the strength of subduction zones</h2>
+  <p>Rainfall and glaciation influence how rapidly mountains erode. Only a fraction of the sediment released by erosion reaches an ocean trench. Some accumulates on the overriding plate, while the rest travels down the fault between the two plates.</p>
+  <p>SPHERE examines how variations in sediment supply affect resistance to slip along this fault. The central question is whether changes in fault strength at individual trenches can influence the motion of entire plates.</p>
+  <h3>Mantle circulation and true polar wander</h3>
+  <p>As subducting slabs sink, they redistribute mass within the mantle. This redistribution can cause the solid Earth to reorient relative to its spin axis, a process known as <strong>true polar wander</strong>. By shifting mountain belts between climate zones, true polar wander could in turn alter erosion and the supply of sediment to trenches.</p>
+  <h3>From the Andes to global plate motion</h3>
+  <p>At Roma Tre University, Michaël Pons and colleagues combine laboratory experiments with numerical models of landscape evolution, subduction and mantle convection. Regional models of the Andes provide a setting to study how erosion affects subduction. Global models address how these processes interact across plate boundaries under different climatic conditions, including the extensive glaciations of <a href="msca_sphere_explorer.html#snowball">Snowball Earth</a>.</p>
+  <details class="projectNote"><summary>Observations and reconstructions</summary><p>The <a href="msca_sphere_trenches.html">trench atlas</a> distinguishes measured sediment thicknesses from extrapolated values at present-day margins. The <a href="msca_sphere_explorer.html#rms-ratio">plate reconstructions</a> provide independent estimates of past plate velocities. Present-day thickness alone cannot establish how sediment supply varied through time.</p><a class="textlink" href="https://cordis.europa.eu/project/id/101266362" target="_blank" rel="noopener noreferrer">Read the project summary on CORDIS</a></details>
+  <div class="choices"><a class="textlink" href="msca_sphere_trenches.html#sections">View seismic sections</a><a class="textlink" href="msca_sphere_progress.html#overview">Project timeline</a></div>
  </div>
 </section>
+<nav class="wrap projectTools" aria-labelledby="toolsTitle">
+   <h2 id="toolsTitle" tabindex="-1">Tools and resources</h2>
+   <a href="msca_sphere_explorer.html#discover">
+    <svg aria-hidden="true"><use href="#world"/></svg>
+    <span><strong>Guided Earth stories</strong>Use the globe to explore how Earth has changed.</span>
+   </a>
+   <a href="msca_sphere_explorer.html#sediment">
+    <svg aria-hidden="true"><use href="#riverIcon"/></svg>
+    <span><strong>Sediment lab</strong>Follow sediment from eroding mountains to an ocean trench.</span>
+   </a>
+   <a href="outreach.html#night-of-science">
+    <svg aria-hidden="true"><use href="#play"/></svg>
+    <span><strong>Games &amp; outreach</strong>Try the Night of Science arcade games on earthquakes, mantle convection and erosion.</span>
+   </a>
+   <a href="msca_sphere_explorer.html#history">
+    <svg aria-hidden="true"><use href="#world"/></svg>
+    <span><strong>Research workspace</strong>Explore a billion years of plate motion on an interactive globe.</span>
+   </a>
+   <a href="msca_sphere_explorer.html#trenches">
+    <svg aria-hidden="true"><use href="#flat"/></svg>
+    <span><strong>Trench profiles</strong>Select profiles on the globe and plot their properties.</span>
+   </a>
+   <a href="msca_sphere_trenches.html">
+    <svg aria-hidden="true"><use href="#flat"/></svg>
+    <span><strong>Trench sediment atlas</strong>Choose a subduction zone and compare trench fill with earthquake records.</span>
+   </a>
+   <a href="msca_sphere_explorer.html#rms-ratio">
+    <svg aria-hidden="true"><use href="#chart"/></svg>
+    <span><strong>Plate motion</strong>Compare continental speeds and plate boundary lengths over the past billion years.</span>
+   </a>
+   <a href="msca_sphere_plates.html">
+    <svg aria-hidden="true"><use href="#world"/></svg>
+    <span><strong>Plate reconstructions</strong>Track sample sites through time or export plate boundaries for GIS.</span>
+   </a>
+   <a href="msca_sphere_series.html">
+    <svg aria-hidden="true"><use href="#chart"/></svg>
+    <span><strong>Compare time series</strong>Overlay curves, test correlations and save a set of plots.</span>
+   </a>
+   <a href="msca_sphere_explorer.html#data">
+    <svg aria-hidden="true"><use href="#methods"/></svg>
+    <span><strong>Data &amp; methods</strong>Download time series and trace each record to its source.</span>
+   </a>
+   <a href="msca_sphere_progress.html#tools">
+    <svg aria-hidden="true"><use href="#cube"/></svg>
+    <span><strong>ASPECT tools</strong>Find code for analysing deformation, continental fragmentation and mantle flow.</span>
+   </a>
+   <a href="msca_sphere_explorer.html#tools">
+    <svg aria-hidden="true"><use href="#flat"/></svg>
+    <span><strong>Geoscience directory</strong>Find interactive maps, data archives and modelling software, from Submap and ETOPO to GPlates.</span>
+   </a>
+</nav>
 <div class="wrap attribution"><a href="https://science.nasa.gov/earth/earth-observatory/copper-river-delta-81784/" target="_blank" rel="noopener noreferrer">Copper River Delta</a>, 28 May 2013. NASA Earth Observatory image by Robert Simmon and Jesse Allen, using Landsat 8 data from USGS.</div>
 </main>
 <footer class="wrap sitefoot">
  <div class="eu"><svg role="img" aria-label="European Union emblem" viewBox="0 0 120 80"><rect width="120" height="80" fill="#003399"/><defs><path id="star" d="M0-4.44 1-1.38 4.22-1.37 1.61.52 2.61 3.59 0 1.7-2.61 3.59-1.61.52-4.22-1.37-1-1.38Z" fill="#fc0"/></defs><g transform="translate(60 40)"><use href="#star" y="-26.667"/><use href="#star" y="26.667"/><use href="#star" x="-26.667"/><use href="#star" x="26.667"/><use href="#star" x="-13.333" y="-23.094"/><use href="#star" x="13.333" y="-23.094"/><use href="#star" x="-13.333" y="23.094"/><use href="#star" x="13.333" y="23.094"/><use href="#star" x="-23.094" y="-13.333"/><use href="#star" x="23.094" y="-13.333"/><use href="#star" x="-23.094" y="13.333"/><use href="#star" x="23.094" y="13.333"/></g></svg><strong>Funded by<br>the European Union</strong></div>
 
  <div class="grant"><a href="https://cordis.europa.eu/project/id/101266362" target="_blank" rel="noopener noreferrer">Marie Skłodowska-Curie Postdoctoral Fellowship</a>Grant 101266362 · September 2026 to August 2028</div>
- <a class="footlink" href="msca_sphere_progress.html">Project progress</a>
+ <a class="footlink" href="msca_sphere_progress.html">Project updates</a>
  <p class="disclaimer">The views expressed are the author’s own and do not necessarily reflect those of the European Union or the European Research Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.</p>
 </footer>
 
@@ -274,25 +394,12 @@ svg:not(.eu svg){stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:
  document.addEventListener('focusin',e=>{if(!e.target.closest('.sitehead'))setMenu(false)});
  window.addEventListener('pageshow',()=>setMenu(false));
  const panes=[...document.querySelectorAll('[data-section]')], links=[...document.querySelectorAll('[data-pane]')];
- const search=one('paperQuery');
- function filter(){
-  const all=[...document.querySelectorAll('.paperlist li,.conference')],fold=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const terms=fold(search.value.trim()).split(/\s+/);
-  for(const li of all){
-    const s=fold([...li.children].slice(0,2).map(e=>e.textContent).join(' '));
-    li.hidden=terms.some(t=>!s.includes(t));
-    const topic=li.querySelector('.topic');
-    if(topic&&terms[0]&&!li.hidden&&terms.some(t=>fold(topic.querySelector('strong').textContent).includes(t)&&!fold(topic.querySelector('summary').textContent).includes(t)))topic.open=true;
-  }
-  one('emptyPapers').hidden=all.some(e=>!e.hidden&&!e.closest('[data-section]').hidden);
- }
- if(search)search.oninput=filter;
  if(!panes.length)return;
  function select(hash,scroll=false){
   const section=panes.find(el=>el.dataset.section===hash||el.querySelector('[id="'+CSS.escape(hash)+'"]'))||panes[0];
   for(const pane of panes)pane.hidden=pane!==section;
   for(const a of links)if(a.dataset.pane===section.dataset.section)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
-  if(search)filter();
+
   if(scroll){window.scrollTo({top:0,behavior:'instant'})}
  }
  links.forEach(a=>a.onclick=e=>{

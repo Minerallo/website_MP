@@ -1,0 +1,175 @@
+/* The original map, globe and time controls serve both modes. */
+.explorerMode {
+ display:flex; align-items:center; background:#102938;
+ border:1px solid #345467; padding:3px; border-radius:8px;
+ margin:0 0 1.05rem; width:max-content; max-width:100%;
+}
+.explorerMode a {
+ flex:1; padding:.54rem .72rem; border-radius:5px; text-align:center;
+ font-size:.9rem; font-weight:560; color:#c4d9e5; line-height:1.28; text-decoration:none;
+}
+.explorerMode a:hover {color:#fff;background:#193b4d}
+.explorerMode a[aria-current=page] {background:#d4e9fc;color:#10263d}
+#observatory:not(.discovering) #name {margin-bottom:.84rem}
+.discovering .expGrid {display:block; margin:1rem auto 0; width:min(91%,1380px)}
+.discovering .rail {display:flex; justify-content:space-between; align-items:center; position:relative; top:auto; margin:0; gap:.5rem}
+.discovering #name {margin:0;font-size:clamp(1.45rem,2.45vw,2.25rem)}
+.discovering .explorerMode {margin:0}
+.discovering .explorerMode a {font-size:.98rem; padding:.55rem 1.12rem}
+.discovering :is(#panes,#viewPicker,#layerRow,#trenchKey,#jump,#profile,#floorPanel,#tracking,#sectionHint),
+.discovering #history :is(.workbar,.sliceAction,.mapcaption,.viewtools,.sourceNote,.zoomtabs,#age,#showIce) {display:none}
+.discovering #exploreHost {
+ display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);
+ grid-template-areas:"nav nav" "earth lead" "earth body" "foot foot";
+ grid-template-rows:auto 1fr auto auto;
+ column-gap:clamp(2rem,5.5vw,6rem);align-items:center;
+}
+#journey {display:contents}
+#chapters {
+ grid-area:nav;display:flex;gap:clamp(1.3rem,3.5vw,3.5rem);border-bottom:1px solid #284656;
+ margin:.3rem 0 clamp(.7rem,1.8vh,1.8rem);
+}
+#chapters a {padding:.78rem 0;font-size:.99rem;color:#bad1df;text-decoration:none;border-bottom:2px solid transparent;margin-bottom:-1px;font-weight:510}
+#chapters a:hover {color:white}
+#chapters a[aria-current=step] {border-color:#ffb578;color:#ffcc9f}
+#storyLead {grid-area:lead;align-self:end}
+#storyBody {grid-area:body;align-self:start; padding-bottom:clamp(.4rem,3.1vh,3rem)}
+#storyNumber {color:#f6b77d; font-size:.78rem;font-weight:620;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .75rem}
+#observatory #storyTitle {font:475 clamp(2.25rem,3.85vw,4rem)/1.07 var(--display);letter-spacing:-.03em;max-width:17ch;text-wrap:balance;margin:0;color:#f2f8fb}
+#storyText {font-size:clamp(1.04rem,1.34vw,1.23rem);line-height:1.55;color:#e1edf2;margin:.9rem 0 1.12rem;text-align:left;max-width:46ch}
+#scenes {display:flex;gap:.48rem;flex-wrap:wrap}
+#scenes button,#mapActions button {
+ color:#cce2ef; font-size:.9rem; background:#102c3d; border:1px solid #385669;
+ font-weight:530; border-radius:6px; padding:.55rem .8rem; min-height:40px;
+}
+#scenes button[aria-pressed=true] {background:#d4e9fc; color:#0d2b40; border-color:#d4e9fc}
+#scenes button:hover,#mapActions button:hover {border-color:#b8e0ff}
+#storyFact {display:flex; align-items:baseline;flex-wrap:wrap;gap:.24rem .65rem; margin:1.3rem 0 .4rem; border-top:1px solid #294958; padding-top:1.1rem; line-height:1.3}
+#factValue {font-size:clamp(1.32rem,1.8vw,1.65rem);color:#a6eddf;font-weight:560;font-variant-numeric:tabular-nums}
+#factLabel {color:#c2d7e4;font-size:.97rem}
+#observation {color:#bad1df;font-size:1rem; line-height:1.52;max-width:50ch; margin:0 0 1.2rem;text-align:left}
+.storyLinks,#storyFoot {display:flex;align-items:center;flex-wrap:wrap;gap:.48rem 1.45rem}
+.storyLinks a,#storyFoot a {color:#c5e5ff; text-decoration:underline; text-decoration-color:#5c839c; text-underline-offset:.28em;font-size:.96rem;font-weight:540}
+.storyLinks a:hover,#storyFoot a:hover {color:white;text-decoration-color:currentColor}
+#storyFoot {grid-area:foot; margin-top:1rem; padding:.95rem 0; border-top:1px solid #284656; justify-content:space-between; color:#a6c0cf; font-size:.85rem}
+#storyFoot a {font-size:.88rem}
+.discovering #experience {grid-area:earth;--stage-height:clamp(290px,min(48vw,calc(100svh - 380px)),600px);align-self:center}
+.discovering #views {margin:0; padding:0}
+#rotateGuide {display:flex; align-items:center; justify-content:center; gap:1.25rem; font-size:.86rem; color:#b8cfdd}
+#rotateGuide span,#rotateGuide button {display:inline-flex;align-items:center;gap:.43rem}
+#rotateGuide svg {width:1.09rem;height:1.09rem}
+#rotateGuide button {color:#c8e8ff;font-weight:520;padding:.38rem .2rem;border-radius:3px}
+.discovering #timePanel {margin-top:.65rem;border-top:1px solid #284656;padding-top:.7rem}
+.discovering #timePanel .time-title {width:100%;flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:.1rem .8rem}
+#storyTime {font-size:clamp(1.19rem,1.8vw,1.54rem);font-weight:540}
+.discovering #timePanel #ageName {color:#b6cbd6;font-size:.96rem}
+.discovering #timePanel .time-tools {margin-top:.27rem}
+#mapActions {display:flex;align-items:center;gap:.35rem .46rem;flex-wrap:wrap;font-size:.9rem; margin:1rem 0 .35rem;justify-content:center;color:#c3ddec}
+#mapActions input {color:#f2f9ff;background:#0a2131;border:1px solid #4a7087;font:inherit;border-radius:5px;padding:.43rem;width:5.2rem;min-height:37px}
+#mapActions button {font-size:.88rem;min-height:37px;padding:.38rem .7rem}
+#mapActions #applyMa {background:#d4e9fc;color:#10263d}
+#mapNotice:not(:empty) {width:100%; text-align:center;color:#b6e1fd;font-size:.86rem}
+#mapNotice input {width:100%}
+@media (min-width:1001px) and (max-width:1170px){
+ .explorerMode a {font-size:.85rem;padding-inline:.56rem}
+}
+@media (max-width:1000px){
+ .explorerMode,#observatory:not(.discovering) #name {margin:0}
+ .discovering .expGrid {width:93%}
+ .discovering #exploreHost {column-gap:1.7rem;grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+ #scenes button {font-size:.85rem;padding-inline:.63rem}
+ #storyText,#observation {font-size:1rem}
+}
+@media (max-width:760px){
+ .discovering #exploreHost {grid-template-columns:minmax(0,1fr);grid-template-areas:"nav" "lead" "earth" "body" "foot";grid-template-rows:auto}
+ .discovering .expGrid {margin-top:.65rem; width:min(92%,580px)}
+ .discovering #experience {--stage-height:min(72vw,35svh,355px)}
+ #observatory #storyTitle {max-width:100%;font-size:clamp(1.5rem,6.1vw,2rem);text-align:center}
+ #storyNumber {display:none}
+ #storyLead {margin:.16rem 0 .52rem;align-self:center}
+ #chapters {gap:.48rem;justify-content:space-between;margin:.4rem 0 .72rem}
+ #chapters a {font-size:.88rem;padding:.44rem .1rem;line-height:1.3;text-align:center;display:grid;align-items:center}
+ #rotateGuide {font-size:.81rem;gap:.85rem}
+ #storyText {margin:.6rem 0 .85rem;max-width:none}
+ #storyBody {padding:0}
+ #storyFact {margin-top:1rem;padding-top:.8rem}
+ .discovering #timePanel {margin-top:.25rem;padding-top:.52rem}
+ .discovering #timePanel #ageName {font-size:.85rem}
+ .discovering .explorerMode a,.explorerMode a {padding:.5rem .62rem;font-size:.87rem}
+ #mapActions {justify-content:flex-start}
+}
+@media (max-width:610px){
+ .rail {flex-wrap:wrap}
+ .atlas:not(.discovering) .explorerMode {order:3;flex-basis:100%;width:100%}
+ .atlas:not(.discovering) .rail {row-gap:.5rem}
+ #chapters a {font-size:clamp(.75rem,3.38vw,.87rem);text-wrap:balance}
+ #chapters {gap:.13rem}
+ #rotateGuide {gap:.63rem;font-size:.76rem}
+ #rotateGuide span,#rotateGuide button {gap:.24rem}
+ #storyTime {font-size:1.1rem}
+ #scenes {gap:.38rem}
+ #scenes button {font-size:.84rem;padding:.4rem .58rem}
+ .storyLinks {gap:.8rem}
+ .storyLinks a {font-size:.91rem}
+}
+@media(max-width:376px){
+ .discovering #name {font-size:1.24rem}
+ .discovering .explorerMode a {font-size:.79rem;padding:.5rem .42rem}
+ #rotateGuide span svg {display:none}
+}
+.discovering #timePanel #jump {display:none}
+.discovering #timePanel .time-title::after {content:"Million years ago";margin-left:auto; font-size:.84rem;color:#afc9d8}
+.discovering #timePanel .time-title:has(#ageName:not([hidden]))::after {display:none}
+.discovering #timePanel #bands i {display:none}
+.explorerMode a {transition:none}
+@media(max-width:760px){
+ #storyBody {display:grid}
+ #scenes {order:-1;margin-top:.4rem}
+ #scenes button {flex:1;line-height:1.22;min-height:42px;padding:.4rem}
+ #storyFact {margin-top:.15rem}
+}
+#atlanticPins i {width:.6rem;height:.6rem;border-radius:50%;background:#ffd394;box-shadow:-.36rem 0 #bdf4ff;margin-left:.36rem}
+
+/* One link outside the map controls, kept in sync by the atlas workspace. */
+#atlasStandalone {
+ display:flex;align-items:center;justify-content:center;gap:.55rem;
+ min-height:44px;padding:.55rem .87rem;border-radius:6px;border:1px solid #eac38c;
+ background:#ffdaaa;color:#132637;font-size:.94rem;font-weight:630;
+ text-decoration:none;line-height:1.25;white-space:nowrap;
+}
+#atlasStandalone:is(:hover,:focus-visible){background:#ffebce;border-color:#fff3df}
+#atlasStandalone svg {width:1.16rem;height:1.16rem;flex:none}
+#atlasStandalone svg:last-child {width:1rem;height:1rem;stroke-width:2}
+#atlasStandalone small {display:none}
+.discovering .explorerMode {margin-left:auto}
+.discovering #atlasStandalone {margin-left:.35rem}
+@media(min-width:1001px){
+ .atlas:not(.discovering) #atlasStandalone {margin:0 0 .95rem;justify-content:flex-start;padding:.64rem .7rem;gap:.52rem}
+ .atlas:not(.discovering) #atlasStandalone small {display:block;font-weight:470;color:#35485a;font-size:.77rem;margin-top:.12rem}
+ .atlas:not(.discovering) #atlasStandalone svg:last-child {margin-left:auto}
+}
+@media(max-width:1000px){
+ #atlasStandalone {padding:.45rem .66rem;gap:.4rem;font-size:.87rem}
+ .atlas:not(.discovering) .rail {flex-wrap:wrap}
+}
+@media(max-width:820px){
+ .atlas:not(.discovering) .rail {display:grid;grid-template-columns:1fr auto}
+ .atlas:not(.discovering) #viewPicker {grid-area:1/2;justify-self:end}
+ .atlas:not(.discovering) .explorerMode {grid-area:2/1;width:100%}
+ .atlas:not(.discovering) #atlasStandalone {grid-area:2/2}
+}
+@media(max-width:610px){
+ .discovering #name {flex-basis:100%}
+ .discovering .explorerMode {margin:0;flex:1}
+ .discovering #atlasStandalone {margin:0}
+ #atlasStandalone {min-height:41px}
+}
+@media(max-width:398px){
+ #atlasStandalone {padding-inline:.47rem;font-size:.8rem;gap:.3rem}
+ #atlasStandalone svg:first-child {display:none}
+ .atlas:not(.discovering) .explorerMode a {padding-inline:.35rem;font-size:.8rem}
+}
+@media(min-width:1001px) and (max-width:1320px){
+ #history .workbar {column-gap:.8rem;row-gap:.25rem}
+ #history .workspaceActions {gap:.73rem}
+}

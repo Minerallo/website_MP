@@ -1,0 +1,75 @@
+/* Shared project navigation. Keep the compact trigger available beside the mobile menu. */
+body header button.spJump {
+  display:inline-flex; align-items:center; justify-content:center; gap:.4rem; flex:none;
+  min-height:38px; width:auto; padding:.48rem .75rem; border:1px solid color-mix(in srgb,currentColor 40%,transparent);
+  background:transparent; color:inherit; font:600 .91rem/1.2 "DM Sans",system-ui,sans-serif;
+  border-radius:6px; white-space:nowrap; cursor:pointer; text-shadow:none;
+}
+body header .spJump svg {width:17px;height:17px;stroke:currentColor;fill:none}
+body header button.spJump:is(:hover,:focus-visible){background:color-mix(in srgb,currentColor 12%,transparent)}
+@media(min-width:906px) and (max-width:1200px){
+  .sitehead .head-inner{gap:.65rem;width:94%}
+  .sitehead .primary{gap:.4rem}
+  .sitehead .primary a{padding-inline:.47rem}
+}
+@media(min-width:906px) and (max-width:1050px){
+  .sitehead .head-inner .menu-owner{display:none}
+  .sitehead .primary{font-size:.95rem}
+}
+@media(max-width:905px){
+  .sitehead .head-inner{gap:.72rem}
+  .sitehead .spJump{margin-left:auto}
+  .sitehead #navbtn{order:2;padding-left:0}
+}
+@media(max-width:400px){
+  .sitehead .head-inner{gap:.5rem;width:93%}
+  body header button.spJump{padding:.4rem .5rem;font-size:.84rem;gap:.26rem}
+}
+@media(max-width:343px){
+  .sitehead .spJump span{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+}
+@media(max-width:720px){body>header:has(.brand) nav a:not(:first-child){display:none}}
+@media(max-width:380px){body>header:has(.brand){gap:.25rem}}
+html:has(#spNavigator[open]){overflow:hidden}
+#spNavigator {
+  color-scheme:light;position:fixed; inset:0; margin:auto; padding:0; box-sizing:border-box;
+  width:min(620px,94vw); height:fit-content; max-height:85vh; max-height:85dvh;
+  overflow:auto; overscroll-behavior:contain; scroll-padding-top:8.2rem;
+  color:#152c46; background:#fff; border:0; border-radius:12px; box-shadow:0 22px 90px #04172b44;
+  font:400 1rem/1.45 "DM Sans",system-ui,sans-serif; text-align:left;
+}
+#spNavigator:not([open]),#spNavigator [hidden],#spResults[hidden]{display:none!important}
+#spNavigator::backdrop{background:#041627aa}
+#spNavigator .spJumpHead{display:grid;grid-template-columns:1fr auto;gap:.6rem;align-items:center;position:sticky;top:0;background:#fff;padding:1rem 1.3rem;border-bottom:1px solid #d7e0eb;z-index:1}
+#spNavigator h2{font-weight:600;font-family:inherit;font-size:1.45rem;line-height:1.25;letter-spacing:-.02em;color:inherit;margin:0}
+#spNavigator button{font:400 1.75rem/1 system-ui;color:#264663;padding:0;border:0;background:#edf3f8;border-radius:6px;width:38px;height:38px;cursor:pointer}
+#spNavigator input{grid-column:1/-1;box-sizing:border-box;width:100%;min-width:0;font:inherit;color:#122b42;background:#f8fafc;border:1px solid #a7bdcf;border-radius:5px;padding:.62rem .78rem}
+#spNavigator input::placeholder{color:#52667b}
+#spNavigator .spJumpList{padding:0 1.3rem .8rem}
+#spNavigator section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.05rem .6rem;margin:0;padding:.95rem 0 .6rem;border:0}
+#spNavigator section:not([hidden])~section{border-top:1px solid #dde6ef}
+#spNavigator h3{grid-column:1/-1;color:#52677d;font:inherit;font-size:.79rem;letter-spacing:.09em;font-weight:650;text-transform:uppercase;margin:0 0 .32rem}
+#spNavigator a{display:flex;align-items:center;justify-content:space-between;gap:.3rem;padding:.55rem .45rem;min-height:42px;box-sizing:border-box;border:0;border-radius:4px;font:inherit;font-weight:550;text-decoration:none;color:#184e83}
+#spNavigator a::after{content:"→";color:#5d748a}
+#spNavigator :is(a,button):is(:hover,:focus-visible){background:#e5f0fa;color:#103561}
+#spNavigator :focus-visible,.spJump:focus-visible,#spResults button:focus-visible{outline:2px solid #4888bc;outline-offset:1px}
+#spNavigator p{color:inherit;font:inherit;padding:0 1.3rem 1.5rem;margin:0}
+@media(max-width:550px){
+  #spNavigator .spJumpHead{padding:.8rem 1rem}
+  #spNavigator .spJumpList{padding-inline:1rem}
+  #spNavigator section{grid-template-columns:1fr}
+  #spNavigator a{min-height:44px}
+}
+.filterhead .query:has(#paperQuery),.spPersonQuery{color:#153958;background:#eaf1f8;border-radius:5px;border:1px solid #c3d3e1;min-height:44px}
+.filterhead #paperQuery{width:16.5rem;font-size:1rem}
+.spPersonQuery{display:flex;align-items:center;gap:.6rem;padding:.55rem .9rem;margin-top:1.25rem;max-width:30rem}
+.spPersonQuery svg{width:18px;height:18px;flex:none}
+.spPersonQuery input{border:none;color:inherit;font:inherit;font-size:1rem;min-width:0;width:100%;outline:none;background:none}
+.spPersonQuery:focus-within{outline:2px solid #27578b}
+.spPersonQuery input::placeholder,.filterhead #paperQuery::placeholder{color:#49637a}
+#spResults{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.45rem;font-size:.95rem;margin:1rem 0;color:#364e64}
+#spResults button{padding:.4rem 0;color:#164e83;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:.2rem}
+@media(max-width:520px){.spPersonQuery input{font-size:1rem}.spPersonQuery{padding-inline:.58rem}}
+
+.sitefoot button.spTop{background:transparent;border:0;font-family:inherit;font-size:inherit;cursor:pointer}
+.sitefoot button.spTop:hover{text-decoration:underline;text-underline-offset:4px}

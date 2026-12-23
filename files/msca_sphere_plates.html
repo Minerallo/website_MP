@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081924">
+<title>Plate reconstructions | SPHERE · Michaël Pons</title>
+<meta name="description" content="Reconstruct a site over the past billion years, compare plate reference frames and export regional plate boundaries for GIS.">
+<link rel="stylesheet" href="./sphere/plates.css">
+<link rel="license" type="text/plain" href="./sphere/fonts.txt">
+<script>if(parent!==window && new URLSearchParams(location.search).has('embed')) document.documentElement.className='embedded';</script>
+<link rel="stylesheet" href="./sphere/navigation.css">
+<script defer src="./sphere/navigation.js"></script>
+</head>
+<body>
+<header>
+ <a href="msca_sphere.html" class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17.8"/><path d="M2.6 16.4H9c8 0 11.6 5.2 14.8 10.2 2.5 4 5 5.1 8.2 6" stroke="#f8a06a" stroke-width="2.55"/><path d="M3 20.8h6c5.8 0 8.1 3.6 11 8.1 2.5 4 4.7 5.6 7.5 7m-6.2-18.7 6-5.3 4.9 4.5h5.3"/></svg>SPHERE</a>
+ <nav><a href="msca_sphere_explorer.html#history">Earth Explorer</a><a href="msca_sphere_explorer.html#trenches">Trench profiles</a><a href="msca_sphere.html">Project</a></nav>
+</header>
+<main>
+ <div class="intro"><div><h1>Plate reconstructions</h1>
+ <p>Trace a site through time, reconstruct sample locations or export regional plate boundaries.</p></div>
+ <a href="#methods" class="textLink">Methods &amp; data ↓</a></div>
+ <p id="load" role="status">Loading plate rotations and boundaries…</p>
+ <section id="workspace" hidden>
+ <div class="toolbar">
+  <div class="modes" role="group" aria-label="Plate tools">
+   <button id="sites" aria-pressed="true">Track a site</button>
+   <button id="batch" aria-pressed="false">Import sites</button>
+   <button id="region" aria-pressed="false">Export boundaries</button>
+  </div>
+  <label class="reference">Reference frame <select id="frame"><option value="pmag">Palaeomagnetic</option><option value="mantle">Optimised mantle</option><optgroup label="Hold a plate fixed" id="anchors"></optgroup></select></label>
+  <button id="share">Copy link</button><a class="standalone textLink" id="standalone" target="_blank" rel="noopener" href="msca_sphere_plates.html">Open separately ↗</a>
+ </div>
+ <output id="feedback" role="status"></output>
+ <div class="desk">
+  <div class="visual">
+   <div class="time">
+    <b id="epoch"></b>
+    <button id="play" aria-label="Play through time">▶</button>
+    <button id="older" aria-label="Older reconstruction">‹</button>
+    <input id="time" aria-label="Reconstruction age in Ma, older on the left" dir="rtl" type="range" min="0" max="1000" step="1" value="100">
+    <button id="younger" aria-label="Younger reconstruction">›</button>
+    <label><input id="age" aria-label="Age in Ma" type="number" min="0" max="1000" step="1" value="100"> Ma</label>
+   </div>
+   <div id="mapPanel">
+    <canvas id="map" width="1440" height="720" role="img" aria-label="Global reconstruction. Use the coordinate fields to choose a site or region."></canvas>
+    <div id="mapHint" hidden></div>
+   </div>
+   <div class="key" aria-label="Map layers">
+    <label><input type="checkbox" id="showLand" checked>Continental crust</label>
+    <label><input type="checkbox" id="showTrench" checked>Subduction</label>
+    <label><input type="checkbox" id="showRidge" checked>Ridges</label>
+    <label><input type="checkbox" id="showOther" checked>Other boundaries</label>
+    <label id="pathKey"><input type="checkbox" id="showPath" checked>Site path</label>
+   </div>
+   <output id="mapRead"></output>
+  </div>
+  <aside>
+   <div id="sitePanel">
+    <div class="heading"><h2>Present-day site</h2><button id="pick">Pick on map</button></div>
+    <label class="wide"><span class="sr">Example site</span><select id="sample"><option value="">Custom site</option><option value="andes">Central Andes</option><option value="india">Central India</option><option value="australia">Queensland</option><option value="africa">Southern Africa</option><option value="greenland">Greenland</option></select></label>
+    <div class="coords"><label>Longitude °E<input type="number" id="lon" required min="-180" max="180" step="any"></label><label>Latitude °N<input type="number" id="lat" required min="-90" max="90" step="any"></label></div>
+    <label class="wide">Moving plate<select id="plate"><option value="auto">From site</option></select></label>
+    <small id="assignment"></small>
+    <div class="readout" aria-live="polite">
+     <h3 id="atAge"></h3>
+     <strong id="position"></strong>
+     <div class="numbers"><div><span>Speed</span><b id="speed"></b></div><div><span>Azimuth</span><b id="az"></b></div></div>
+     <small id="stage"></small>
+    </div>
+    <div class="actions"><button id="csv">History CSV ↓</button><button id="pathGeo">Path GeoJSON ↓</button></div>
+    <small id="caution"></small>
+   </div>
+   <div id="batchPanel" hidden>
+    <h2>Reconstruct sample sites</h2>
+    <p>Use present-day <b>lon</b> and <b>lat</b> in decimal degrees. Add <b>id</b>, <b>age_Ma</b> or <b>plate_id</b> if available.</p>
+    <label>CSV or GeoJSON points<input type="file" id="file" accept=".csv,.geojson,.json"></label>
+    <div class="actions"><button id="trySites">Try example</button><button id="template">CSV template ↓</button></div>
+    <small>Up to 10,000 sites or 2 MB. Imported data stay in this window and are excluded from links and saved views.</small>
+    <p id="batchError" role="alert"></p>
+    <div id="loadedSites" hidden>
+     <label>Reconstruct at<select id="batchMode"><option value="map">Map age</option><option value="sample">Each sample’s age</option></select></label>
+     <div class="readout"><h3 id="batchName"></h3><strong id="mapped"></strong><small id="batchInfo"></small></div>
+     <div class="actions" id="sampleTimes"><button id="earlier">‹ Older sample</button><button id="later">Younger sample ›</button></div>
+     <div class="actions"><button class="accent" id="sampleCSV">Results CSV ↓</button><button id="sampleGeo">GeoJSON ↓</button></div>
+     <button id="clearSites">Clear samples</button>
+    </div>
+   </div>
+   <div id="areaPanel" hidden>
+    <h2>Study area</h2>
+    <p>Select <strong>Draw area</strong>, then drag between two corners on the map. You can also enter coordinates below. For a region crossing 180°, set west greater than east.</p>
+    <div class="actions"><button id="drawBox" aria-pressed="false">Draw area</button><button id="global">Whole Earth</button></div>
+    <div class="coords">
+     <label>West °E<input id="west" type="number" required min="-180" max="180" step="any"></label>
+     <label>East °E<input id="east" type="number" required min="-180" max="180" step="any"></label>
+     <label>South °N<input id="south" type="number" required min="-90" max="90" step="any"></label>
+     <label>North °N<input id="north" type="number" required min="-90" max="90" step="any"></label>
+    </div>
+    <div class="readout"><h3 id="counts"></h3><div id="byType"></div></div>
+    <p>Export the checked boundary layers, clipped to this area. Trench segments include plate IDs and signed normal convergence where available.</p>
+    <div class="actions"><button id="geo" class="accent">GeoJSON ↓</button><button id="table">Segments CSV ↓</button></div>
+   </div>
+  </aside>
+ </div>
+ <section id="sampleResults" hidden>
+  <div class="heading"><h2>Sample reconstructions</h2><div class="actions"><button id="prevSamples">‹ Previous</button><span id="samplePage"></span><button id="nextSamples">Next ›</button></div></div>
+  <p>Select a sample to open its site history. The map shows only samples at the displayed age. Both downloads include every row, with missing rotations flagged.</p>
+  <div class="tableScroll"><table><thead><tr><th>Sample</th><th>Plate ID</th><th>Requested Ma</th><th>Model Ma</th><th>Longitude °E</th><th>Latitude °N</th><th>cm/yr</th><th>Azimuth</th><th>Assignment</th></tr></thead><tbody id="sampleRows"></tbody></table></div>
+ </section>
+ <section id="chartPanel">
+  <div class="graphTitle"><label><span class="sr">History variable</span><select id="metric"><option value="lat">Latitude (°N)</option><option value="speed">Speed (cm/yr)</option><option value="lon">Longitude (°E)</option></select></label><div id="legend"></div>
+  <button id="plot" class="accent">Compare in Earth Explorer →</button></div>
+  <canvas id="chart" aria-label="Site history. Select an age on the graph to update the map." role="img"></canvas>
+  <output id="probe"></output>
+ </section>
+ </section>
+ <details id="methods"><summary>Methods, limitations &amp; source data</summary>
+  <h2>What moves with the plate?</h2>
+  <p>The site follows one rigid plate ID back in time. For a site selected in the trench atlas, the path follows the assigned plate. The trench itself may migrate independently. The automatic ID comes from present-day resolved GPlates polygons sampled at the centres of 0.5° cells. Check the assignment near boundaries and in deforming regions. You can override it. A rotation can predate the rock or crust at the site. Gaps indicate unavailable rotations.</p>
+  <p>The map and curves use finite rotations sampled with <a href="https://www.gplates.org/docs/pygplates/generated/pygplates.RotationModel.html">pyGPlates</a> every 5 Myr, and every 1 Myr from 730 to 620 Ma. At age t, speed and azimuth describe forward motion from t + 5 Ma to t, evaluated at the reconstructed site on a sphere of radius 6,371 km. Azimuth is clockwise from geographic north in the selected frame. Speed requires both rotations. The comparator uses regular 5 Myr samples below 1,000 Ma. It unwraps successive longitudes across ±180° before binning. CSV files keep the original longitudes.</p>
+  <h2>Reconstructing sample collections</h2>
+  <p>At the map age, all points use one reconstruction. In sample-age mode each row uses its closest available reconstruction, with ties going to the older age. The results record both ages. A supplied plate ID overrides the grid. Unknown IDs remain unresolved. Exports include the input row number and sample ID so you can join your original measurements. Other columns are ignored. GeoJSON uses null geometry for unresolved points.</p>
+  <h2>Reference frames</h2>
+  <p>The default is the palaeomagnetic frame of <a href="https://doi.org/10.1016/j.earscirev.2020.103477">Merdith et al. (2021)</a>, with plate 0 fixed. Ancient absolute longitudes are poorly constrained. The optimised mantle frame follows <a href="https://doi.org/10.5194/se-13-1127-2022">Müller et al. (2022)</a>. We rotate the whole reconstruction using the difference between their Africa rotations. The two frames share relative plate motions. Use the palaeomagnetic latitude for climate comparisons. Mantle and plate-fixed latitudes are frame coordinates. Treat Pacific absolute motion at 250–83 Ma with particular caution.</p>
+  <p>In a plate-fixed frame, all layers rotate relative to the reference plate. That plate stays at its present coordinates. The yellow path shows the site's positions through the selected age. The path overlays a single map snapshot. A crossing on the map does not establish a past plate boundary encounter.</p>
+  <h2>Regional exports</h2>
+  <p>Lines are simplified for Earth Explorer. Subduction endpoints were stored to 0.01°, other lines to 0.1°. Clipping uses straight segments in longitude and latitude after rotation, split at ±180°. Trench convergence is positive for closing. Unlike site velocities, these relative rates use the atlas’s 1 Myr stages. Ridges are the divergent subset defined in <a href="msca_sphere_explorer.html#data" target="_top">Data &amp; methods</a>. Continental crust includes shelves. Its raster serves as geographic context and is excluded from line exports.</p>
+  <p>SPHERE calculations from <a href="https://doi.org/10.5281/zenodo.13635864">Merdith et al. v1.2.4</a> and <a href="https://doi.org/10.5281/zenodo.10699350">Müller et al. v1.1.0</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adapted from the palaeogeography workflow developed for the <a href="https://github.com/Minerallo/WorldBuilder/tree/visual_builder_interface/contrib/world_builder_gui">Geodynamic World Builder Visual Builder</a>. <a href="./sphere/prepare-plate-paths.py" download>Processing script ↓</a> · <a href="./sphere/plate-paths.json" download>Rotations, grid and source checksums ↓</a></p>
+ </details>
+</main>
+<script type="module" src="./sphere/plates.js"></script>
+</body></html>

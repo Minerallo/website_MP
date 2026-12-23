@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <meta name="theme-color" content="#f7faf9">
-<meta name="description" content="Follow project updates, scientific talks and open-source software for modelling plate tectonics.">
-<meta property="og:title" content="Progress | SPHERE">
-<meta property="og:description" content="Follow project updates, scientific talks and open-source software for modelling plate tectonics.">
+<meta name="description" content="Follow the four SPHERE work packages, research milestones and open-source software developments.">
+<meta property="og:title" content="Updates | SPHERE">
+<meta property="og:description" content="Follow the four SPHERE work packages, research milestones and open-source software developments.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMwNjE2MjIiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTBmNGZjIiBzdHJva2Utd2lkdGg9IjMiLz48Y2xpcFBhdGggaWQ9Im8iPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjIzIi8+PC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjbykiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNSAyNmgxM2MxNSAwIDEzIDI2IDM3IDI2IiBzdHJva2U9IiM2MWRkZGEiLz48cGF0aCBkPSJNMzQgMjhsNy03IDYgNWgxNCIgc3Ryb2tlPSIjZmZiMTc0Ii8+PC9nPjwvc3ZnPg==">
-<title>Progress | SPHERE · Michaël Pons</title>
+<title>Updates | SPHERE · Michaël Pons</title>
 <link rel="license" type="text/plain" href="./sphere/fonts.txt">
 <style>@font-face{font-family:"DM Sans";font-weight:100 900;font-style:normal;font-display:swap;src:url("./sphere/dm-sans.woff2") format("woff2")}
 @font-face{font-family:"Newsreader";font-weight:200 800;font-style:normal;font-display:swap;src:url("./sphere/newsreader.woff2") format("woff2")}
@@ -107,6 +107,14 @@ h2,.editorial h3{font:500 clamp(1.68rem,2.48vw,2.22rem)/1.17 var(--display);lett
 .enlarge img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
 .enlarge.logos img{width:60%;margin:auto}
 .enlarge span{display:grid;place-items:center;position:absolute;bottom:.6rem;right:.6rem;min-width:40px;min-height:40px;background:#06121ddd;color:white;border-radius:50%}
+.progress .flyers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.progress .flyers .enlarge{aspect-ratio:1086/1536}
+.progress .flyers span{bottom:.2rem;right:.2rem}
+.progress .flyer-credit{font-size:.87rem;line-height:1.4;color:var(--muted);margin-top:.48rem}
+.flyer-credit summary{cursor:pointer}
+.flyer-credit p{margin:.5rem 0}
+.progress #coupling img{object-fit:cover}
+.progress .archive{margin-top:2rem}
 .enlarge:hover span{background:#006b60}
 .science{display:grid;grid-template-columns:36% auto;gap:9%;padding-top:.45rem}
 .method-list a,.method-list span{display:block}
@@ -194,6 +202,39 @@ dialog::backdrop{background:#010a12ed}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:690px){dialog{width:100%;height:100dvh;border-radius:0}}
 </style>
+<style>
+.plan{border-block:1px solid #b7cfca;padding:1.65rem 0 2rem;display:grid;grid-template-columns:1fr 1.65fr;gap:5%}
+.plan h2,.milestones h2{font:480 clamp(1.85rem,3vw,2.65rem)/1.14 var(--display);letter-spacing:-.035em}
+.plan p:not(.kicker),.milestones p{color:var(--muted);max-width:62ch}
+.plan h2{margin:.65rem 0}.plan small{display:block;margin-top:1rem;color:var(--sea);font-weight:600}
+.axis,.lane{display:grid;grid-template-columns:3.2rem 1fr;gap:1rem;align-items:center}
+.axis{font-size:.81rem;color:var(--muted);margin-bottom:.4rem}
+.axis div{display:flex;justify-content:space-between}
+.lane{padding:.55rem 0;font-weight:600;font-size:.95rem;line-height:1.3;min-height:44px}
+.lane:hover,.lane[aria-current]{color:var(--sea)}
+.lane:hover .rail i,.lane[aria-current] .rail i{background:#006b60}
+.lane strong{color:var(--sea);margin-right:.6rem}
+.rail{height:15px;background:repeating-linear-gradient(to right,#dce9e6 0 calc(100% / 24 - 2px),transparent calc(100% / 24 - 2px) calc(100% / 24));position:relative}
+.rail i{position:absolute;background:#53958c;border-radius:3px;height:100%;left:calc(var(--offset)*100% / 24);width:calc(var(--span)*100% / 24)}
+.rail:after{content:"";position:absolute;display:var(--marker,none);left:var(--today);width:2px;background:#b0522a;top:-16px;bottom:-16px}
+.key{font-size:.83rem;margin-top:1.2rem;display:flex;gap:1.3rem;justify-content:flex-end}
+.key span:before{content:"";display:inline-block;background:#53958c;width:18px;height:9px;margin-right:7px}
+.key time{color:#964122}.key time:before{content:"";border-left:2px solid #b0522a;margin-right:7px}
+.milestones{margin:2.6rem 0 1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:baseline}
+.milestones p{font-size:.9rem}
+.package{display:flex;align-items:baseline;gap:1.3rem;border-top:1px solid #c6d8d5;padding:1.35rem 0;scroll-margin-top:6rem}
+.package strong{color:var(--sea)}
+.package h3{font:480 clamp(1.35rem,2.1vw,1.85rem)/1.15 var(--display);letter-spacing:-.02em}
+.package:focus{background:var(--soft);outline:2px solid var(--sea)}
+@media(max-width:960px){.plan{grid-template-columns:1fr;gap:1.8rem}.plan p:not(.kicker){max-width:none}}
+@media(max-width:720px){
+.axis,.lane{grid-template-columns:2.7rem 1fr;gap:.5rem}.lane em,.axis>span,.axis div span:nth-child(even){display:none}.axis div{grid-column:2}
+.milestones{gap:.35rem}.key{justify-content:space-between;gap:.4rem;font-size:.77rem}
+}
+.lane em{font-style:normal}
+</style><link rel="stylesheet" href="./sphere/editorial.css">
+<link rel="stylesheet" href="./sphere/navigation.css">
+<script defer src="./sphere/navigation.js"></script>
 </head>
 <body class="progress" id="top">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons">
@@ -227,61 +268,127 @@ body:has(dialog[open]){overflow:hidden}
  <div class="head-inner">
   <a href="msca_sphere.html" class="wordmark" aria-label="SPHERE project"><svg aria-hidden="true"><use href="#mark"/></svg>SPHERE</a>
   <button id="navbtn" aria-controls="navlinks" aria-expanded="false">Menu<svg aria-hidden="true"><use href="#menu"/></svg></button>
-  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html" aria-current="page">Progress</a><a href="msca_sphere_papers.html">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
+  <nav class="primary" id="navlinks" aria-label="Main navigation"><a href="msca_sphere.html">Project</a><a href="msca_sphere_explorer.html">Explorer</a><a href="msca_sphere_progress.html" aria-current="page">Updates</a><a href="msca_sphere_papers.html">Papers</a><a href="msca_sphere_collaborators.html">Collaborators</a><a class="nav-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a></nav>
   <a class="menu-owner" href="https://minerallo.github.io/website_MP/">Michaël Pons</a>
  </div>
 </header>
 <main id="main"><div class="wrap editorial">
- <div class="pageheading"><h1>Progress</h1><p>Research updates, talks and open-source software from the project.</p></div>
- <nav class="switch" aria-label="Progress"><a href="#updates" data-pane="updates">Updates</a><a href="#tools" data-pane="tools">Software</a></nav>
+ <div class="pageheading"><h1>Updates</h1><p>Follow project news, check progress across the fellowship and explore the software developed for SPHERE.</p></div>
+ <nav class="switch" aria-label="Project updates"><a href="#updates" data-pane="updates">News</a><a href="#overview" data-pane="overview">Fellowship timeline</a><a href="#tools" data-pane="tools">Software</a></nav>
+ <section hidden id="overview" data-section="overview" aria-label="Project overview">
+<div class="plan">
+<div><p class="kicker">September 2026 – August 2028</p><h2 id="period">24-month fellowship</h2>
+
+<small id="clock"></small></div>
+<div><div class="axis"><span></span><div><span>Sep 2026</span><span>Mar 2027</span><span>Sep 2027</span><span>Mar 2028</span><span>Aug 2028</span></div></div>
+<div id="schedule"></div><p class="key"><span>Planned work</span><time id="today"></time></p></div>
+</div>
+<div class="milestones"><h2>Work packages</h2></div>
+<div class="package" tabindex="-1" id="wp1" data-months="1-5"><strong>WP1</strong><h3>Surface process benchmarks</h3></div>
+<div class="package" tabindex="-1" id="wp2" data-months="6-11"><strong>WP2</strong><h3>Regional subduction in the Andes</h3></div>
+<div class="package" tabindex="-1" id="wp3" data-months="12-21"><strong>WP3</strong><h3>Global mantle convection and plate motion</h3></div>
+<div class="package" tabindex="-1" id="wp4" data-months="6,10-11,20-22"><strong>WP4</strong><h3>Analysis of tectonic evolution</h3></div>
+</section>
+<script>
+(()=>{
+ const plan=document.querySelector('.plan'), packages=[...document.querySelectorAll('.package')];
+ const now=new Date(), boundary=n=>Date.UTC(2026,8+n,1);
+ const month=(now.getUTCFullYear()-2026)*12+now.getUTCMonth()-8;
+ const active=month>=0&&month<24;
+ const today=document.querySelector('#today');
+ if(active){
+   const offset=month+(now-boundary(month))/(boundary(month+1)-boundary(month));
+   plan.style.setProperty('--today',offset/24*100+'%');
+   plan.style.setProperty('--marker','block');
+   today.textContent='Today · '+now.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+   document.querySelector('#period').textContent='Month '+(month+1)+' of 24';
+   document.querySelector('#clock').textContent=Math.floor((now-boundary(0))/(boundary(24)-boundary(0))*100)+'% of fellowship time elapsed';
+ }else{
+   today.hidden=true;
+   document.querySelector('#period').textContent=month<0?'Fellowship starts in September 2026':'Fellowship period ended';
+ }
+ for(const wp of packages){
+   const link=document.createElement('a');
+   link.className='lane';link.href='#'+wp.id;
+   link.setAttribute('aria-label',wp.innerText);
+   link.innerHTML='<span><strong>'+wp.id.toUpperCase()+'</strong></span><span class="rail"></span>';
+   for(const part of wp.dataset.months.split(',')){
+     const [first,last=first]=part.split('-').map(Number);
+     const bar=document.createElement('i');
+     bar.style.setProperty('--offset',first-1);bar.style.setProperty('--span',last-first+1);
+     link.lastElementChild.append(bar);
+   }
+   link.onclick=e=>{
+     if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+     e.preventDefault();
+     wp.focus({preventScroll:true});
+     wp.scrollIntoView({block:'nearest'});
+   };
+   document.querySelector('#schedule').append(link);
+ }
+})();
+</script>
  <section data-section="updates" id="updates" aria-label="Research updates">
  <div class="notes">
     <div class="entries">
-     <article class="entry active">
-       <h3><button type="button" aria-expanded="true" aria-controls="coupling"><span class="tag">In development</span>Following sediment from mountains to the sea</button></h3>
-       <div class="copy" id="coupling">
-         <p>I’m connecting two computer models. FastScape simulates how mountains wear down and rivers carry sediment. ASPECT simulates how rock moves deep inside Earth. Together they will let us test what happens when more sediment reaches a place where one plate sinks beneath another.</p>
-         <div class="experiments"><a class="textlink" href="msca_sphere_explorer.html#sediment">Try a simple river experiment</a><a class="textlink" href="https://github.com/geodynamics/aspect/pull/6389" target="_blank" rel="noopener noreferrer">Follow the code on GitHub</a></div>
-         <figure class="visual"><button class="enlarge" aria-label="Enlarge SPHERE research diagram"><img src="../img/news_MSCA2026.jpg" width="2840" height="1192" alt="The SPHERE research plan, with a spherical mantle model, an Andean subduction cross-section and a landscape model."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
-         <figcaption>The project connects a river system on the right, two colliding plates in the middle and the whole Earth on the left.</figcaption></figure>
-       </div>
+     <article class="entry" id="coupling">
+         <figure class="visual"><button class="enlarge" aria-label="Enlarge the Copper River Delta"><img src="sphere/copper-river.jpg" width="2400" height="1599" alt="Glaciers and sediment-laden channels of the Copper River Delta in Alaska."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+         <figcaption><a href="https://science.nasa.gov/earth/earth-observatory/copper-river-delta-81784/">Copper River Delta, Alaska</a>. Robert Simmon and Jesse Allen, NASA Earth Observatory, using USGS Landsat 8 data.</figcaption></figure>
+         <h3><span class="tag">Research in progress</span>Linking landscape evolution to subduction</h3>
+         <div class="copy">
+         <p>I am developing the coupling between ASPECT and the C++ version of FastScape. The aim is to test how changes in rainfall and glacial erosion affect the amount of sediment reaching ocean trenches, and whether that sediment alters how the plates slide past one another.</p>
+         <div class="experiments"><a class="textlink" href="msca_sphere_explorer.html#sediment">Explore sediment transport</a><a class="textlink" href="https://github.com/geodynamics/aspect/pull/6389" target="_blank" rel="noopener noreferrer">Follow the code on GitHub</a></div></div>
      </article>
-     <article class="entry">
-       <h3><button type="button" aria-expanded="false" aria-controls="talk"><span class="tag"><time datetime="2026-11-03">3 November 2026</time> · Seminar</span>From Snowball Earth to Venus</button></h3>
-       <div class="copy" id="talk">
-         <p>At the University of Graz, I presented a comparison of Earth and Venus. Their different climate histories offer two starting points for thinking about how a planet’s surface and interior evolve together.</p>
-         <a class="textlink" href="https://minerallo.github.io/website_MP/files/news.html#graz-talk-2026" target="_blank" rel="noopener noreferrer">Read about the visit</a>
+     <article class="entry" id="egu27">
+         <div class="visual"><div class="flyers"><button class="enlarge" aria-label="Enlarge GD2.5 flyer"><img src="../img/egu27-subduction.jpg" alt="EGU27 GD2.5 call for abstracts: Subduction dynamics: initiation, evolution and interactions from the surface to the deep mantle" loading="lazy" width="1086" height="1536"><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+<button class="enlarge" aria-label="Enlarge GS1.18 flyer"><img src="../img/egu27-visualisation.jpg" alt="EGU27 GS1.18 call for abstracts: Exploring new dimensions in geoscientific visualization and interaction" loading="lazy" width="1086" height="1536"><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+<button class="enlarge" aria-label="Enlarge GD4.5 flyer"><img src="../img/egu27-surface-fingerprints.jpg" alt="EGU27 GD4.5 call for abstracts: Surface fingerprints of deep Earth dynamics: integrating geological records, geophysical observations and geodynamic models" loading="lazy" width="1122" height="1402"><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+</div>
+         <details class="flyer-credit"><summary>Session flyers and image credits</summary><p>Session flyer supplied by Michaël Pons. Bathymetry: NOAA/NCEI; numerical model: Michaël Pons, using ASPECT.</p><p>Session flyer supplied by Michaël Pons. Image credits: OpenLEM — Liebl et al. (2023), CC BY 4.0; AR photo — Sandra Scholz / University of Potsdam; collaboration photo — Tobias Hopfgarten; Unreal globe — Michaël Pons; virtual outcrop — Fonic Geoscience.</p><p>EGU27 GD4.5 session flyer. Solicited speaker: Guido M. Gianni.</p></details></div>
+         <h3><span class="tag"><time datetime="2026-12">December 2026</time> · Call for abstracts</span>Three sessions at EGU27</h3>
+         <div class="copy"><p>At the EGU General Assembly in Vienna and online (4–9 April 2027), I will lead <a href="https://meetingorganizer.copernicus.org/EGU27/session/59791">GD2.5 on subduction dynamics</a>, co-lead <a href="https://meetingorganizer.copernicus.org/EGU27/session/61841">GS1.18 on geoscientific visualisation and interaction</a> and co-convene <a href="https://meetingorganizer.copernicus.org/EGU27/session/59810">GD4.5 on surface fingerprints of deep Earth dynamics</a>.</p></div>
+     </article>
+     <article class="entry" id="talk">
          <figure class="visual"><button class="enlarge" aria-label="Enlarge the photograph from Graz"><img loading="lazy" decoding="async" src="../img/news_Graz2026.png" width="2736" height="1266" alt="A street in Graz and its clock tower, photographed during the seminar visit."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button><figcaption>Graz, Austria, during the invited seminar. Photograph courtesy of Michaël Pons.</figcaption></figure>
-       </div>
+         <h3><span class="tag"><time datetime="2026-11-03">3 November 2026</time> · Seminar</span>From Snowball Earth to Venus</h3>
+         <div class="copy">
+         <p>In my invited seminar at the University of Graz, <em>A song of ice and fire: From Snowball Earth to Venus</em>, I discussed how contrasting surface conditions may influence tectonic evolution. I thank Menno Fraters and the Graz geoscience team for the invitation and for our discussions on ocean–climate interactions, palaeoclimate and high-pressure metamorphism.</p>
+         <a class="textlink" href="https://minerallo.github.io/website_MP/files/news.html#graz-talk-2026" target="_blank" rel="noopener noreferrer">Read about the visit</a></div>
      </article>
-     <article class="entry">
-       <h3><button type="button" aria-expanded="false" aria-controls="outreach"><span class="tag"><time datetime="2026-09-29">29 September 2026</time> · Outreach</span>A landscape and a mantle to explore</button></h3>
-       <div class="copy" id="outreach">
-         <p>For the Night of Science, I built interactive experiments that let visitors shape a mountain range, follow the rivers that erode it and watch cold material sink through the mantle.</p>
-         <div class="experiments"><a class="textlink" href="https://minerallo.github.io/website_MP/games/landscape.html" target="_blank" rel="noopener noreferrer">Shape a landscape</a><a class="textlink" href="https://minerallo.github.io/website_MP/games/mantle.html" target="_blank" rel="noopener noreferrer">Stir the mantle</a></div>
+     <article class="entry" id="outreach">
          <figure class="visual"><button class="enlarge" aria-label="Enlarge the mantle experiment"><img loading="lazy" decoding="async" src="../img/outreach-mantle.png" width="3420" height="1774" alt="The mantle convection teaching experiment, with a sinking cold slab shown in blue."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button><figcaption>A cold slab sinks in the mantle convection teaching experiment.</figcaption></figure>
-       </div>
+         <h3><span class="tag"><time datetime="2026-09-29">29 September 2026</time> · Outreach</span>Night of Science · Interactive geodynamics</h3>
+         <div class="copy">
+         <p>I developed three arcade games for the Night of Science. Visitors could carve river valleys into a mountain range, drive mantle convection and trace a fault to see how seismic waves travel.</p>
+         <div class="experiments"><a class="textlink" href="https://minerallo.github.io/website_MP/games/landscape.html" target="_blank" rel="noopener noreferrer">Shape a landscape</a><a class="textlink" href="https://minerallo.github.io/website_MP/games/mantle.html" target="_blank" rel="noopener noreferrer">Stir the mantle</a><a class="textlink" href="https://minerallo.github.io/website_MP/games/earthquake.html" target="_blank" rel="noopener noreferrer">Trigger an earthquake</a></div></div>
      </article>
-     <article class="entry">
-       <h3><button type="button" aria-expanded="false" aria-controls="start"><span class="tag"><time datetime="2026-09-01">1 September 2026</time> · Fellowship</span>SPHERE begins in Rome</button></h3>
-       <div class="copy" id="start">
-         <p>My Marie Skłodowska-Curie fellowship began at Roma Tre’s Laboratory of Experimental Tectonics. Could changes in rainfall and ice affect how continents come together and break apart? That question is at the heart of SPHERE.</p>
-         <a class="textlink" href="https://cordis.europa.eu/project/id/101266362" target="_blank" rel="noopener noreferrer">Read the research objectives</a>
+     <article class="entry" id="start">
          <figure class="visual"><button class="enlarge logos" aria-label="Enlarge the host institution logos"><img loading="lazy" src="../img/news_Romatre26.jpg" width="879" height="540" alt="Roma Tre University and its Laboratory of Experimental Tectonics."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button><figcaption>Laboratory of Experimental Tectonics, Roma Tre University, Italy.</figcaption></figure>
-       </div>
+         <h3><span class="tag"><time datetime="2026-09-01">1 September 2026</time> · Fellowship</span>SPHERE begins at Roma Tre University</h3>
+         <div class="copy">
+         <p>On 1 September, I began my Marie Skłodowska-Curie Postdoctoral Fellowship at Roma Tre University. I joined the Laboratory of Experimental Tectonics on 1 May, hosted by Francesca Funiciello and Claudio Faccenna, after seven and a half years at GFZ Potsdam.</p><p> SPHERE connects regional studies of subduction in the Andes with global models of mantle circulation and plate motion.</p>
+         <a class="textlink" href="https://cordis.europa.eu/project/id/101266362" target="_blank" rel="noopener noreferrer">Read the research objectives</a></div>
+     </article>
+     <article class="entry" id="selection">
+         <figure class="visual"><button class="enlarge" aria-label="Enlarge SPHERE research diagram"><img src="../img/news_MSCA2026.jpg" width="2840" height="1192" alt="The SPHERE research plan, with a spherical mantle model, an Andean subduction cross-section and a landscape model."><span><svg aria-hidden="true"><use href="#expand"/></svg></span></button>
+         <figcaption>SPHERE models at global, regional and landscape scales, from left to right.</figcaption></figure>
+         <h3><span class="tag"><time datetime="2026-02-09">9 February 2026</time> · Funding</span>SPHERE selected for a Marie Skłodowska-Curie Postdoctoral Fellowship</h3>
+         <div class="copy"><p>SPHERE will investigate whether changes in erosion and sediment supply at subduction zones can influence mantle circulation and the supercontinent cycle. The project brings together researchers at Roma Tre University, Colorado State University, GFZ Potsdam and the University of Milano-Bicocca.</p>
+         <a class="textlink" href="https://cordis.europa.eu/project/id/101266362">EU grant record on CORDIS</a></div>
      </article>
     </div>
-    <div class="display" aria-live="polite"></div>
+    <p class="archive"><a class="textlink" href="https://minerallo.github.io/website_MP/#7">All news from Michaël Pons</a></p>
+
   </div>
  </section>
  <section class="science" id="software" data-section="tools" hidden aria-labelledby="tools">
- <div><p class="kicker">Open-source modelling</p><h2 id="tools">How do we measure change inside Earth?</h2>
-  <p class="sub">These tools let us compare virtual Earths. Each link opens the proposed code and examples in ASPECT, the software we use to model Earth’s interior.</p>
+ <div><p class="kicker">Open-source modelling</p><h2 id="tools">Geodynamic analysis in ASPECT</h2>
+  <p class="sub">Three proposed additions to ASPECT quantify deformation, continental fragmentation and mantle flow. Each link includes the implementation and examples.</p>
  </div>
  <div class="method-list">
-  <a href="https://github.com/geodynamics/aspect/pull/7071" target="_blank" rel="noopener noreferrer"><h3>Where does deformation concentrate?</h3><p>Measure how much of the surface accounts for 80% or 90% of the total deformation.</p><span>Surface plateness · ASPECT #7071</span></a>
-  <a href="https://github.com/geodynamics/aspect/pull/7082" target="_blank" rel="noopener noreferrer"><h3>When does a continent split?</h3><p>Track the number, area, perimeter and motion of connected continental blocks.</p><span>Continental fragmentation · ASPECT #7082</span></a>
-  <a href="https://github.com/geodynamics/aspect/pull/7092" target="_blank" rel="noopener noreferrer"><h3>What crosses a given mantle depth?</h3><p>Track how much hot rock rises and how much cold rock sinks through a chosen depth.</p><span>Plume and slab flux · ASPECT #7092</span></a>
+  <a href="https://github.com/geodynamics/aspect/pull/7071" target="_blank" rel="noopener noreferrer"><h3>Localisation of surface deformation</h3><p>Measure how much of the surface accounts for 80% or 90% of the total deformation.</p><span>Surface plateness · ASPECT #7071</span></a>
+  <a href="https://github.com/geodynamics/aspect/pull/7082" target="_blank" rel="noopener noreferrer"><h3>Continental fragmentation</h3><p>Track the number, area, perimeter and motion of connected continental blocks.</p><span>Continental fragmentation · ASPECT #7082</span></a>
+  <a href="https://github.com/geodynamics/aspect/pull/7092" target="_blank" rel="noopener noreferrer"><h3>Mantle plume and slab flux</h3><p>Quantify the upward flux of hot mantle material and the downward flux of cold slabs at a specified depth.</p><span>Plume and slab flux · ASPECT #7092</span></a>
  </div>
 </section>
 
@@ -313,25 +420,15 @@ body:has(dialog[open]){overflow:hidden}
  document.addEventListener('focusin',e=>{if(!e.target.closest('.sitehead'))setMenu(false)});
  window.addEventListener('pageshow',()=>setMenu(false));
  const panes=[...document.querySelectorAll('[data-section]')], links=[...document.querySelectorAll('[data-pane]')];
- const search=one('paperQuery');
- function filter(){
-  const all=[...document.querySelectorAll('.paperlist li,.conference')],fold=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const terms=fold(search.value.trim()).split(/\s+/);
-  for(const li of all){
-    const s=fold([...li.children].slice(0,2).map(e=>e.textContent).join(' '));
-    li.hidden=terms.some(t=>!s.includes(t));
-    const topic=li.querySelector('.topic');
-    if(topic&&terms[0]&&!li.hidden&&terms.some(t=>fold(topic.querySelector('strong').textContent).includes(t)&&!fold(topic.querySelector('summary').textContent).includes(t)))topic.open=true;
-  }
-  one('emptyPapers').hidden=all.some(e=>!e.hidden&&!e.closest('[data-section]').hidden);
- }
- if(search)search.oninput=filter;
  if(!panes.length)return;
  function select(hash,scroll=false){
-  const section=panes.find(el=>el.dataset.section===hash||el.querySelector('[id="'+CSS.escape(hash)+'"]'))||panes[0];
+  const section=panes.find(el=>el.dataset.section===hash||el.querySelector('[id="'+CSS.escape(hash)+'"]'))||panes.find(el=>el.dataset.section==='updates');
   for(const pane of panes)pane.hidden=pane!==section;
   for(const a of links)if(a.dataset.pane===section.dataset.section)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
-  if(search)filter();
+
+  const target=document.getElementById(hash);
+  if(target?.matches('.package')){target.focus();target.scrollIntoView({block:'nearest'});return}
+  if(target?.matches('article.entry')){target.scrollIntoView();return}
   if(scroll){window.scrollTo({top:0,behavior:'instant'})}
  }
  links.forEach(a=>a.onclick=e=>{
@@ -344,44 +441,7 @@ body:has(dialog[open]){overflow:hidden}
 })();
 </script>
 
-<script>(() => {
-  const q = s => document.querySelector(s);
-  const items = [...document.querySelectorAll('.entry')];
-  const wide = matchMedia('(min-width:891px)');
-  const display=q('.display');
-  const entries = items.map(el=>({
-    el, button:el.querySelector('h3 button'), copy:el.querySelector('.copy'), figure:el.querySelector('figure')
-  }));
-  function render() {
-    if(wide.matches && !entries.some(row=>row.el.classList.contains("active"))) entries[0].el.classList.add("active");
-    entries.forEach(({el,button,copy,figure}) => {
-      const active=el.classList.contains('active');
-      button.setAttribute('aria-expanded', String(active));
-      button.setAttribute('aria-disabled',String(active && wide.matches));
-      copy.hidden=!active;
-      if(wide.matches && active) display.append(figure);
-      else copy.append(figure);
-    });
-  }
-  entries.forEach(({el,button},i)=>button.addEventListener('click',()=>{
-    const wasOpen=el.classList.contains('active');
-    if(wide.matches && wasOpen)return;
-    entries.forEach(row=>row.el.classList.remove('active'));
-    if(!wasOpen)el.classList.add('active');
-    render();
-    if (!wide.matches && button.getBoundingClientRect().top<0) button.scrollIntoView({block:'start'});
-  }));
-  wide.addEventListener('change',render);
-  render();
-  function openUpdate(){
-    const target=entries.find(row=>row.copy.id===location.hash.slice(1));
-    if(!target)return;
-    entries.forEach(row=>row.el.classList.toggle('active',row===target));
-    render();
-  }
-  openUpdate();window.addEventListener('hashchange',openUpdate);
-})();
-</script>
+
 <script>(()=>{
  const q=s=>document.querySelector(s);
  const viewer=q('#viewer'), frame=q('.frame'), full=q('#full'), orig=q('#open');

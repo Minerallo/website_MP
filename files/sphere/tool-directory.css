@@ -1,0 +1,161 @@
+/* Tools is a separate destination from the analysis controls. */
+#toTools {
+ display:flex;align-items:center;justify-content:center;gap:.45rem;
+ color:#d6e9f3;border:1px solid #466275;background:#102837;border-radius:6px;
+ min-height:44px;font-size:.95rem;font-weight:560;line-height:1.25;padding:.55rem .95rem;
+}
+#toTools[aria-current=page],#toTools:hover{background:#cde2f6;color:#10283c;border-color:#cde2f6}
+#toTools svg:not(.eu svg){width:1.08rem;height:1.08rem}
+#observatory.directoryOpen .expGrid {display:block;width:min(91%,1380px);margin:1rem auto 0}
+#observatory.directoryOpen .rail {display:flex;position:relative;top:auto;align-items:center;gap:.8rem;margin:0;padding:0 0 1.1rem;border-bottom:1px solid #324958}
+#observatory.directoryOpen #name {margin:0;font-size:clamp(1.45rem,2.45vw,2.25rem)}
+#observatory.directoryOpen .explorerMode {order:0;margin:0 0 0 auto;width:max-content;flex:0 1 auto}
+#observatory.directoryOpen .explorerMode a {font-size:.98rem;padding:.55rem 1.12rem}
+#observatory.directoryOpen #atlasStandalone {margin:0;justify-content:center;gap:.55rem;padding:.55rem .87rem}
+#observatory.directoryOpen :is(#atlasStandalone small,#panes,#viewPicker) {display:none}
+#observatory.discovering .rail {gap:.8rem}
+#observatory.discovering #atlasStandalone{margin:0}
+@media(min-width:1001px){
+ .atlas:not(.discovering,.directoryOpen) #toTools {margin:-.4rem 0 .62rem;justify-content:flex-start;min-height:39px;padding:.5rem .7rem;gap:.58rem}
+}
+@media(max-width:1000px){
+ #toTools{padding-inline:.7rem;font-size:.88rem}
+}
+@media(max-width:920px){
+ .atlas:not(.discovering,.directoryOpen) .rail {display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.6rem}
+ .atlas:not(.discovering,.directoryOpen) #name {grid-area:1/1/2/3}
+ .atlas:not(.discovering,.directoryOpen) #viewPicker {grid-area:1/3;justify-self:end}
+ .atlas:not(.discovering,.directoryOpen) #toTools {grid-area:2/2}
+ .atlas:not(.discovering,.directoryOpen) .explorerMode {grid-area:2/1;width:100%}
+ .atlas:not(.discovering,.directoryOpen) #atlasStandalone {grid-area:2/3}
+}
+@media(max-width:760px){
+ #observatory:is(.directoryOpen,.discovering) .rail{display:flex;flex-wrap:wrap;gap:.5rem}
+ #observatory:is(.directoryOpen,.discovering) #name{flex-basis:100%}
+ #observatory:is(.directoryOpen,.discovering) .explorerMode{margin:0;flex:1}
+ #observatory:is(.directoryOpen,.discovering) .explorerMode a{font-size:.86rem;padding:.51rem .6rem}
+ #observatory.directoryOpen #atlasStandalone{padding:.45rem .66rem}
+ #observatory.directoryOpen .expGrid {width:92%;margin-top:.65rem}
+ #observatory.directoryOpen .rail {padding-bottom:.75rem}
+}
+@media(max-width:510px){
+ #observatory .rail #atlasStandalone,#observatory .rail #toTools{min-height:40px;padding:.42rem .5rem;font-size:.83rem;gap:.2rem}
+ #observatory .rail #atlasStandalone svg:first-child,#observatory .rail #toTools svg{display:none}
+ #observatory .rail .explorerMode a{font-size:.81rem;padding:.48rem .36rem}
+ #observatory .rail{column-gap:.36rem}
+ #observatory .rail .explorerMode{min-width:0}
+}
+@media(max-width:389px){
+ #observatory .rail #atlasStandalone,#observatory .rail #toTools{font-size:.78rem;padding-inline:.38rem}
+ #observatory .rail .explorerMode a{font-size:.77rem;padding-inline:.24rem}
+ #observatory:is(.directoryOpen,.discovering) .rail{gap:.32rem}
+}
+@media(max-width:348px){
+ #observatory .rail .explorerMode a{font-size:.71rem;padding-inline:.17rem}
+ #observatory .rail #atlasStandalone,#observatory .rail #toTools{font-size:.74rem;padding-inline:.25rem}
+}
+#tools {padding:clamp(1.45rem,3.4vw,3.25rem) 0 1.5rem;--border:#345061;--tint:#cce5f9;--subtle:#b5cbd8}
+.directoryTitle,.directorySearch,.directorySearch label,.directoryMeta,.directoryMeta label,#toolSaved,#toolTopics,#toolInfo>div:first-child{display:flex;align-items:center}
+.directoryTitle{justify-content:space-between;gap:1.3rem;flex-wrap:wrap}
+#tools #toolsTitle {font-size:clamp(2.3rem,4.35vw,4.1rem);margin:0;font-weight:460;line-height:1.04}
+.directoryTitle p{font-size:clamp(.94rem,1.18vw,1.05rem);color:var(--subtle);margin:.72rem 0 0;line-height:1.48;text-wrap:pretty;max-width:64ch}
+.directorySearch{gap:.65rem;flex:1 1 360px;max-width:510px;min-width:0}
+.directorySearch label,#toolSaved,.directoryMeta select,#allResources{border:1px solid #476375;border-radius:6px;min-height:45px;background:#0d202e;color:#e4f1fa;font:inherit}
+.directorySearch label{gap:.62rem;min-width:0;flex:1;padding-inline:.85rem;color:var(--subtle)}
+.directorySearch label:focus-within{border-color:#b5daf4;outline:2px solid #b5daf433}
+#toolQuery{width:100%;min-width:0;font:inherit;color:#fff;background:transparent;border:0;outline:0;padding:.58rem 0;font-size:.96rem}
+#toolQuery::placeholder{color:#a9bfcf;opacity:1}
+#toolSaved{padding:.5rem .85rem;gap:.42rem;font-size:.92rem;font-weight:560}
+#savedTotal{font-variant-numeric:tabular-nums}
+#toolSaved[aria-pressed=true],#toolSaved:hover,#allResources:hover{background:#224258;color:white;border-color:#a5c8de}
+#toolTopics {flex-wrap:wrap;gap:.42rem;margin-top:1.6rem}
+#toolTopics button{color:#cde0ed;padding:.5rem .91rem;border:1px solid var(--border);border-radius:24px;font-size:.89rem;line-height:1.4;font-weight:490}
+#toolTopics button[aria-pressed=true]{background:var(--tint);color:#112b3d;border-color:var(--tint);font-weight:630}
+.directoryMeta{flex-wrap:wrap;gap:.6rem 1rem;margin:1.02rem 0 .9rem;color:#b6cddc;font-size:.88rem}
+.directoryMeta label {margin-left:auto;gap:.55rem}
+.directoryMeta select{font-size:.87rem;padding:.3rem .55rem;min-height:35px;cursor:pointer}
+#resetDirectory {color:#ffd5a6;text-decoration:underline;text-underline-offset:4px}
+#resetDirectory:hover{background:none;color:white}
+#toolGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,1.65vw,1.6rem)}
+#toolGrid article {position:relative;isolation:isolate;display:flex;flex-direction:column;background:#102635;border:1px solid #2b495b;border-radius:10px;transition:border-color .18s}
+#toolGrid article:has(a:is(:hover,:focus-visible)){border-color:#98cce4}
+.toolMedia{position:relative;overflow:hidden;aspect-ratio:2.1;background:#15384a;border-radius:9px 9px 0 0}
+.toolMedia :is(img,canvas){width:100%;height:100%;object-fit:cover;display:block}
+.toolMedia img[src$="earth.jpg"]{width:153%;height:auto;position:absolute;top:-35.4%;left:-5%}
+.toolMedia img[src$="datadriven_model.png"]{object-position:center 51%}
+.toolBadge{position:absolute;bottom:.7rem;left:.84rem;background:#04121be6;font-size:.76rem;font-weight:530;letter-spacing:.012em;line-height:1.4;padding:.28rem .56rem;border:1px solid #f4fbff3d;border-radius:4px}
+.toolCopy{display:flex;flex-direction:column;gap:.48rem;padding:1.07rem 1.18rem 1.27rem}
+.provider{font-size:.78rem;color:#9ec1d6;font-weight:530;line-height:1.4;letter-spacing:.015em}
+#toolGrid h3{font-size:clamp(1.3rem,1.77vw,1.65rem);font-weight:580;line-height:1.22;text-wrap:pretty}
+#toolGrid a{display:flex;justify-content:space-between;gap:.5rem;align-items:baseline;color:#f2f8fe}
+#toolGrid a:after{content:"";position:absolute;inset:0;border-radius:10px;z-index:1}
+#toolGrid a span{font-size:1.12rem;color:#a3c5d6}
+#toolGrid a:is(:hover,:focus-visible),#toolGrid a:hover span{color:#ffdcaf}
+.toolCopy p{font-size:clamp(.95rem,1.13vw,1.035rem);color:#c4d6df;line-height:1.52;text-wrap:pretty}
+#toolGrid button,#toolInfo button{border:1px solid #ffffff57;border-radius:50%;display:grid;place-items:center;background:#031723c9;color:white;width:36px;height:36px}
+#toolGrid button{position:absolute;right:.74rem;z-index:2}
+#toolGrid button:hover,#toolInfo button:hover{background:#183e55}
+#toolGrid button.toolCredit{top:calc(.75rem + 43px);width:36px;height:36px}
+.toolBookmark{top:.75rem}
+#toolGrid .toolBookmark[aria-pressed=true]{color:#112a3c;background:#ffdaaa;border-color:#ffdaaa}
+#toolGrid .toolBookmark[aria-pressed=true] svg,#toolSaved[aria-pressed=true] svg{fill:currentColor}
+#toolGrid button svg:not(.eu svg){width:1.21rem;height:1.21rem}
+.directoryFoot,#toolStorage{font-size:.89rem;color:#a9c1d0;max-width:90ch;line-height:1.55;margin-top:1.7rem}
+#toolStorage{margin:0 0 1rem;color:#ffdaaa}
+#toolEmpty{text-align:center;padding:4.5rem 1rem;border-block:1px solid var(--border)}
+#toolEmpty p{color:var(--subtle);margin:.45rem 0 1.2rem}
+#allResources{padding:.55rem 1rem}
+#toolInfo{background:#0f283a;color:white;border:1px solid #547284;border-radius:12px;width:min(94%,740px);padding:1.05rem;max-height:90dvh;overflow:auto}
+#toolInfo::backdrop{background:#020b13ce}
+#toolInfo>div:first-child{justify-content:space-between;gap:.6rem;margin-bottom:1rem}
+#toolInfo button{flex:none}
+#creditFigure{display:grid;place-items:center;background:#061823;border-radius:5px;overflow:hidden}
+#creditFigure :is(img,canvas){display:block;width:auto;max-width:100%;height:auto;max-height:52dvh;object-fit:contain}
+#toolInfo figcaption{margin-top:.88rem;color:#e0ecf4;line-height:1.5;font-size:1rem}
+#toolInfo p{display:flex;flex-wrap:wrap;gap:.28rem 1rem;margin-top:.65rem}
+#toolInfo p a{text-decoration:underline;text-underline-offset:.24rem;color:#acdcff;font-size:.88rem}
+#toolInfo p a:hover{color:white}
+.missingPreview{display:grid;place-items:center;width:100%;height:100%;color:#e4f2fb}
+@media(min-width:1540px){#toolGrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1030px){
+ #toolGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .directoryTitle{display:grid;grid-template-columns:1fr;gap:1rem}
+ .directorySearch{max-width:none}
+ #toolTopics{margin-top:1rem}
+}
+@media(max-width:680px){
+ #toolGrid{grid-template-columns:1fr}
+ #tools #toolsTitle{font-size:2.25rem}
+ #tools{padding-top:1.25rem}
+ .directoryTitle p{margin-top:.45rem;font-size:.92rem}
+ .directorySearch label{gap:.4rem;padding-inline:.57rem}
+ #toolQuery{font-size:1rem}
+ #toolSaved{font-size:.86rem;padding:.5rem .55rem;gap:.31rem}
+ #toolTopics{gap:.36rem}
+ #toolTopics button{padding:.39rem .68rem;font-size:.81rem}
+ .directoryMeta{gap:.4rem .72rem;margin:.8rem 0}
+ .directoryMeta label span{display:none}
+ .directoryMeta select{max-width:136px;font-size:.81rem}
+ .toolCopy{padding:.88rem 1rem 1rem}
+ #toolGrid button{width:40px;height:40px}
+ #toolGrid button.toolCredit{top:calc(.75rem + 47px);bottom:auto;width:40px;height:40px}
+ #toolGrid button svg:not(.eu svg){width:1.28rem;height:1.28rem}
+}
+
+/* Keep the width of the view picker independent of the links on the second row. */
+@media(max-width:520px){
+ #observatory:not(.discovering,.directoryOpen) .rail{grid-template-columns:minmax(max-content,1fr) auto max-content;gap:.58rem .35rem}
+ #observatory:not(.discovering,.directoryOpen) #viewPicker{grid-area:1/2/2/4;max-width:100%}
+ #observatory:not(.discovering,.directoryOpen) #name{grid-area:1/1;font-size:clamp(1.12rem,5.2vw,1.45rem);align-self:center;margin:0}
+ #observatory:not(.discovering,.directoryOpen) .explorerMode{width:auto;margin:0;justify-self:stretch}
+ #observatory .rail #viewPicker span{white-space:normal}
+}
+@media(max-width:360px){
+ #observatory:not(.discovering,.directoryOpen) .rail{grid-template-columns:minmax(0,1fr) auto;gap:.45rem .55rem}
+ #observatory:not(.discovering,.directoryOpen) #viewPicker{grid-area:1/2}
+ #observatory:not(.discovering,.directoryOpen) .explorerMode{grid-area:2/1/3/3}
+ #observatory:not(.discovering,.directoryOpen) #toTools{grid-area:3/1}
+ #observatory:not(.discovering,.directoryOpen) #atlasStandalone{grid-area:3/2;margin:0;justify-content:center}
+ #observatory:not(.discovering,.directoryOpen) .explorerMode a{font-size:.87rem}
+ #observatory:not(.discovering,.directoryOpen) .rail :is(#toTools,#atlasStandalone){font-size:.83rem}
+}

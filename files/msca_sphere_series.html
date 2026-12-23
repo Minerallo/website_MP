@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Time series | SPHERE Earth Explorer</title>
+<link rel="stylesheet" href="./sphere/series.css">
+<link rel="stylesheet" href="./sphere/lab.css">
+<link rel="stylesheet" href="./sphere/navigation.css">
+<script defer src="./sphere/navigation.js"></script>
+</head>
+<body>
+<header><a href="msca_sphere_explorer.html#history">← Earth Explorer</a><h1>Time series</h1>
+<button id="browse" aria-expanded="true" aria-controls="library">Choose curves</button>
+<button id="openAtlas" disabled>Trench atlas</button>
+<button id="sets" disabled>Plot sets</button><button id="vector">SVG ↓</button><button id="export">Export CSV ↓</button><button id="full">⛶ Full screen</button></header>
+<dialog id="manager" aria-labelledby="setTitle">
+ <form method="dialog" class="row"><h2 id="setTitle">Plot sets</h2><button aria-label="Close plot sets">×</button></form>
+ <p>Save the current curves, colours, interval and analysis settings in this browser. Download a file to reopen them elsewhere.</p>
+ <form id="saveSet" class="row"><input required maxlength="80" placeholder="Name this plot set" aria-label="Plot set name" id="setName"><button>Save set</button></form>
+ <div id="setMessage" role="status"></div>
+ <h3>Saved in this browser</h3><div id="saved"></div>
+ <div class="row portable"><button id="downloadSet">Download set ↓</button><button id="importSet">Open file ↑</button><input type="file" id="setFile" accept=".json,application/json" hidden></div>
+ <p>Sets use the Explorer data available when reopened. Export CSV separately to preserve the numerical values.</p>
+</dialog>
+<dialog id="atlasDialog" aria-labelledby="atlasName">
+ <div class="row"><h2 id="atlasName">Trench atlas</h2><button id="backPlot">Back to graph ×</button></div>
+ <div class="tools"><span id="selection" role="status">Loading profiles…</span>
+ <select id="quantity" aria-label="Trench series"><option value="speed">Normal convergence</option><option value="sub">Subducting speed</option><option value="over">Overriding speed</option><option value="length">Trench length</option></select>
+ <button id="addMotion" disabled>Add to timeline</button><button id="profilesPlot">Profile scatter ↓</button><button id="profilesMap">Map &amp; filters ↑</button></div>
+ <p>Filter the map below, then add reconstructed motion to your curves. Sediment thickness is a present-day measurement. Use Profile scatter to compare it with 0 Ma motion.</p>
+ <iframe id="atlasFrame" title="Trench profiles and plate motion"></iframe>
+</dialog>
+<main>
+<aside id="library">
+<div class="search"><h2>Data browser <small id="total"></small></h2>
+<input type="search" placeholder="Find a series or author" aria-label="Search series" id="search">
+<div class="row"><span id="count"></span><button id="clear">Clear all</button></div></div>
+<p id="noSeries" hidden role="status">No matching curves. <button type="button" id="resetSeriesSearch">Clear search</button></p>
+<div id="list"></div>
+</aside>
+<section id="desk">
+<div class="tools">
+<label>Older <input id="old" type="number" min="0" max="1000" step="1" value="1000"></label>
+<label>Younger <input id="young" type="number" min="0" max="1000" step="1" value="0"> Ma</label>
+<button id="apply">Apply</button><button id="all">1 Ga</button><button id="phan">540 Ma</button>
+<label>Bins <select id="step"><option value="10">10 Myr</option><option value="20">20 Myr</option><option value="50">50 Myr</option></select></label>
+<label>Scale <select id="scale"><option value="z">Z-score · compare trends</option><option value="norm">0–1 · rescale each curve</option><option value="raw">Original units</option></select></label>
+<button id="focus" aria-pressed="false">Expand chart</button>
+</div>
+<div id="notice" role="status"></div>
+<div id="legend"></div>
+<div id="frame"><canvas id="plot" tabindex="0" aria-label="Overlay chart. Drag to zoom or use arrow keys to inspect adjacent bins."></canvas><div id="tip" hidden></div></div>
+<div class="row foot"><span id="axis"></span><span>Drag to zoom · Double-click to reset · ← → inspect</span></div>
+<nav id="tabs" aria-label="Analysis"><button aria-pressed="true" data-tab="stats">Correlations</button><button data-tab="summary">Summary</button><button data-tab="sources">Sources &amp; methods</button></nav>
+<div id="stats">
+<div class="tools"><select id="corr" aria-label="Correlation method"><option>Pearson r</option><option>Spearman ρ</option></select>
+<select id="transform" aria-label="Compare"><option>Levels</option><option>First differences</option></select>
+<label>Lag <input id="lag" value="0" min="-500" max="500" type="number"> Myr</label>
+<span id="lagNote"></span></div>
+<div id="matrix"></div>
+<p>Each cell uses shared bins only. Select a cell to inspect the paired values. Autocorrelation, sampling bias and multiple comparisons can produce strong associations. These coefficients are exploratory.</p>
+<div id="pair"></div>
+</div>
+<div id="summary" hidden></div><div id="sources" hidden></div>
+</section>
+</main>
+<script type="module" src="sphere/series.js"></script>
+</body></html>

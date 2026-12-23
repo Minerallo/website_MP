@@ -1,0 +1,260 @@
+#history .workbar,#surveyBar,#profileControls,#surveyKey>div,#surveyKey span{display:flex;align-items:center;gap:.62rem;flex-wrap:wrap}
+#history .workbar{grid-column:1/-1;gap:1.35rem;border-bottom:1px solid #294558;margin-bottom:.95rem}
+#history .workbar>a{font-size:.95rem;font-weight:550;padding:.5rem 0 .65rem;color:#b9d1df;display:inline-flex;align-items:center;gap:.44rem;border-bottom:2px solid transparent}
+#history .workbar>a svg{width:1.15rem;height:1.15rem}
+#history .workbar>a:hover{color:white}
+#history:not(.survey) #historyTab,#history.survey #surveyTab{border-color:#87dac8;color:#c1faec}
+#history .mapGuide{margin:0 0 0 auto;font-size:.88rem}
+#history .mapGuide[open]{flex-basis:100%;margin:0 0 1rem}
+#history .mapGuide summary{font-size:.88rem}
+#history.survey{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);column-gap:clamp(14px,1.8vw,32px);align-items:start}
+#history.survey :is(.mapGuide,#timePanel,#trenchKey,.sliceAction,.mapcaption,#expandAtlas,#mapCentre){display:none}
+#surveyBar{grid-column:1/-1;margin-bottom:.92rem;gap:.5rem .85rem}
+#surveyBar label{display:flex;align-items:center;gap:.65rem;min-width:0;font-size:.86rem;color:#abcfdf}
+#surveyBar select,#profileControls select,#surveyBar button,#profileControls button{background:#112e40;border:1px solid #375366;color:#dfedf4;border-radius:.36rem;padding:.39rem .65rem;font:500 .86rem/1.32 var(--type);min-height:35px;min-width:0}
+#surveyBar select{max-width:205px}
+#surveyBar button:hover,#surveyBar button[aria-pressed=true],#profileControls button:hover{background:#275165}
+#surveyBar #surveyCount{font-size:.88rem;color:#9de8d4;font-variant-numeric:tabular-nums}
+#history.survey #exploreHost{position:sticky;top:.8rem;min-width:0}
+#history.survey .experience{--stage-height:min(40dvh,410px)}
+#history.survey .views{margin:.6rem 0}
+#history.survey .experience[data-view=both] .views{display:flex;flex-direction:column;gap:.5rem}
+#history.survey .experience[data-view=both] .orb-box{width:min(100%,26dvh)}
+#history.survey .viewmodes button,#history.survey #layerToggle{font-size:.85rem;padding:.45rem .72rem;height:35px}
+#history.survey .viewactions button{width:35px;height:35px}
+#history.survey #layerToggle{width:auto}
+#history.survey .viewtools{flex-wrap:wrap}
+#history.survey .viewactions{gap:.32rem}
+#history.survey #arcTip{font-size:.78rem;pointer-events:none;max-width:100%;white-space:normal}
+#history.survey #surveyDock{min-width:0;background:#0b202e;border-radius:10px;border:1px solid #2d495b;overflow:hidden}
+#trenchAtlas{width:100%;height:max(540px,calc(100dvh - 218px));display:block;border:0;color-scheme:dark}
+#history.survey.plotOnly #exploreHost{display:none}
+#history.survey.plotOnly #surveyDock{grid-column:1/-1}
+#history.survey.plotOnly #trenchAtlas{height:max(600px,85dvh)}
+#profileReadout{font-size:.85rem;color:#b5cad7;line-height:1.4}
+#surveyKey{display:grid;gap:.26rem;margin-bottom:.62rem}
+#surveyKey>div{gap:.28rem .72rem;font-size:.79rem}
+#surveyKey b{color:#d6e5ed;font-weight:560}
+#surveyKey span{gap:.29rem}
+#surveyKey i{width:9px;height:9px;border-radius:50%}
+#profileControls{border-top:1px solid #314857;padding-top:.7rem;margin:.55rem 0 .4rem;gap:.4rem}
+#profileControls select{flex:1 1 150px}
+#profileControls select[aria-label="Nearest profile"]{color:#b4d1de}
+#surveyInfo{font-variant-numeric:tabular-nums}
+#surveyHint{color:#98b5c6;margin-top:.35rem;font-size:.79rem}
+#history [hidden]{display:none!important}
+@media(min-width:1001px){
+ .expGrid:has(#history.survey:not([hidden])){width:min(95%,1650px);gap:clamp(18px,2vw,36px);grid-template-columns:192px minmax(0,1fr);margin-top:1.2rem}
+}
+@media(max-width:1200px){
+ #history.survey .viewmodes button svg,#history.survey #layerToggle span{display:none}
+ #history.survey .viewmodes button{padding-inline:.58rem}
+}
+@media(max-width:840px){
+ #history.survey{display:block}
+ #history.survey #exploreHost{position:static;margin-bottom:.9rem}
+ #history.survey .experience{--stage-height:min(70vw,34dvh)}
+ #history .workbar{column-gap:1rem;row-gap:.26rem}
+ #history .workbar>a{font-size:.85rem}
+ #history .workbar svg,#history .workbar>a svg{display:none}
+ #history .mapGuide{width:100%;margin:0 0 .48rem}
+ #surveyBar{gap:.42rem}
+ #surveyBar label{flex:1 1 auto}
+ #surveyBar label select{flex:1}
+ #surveyBar button,#profileControls button,#profileControls select{font-size:.8rem;padding:.3rem .4rem}
+ #trenchAtlas{height:78dvh}
+}
+
+#history.survey #surveyBar{gap:.45rem .7rem}
+#surveyBar #copySurvey{margin-left:auto}
+#history.survey #arcTip{z-index:3;width:max-content;max-width:100%}
+#surveyBar button:disabled,#profileControls button:disabled{opacity:.6;cursor:default}
+#history.survey.plotOnly #surveyDraw{display:none}
+#history.survey #surveyDock{scroll-margin-top:1rem}
+@media(min-width:1001px) and (max-width:1199px){.expGrid:has(#history.survey:not([hidden])){grid-template-columns:170px minmax(0,1fr)}}
+.expGrid:has(#history:not([hidden])) #panes .workspaceShortcut{display:none}
+@media(max-width:840px){#surveyBar #copySurvey{margin-left:0}}
+@media(max-width:390px){#history .workbar{column-gap:.65rem}#history .workbar>a{font-size:.79rem}}
+body:has(#history:not([hidden])) #reopenComparison{display:none}
+body:has(#reopenComparison:not([hidden])) #surveySeries::after{content:"↗";color:#96e0cf}
+
+#jumpPlot,#jumpMap{display:none}
+@media(max-width:840px){
+ #jumpPlot,#jumpMap{display:block}
+ #surveyBar #jumpPlot{background:#1c514d;color:#cbfff1;border-color:#47776e}
+ #jumpMap{padding:.75rem 1rem;width:100%;font-size:.86rem;background:#143444;color:#c3e8eb}
+ #history.survey #surveyBar{scroll-margin-top:8px}
+}
+@media(min-width:841px){
+ #atlasLive.withSeries{display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);align-items:start;gap:0 clamp(14px,1.6vw,28px)}
+ #atlasLive.withSeries #history{display:contents}
+ .withSeries #surveyDock,.withSeries #expandAtlas,.withSeries #layerToggle span,.withSeries .viewmodes svg{display:none}
+ .withSeries #exploreHost{grid-column:1;min-width:0}
+ .withSeries #comparison{grid-column:2;position:sticky;inset-inline:auto!important;top:.75rem!important;bottom:auto!important;resize:none;width:100%!important;min-width:0;height:clamp(570px,calc(100dvh - 178px),940px)!important;box-shadow:none;border-color:#315164}
+ .withSeries #comparisonBar{cursor:default;font-size:.88rem}
+ .withSeries #comparisonDock{color:#bcf3e2}
+ .withSeries #history .experience{--stage-height:min(35dvh,340px)}
+ .withSeries #history .viewtools,.withSeries .sliceAction,.withSeries .clockhead,.withSeries #jump{flex-wrap:wrap}
+ .withSeries #history .viewmodes button{font-size:.84rem;padding-inline:.58rem}
+ .withSeries #history #layerToggle{width:37px;padding:.44rem}
+ .withSeries #history .viewactions button{width:37px;height:37px}
+ .withSeries #history .viewactions{gap:.36rem}
+ .withSeries #history .experience.cutting{grid-template-columns:minmax(0,1fr);grid-template-areas:"stage" "clock" "cut" "key";gap:.8rem}
+ .withSeries #history .views{margin:.72rem 0}
+ .withSeries #history .experience[data-view=both] .views{display:flex;flex-direction:column;gap:.5rem}
+ .withSeries #history .experience[data-view=both] .orb-box{width:min(100%,27dvh)}
+ .withSeries #timePanel{margin:.8rem 0 0}
+ .withSeries #history #age{font-size:1.46rem}
+ .withSeries #history #timePanel .zoomtabs button,.withSeries #history #jump button{font-size:.83rem;padding:.36rem .56rem}
+ .withSeries #history #jump{display:grid;grid-template-columns:repeat(3,1fr)}
+ .withSeries .sliceAction button{font-size:.83rem;padding:.35rem .52rem}
+ .withSeries .sliceAction svg,.withSeries .mapcaption .eq,.withSeries .mapcaption #terrain{display:none}
+ .withSeries #history #timePanel .time-title{display:block}
+ .withSeries #history .time-title #ageName{display:block;font-size:.86rem}
+ .withSeries .mapGuide{display:none}
+ .withSeries #history #surveySeries{color:#baf7de;border-color:#85ddc6}
+ .withSeries #surveyHint{display:none}
+}
+
+/* Search and saved views belong to the same map and chart workspace. */
+#history .workspaceActions{margin-left:auto;display:flex;align-items:center;gap:1.15rem}
+#history .workspaceActions button{display:flex;align-items:center;gap:.38rem;color:#b7e6ea;padding:.48rem 0;font:550 .9rem/1.4 var(--type)}
+#history .workspaceActions button:hover{color:#fff}
+.workspaceActions svg{height:1.08rem;width:1.08rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#history .workspaceActions+.mapGuide:not([open]){margin-left:0}
+.earthTools{font:400 .94rem/1.42 var(--type);margin:auto;background:#0b202e;color:#ecf6fa;border:1px solid #385867;border-radius:14px;box-shadow:0 22px 96px #0009;padding:0;width:min(760px,96vw);max-width:96vw;max-height:94dvh;overscroll-behavior:contain;--pad:clamp(14px,3vw,26px)}
+.earthTools::backdrop{background:#020c15aa;backdrop-filter:blur(4px)}
+.earthTools[open]{display:flex;flex-direction:column}
+body:has(.earthTools[open]){overflow:hidden}
+.earthTools header,.earthTools footer{position:static;background:none;box-shadow:none;padding:0;border:0;width:auto}
+.earthTools :is(header,.dataActions,.dataTabs,.selectionLine,#storeView,.savedRow){display:flex;align-items:center;gap:.75rem}
+.earthTools header{justify-content:space-between;padding:.9rem var(--pad) .65rem}
+.earthTools h2{font:600 1.35rem/1.25 var(--type);color:#f4fbff;letter-spacing:-.02em;margin:0}
+.earthTools button{font:550 .86rem/1.35 var(--type);color:#d9ebf5;padding:.46rem .74rem;border-radius:6px;border:1px solid #38586b;flex:none}
+.earthTools button:hover:not(:disabled){background:#24495b;border-color:#6f99af}
+.earthTools [data-close]{border:0;font-size:1.45rem;line-height:1;padding:.3rem .55rem;margin-right:-.45rem}
+.earthTools button.primary{color:#062e2b;background:#a7ecda;border-color:transparent}
+.earthTools button.primary:hover:not(:disabled){background:#cdfff1}
+.earthTools button:disabled{opacity:.5;cursor:default}
+.earthTools :is(input[type=search],input[type=text],input:not([type])){width:100%;min-width:0;font:inherit;padding:.63rem .78rem;color:#f1f8ff;background:#061723;border:1px solid #456175;border-radius:6px}
+.earthTools input::placeholder{color:#9bb3c5}
+.earthTools :focus-visible{outline:2px solid #8acedc;outline-offset:2px}
+#dataFinder{height:min(800px,92dvh)}
+.dataSearch{padding:0 var(--pad);border-bottom:1px solid #2e4b5c}
+.earthTools .dataTabs{gap:1.2rem;flex-wrap:wrap}
+.earthTools .dataTabs button{border:0;border-radius:0;border-bottom:2px solid transparent;color:#afc7d7;padding:.74rem 0 .62rem}
+.earthTools .dataTabs button[aria-pressed=true]{color:#acf2e0;border-bottom-color:#90deca}
+#matchCount{margin-left:auto;font-size:.82rem;color:#9eb9cb}
+#dataResults,#savedItems{min-height:0;overflow:auto;overscroll-behavior:contain;flex:1 1 auto;padding:0 var(--pad) 1rem;scrollbar-color:#456477 transparent}
+.earthTools h3{font:600 .8rem/1.4 var(--type);letter-spacing:.055em;text-transform:uppercase;color:#9ec0d3;margin:1rem 0 .4rem}
+#starterPlots div,#plotSelection{display:flex;flex-wrap:wrap;gap:.38rem}
+#starterPlots button{background:#102f40;font-size:.82rem}
+#starterPlots button:hover{background:#214657}
+#matchingData .dataRow{display:flex;align-items:center;gap:.55rem;padding:0 .5rem;border-radius:5px}
+#matchingData .dataRow:hover{background:#123246}
+#matchingData .dataRow:has(:checked){background:#123d43}
+#matchingData label{display:flex;align-items:center;gap:.65rem;flex:1;cursor:pointer;padding:.54rem 0;min-width:0}
+#matchingData input{width:1rem;height:1rem;accent-color:#9be6d1;flex:none;margin:0}
+#matchingData small{font-size:.8rem;color:#a5c2d1;margin-left:.45rem;white-space:nowrap}
+#matchingData a{color:#a9cddb;max-width:41%;text-align:right;font-size:.79rem;text-decoration:none}
+#matchingData a:hover{color:white;text-decoration:underline}
+#matchingData p,#savedItems>p{color:#b3ccd8;margin:1rem 0}
+#dataFinder footer{border-top:1px solid #315160;padding:.8rem var(--pad);background:#0e2736}
+.earthTools .selectionLine{align-items:start;justify-content:space-between}
+#plotSelection{max-height:14dvh;overflow:auto}
+#plotSelection button{padding:.29rem .52rem;font-size:.82rem;text-align:left;white-space:normal;max-width:100%;color:#cdf5e8;background:#174346;border:0}
+#clearFields{border:none;padding:.3rem .15rem}
+#dataFinder .selectionLine:has(button:not([hidden])){margin-bottom:.64rem}
+.earthTools p{font:inherit;color:#bcd1dd;text-align:left;margin:0}
+.earthTools #plotAdvice{margin-right:auto;font-size:.84rem}
+.earthTools .toolError{color:#ffc89f;margin-top:.5rem}
+.earthTools .toolError:empty,#viewStatus:empty{display:none}
+#viewLibrary{width:min(580px,96vw)}
+#viewLibrary :is(.viewIntro,#storeView,.toolError,#viewStatus){margin:0 var(--pad) .95rem}
+#storeView button{min-height:42px}
+.earthTools .savedRow{padding:.9rem 0;border-top:1px solid #294a5b}
+.savedRow div{flex:1;min-width:0;overflow-wrap:anywhere}
+.savedRow small{display:block;color:#b1cbd8;margin-top:.3rem}
+.savedRow button:last-child{border:0;color:#f6bca5}
+#viewStatus{color:#a7ecda}
+@media(max-width:760px){
+ #history .workspaceActions{margin-left:0;gap:1rem}
+ #history .workspaceActions button{font-size:.84rem}
+ .earthTools .dataTabs{column-gap:1rem;row-gap:.1rem}
+ .earthTools .dataActions,.earthTools .savedRow{gap:.45rem;flex-wrap:wrap}
+ #dataFinder .dataActions p{flex-basis:100%}
+ #matchingData .dataRow{display:block;padding:.34rem .2rem}
+ #matchingData label{padding:.18rem 0}
+ #matchingData a{display:block;text-align:left;max-width:none;margin-left:1.65rem}
+ #dataFinder{height:96dvh}
+ .earthTools header{padding-top:.6rem}
+ .earthTools input{font-size:16px!important}
+ .savedRow div{flex-basis:100%}
+}
+@media(max-width:435px){.earthTools .dataTabs{column-gap:.8rem}#matchCount{font-size:.73rem}#dataFinder .dataTabs button{font-size:.8rem}}
+@media(max-height:490px){.earthTools[open]{display:block}#dataFinder footer{position:sticky;bottom:0}#plotAdvice{display:none}}
+
+.profilePreview{position:absolute;z-index:4;transform:translate(-50%,-50%);width:22px;height:22px;border:2px solid #ffeb9b;border-radius:100%;pointer-events:none;box-shadow:0 0 0 2px #102533,0 0 12px #ffce7db3;background:#ffce7d40}
+#comparisonBar :is(#chartFind,#chartSave){display:inline-flex;padding:.34rem .48rem}
+#comparisonBar:has(#comparisonDock[aria-pressed=true]) :is(#chartFind,#chartSave){display:none}
+#comparisonBar strong{line-height:1.12}
+#dataFinder .dataRow:has(:disabled) label{opacity:.56;cursor:default}
+#dataFinder[aria-busy=true] footer::after,#viewLibrary[aria-busy=true]::after{content:"Preparing view…";display:block;color:#a7ecda;padding:.35rem 1rem}
+@media (max-width:490px){
+ #comparisonBar{padding:.42rem;gap:.32rem}
+ #comparisonBar strong{font-size:.84rem}
+ #comparisonBar button{padding:.3rem .45rem}
+}
+
+#matchingData .recordLink{text-align:left;flex:1 1 auto;color:#c4eee8;padding:.55rem 0;border:none;font-size:.94rem}
+#dataFinder .dataTabs{row-gap:0}
+@media(max-width:520px){
+ #dataFinder .dataTabs{column-gap:.8rem}
+ #dataFinder .dataTabs button{font-size:.78rem;padding-block:.56rem}
+ #matchCount{margin:0 0 0 auto}
+ #matchingData .dataRow:has(.recordLink) a{margin:0}
+}
+
+/* Keep the profile encodings beside the map in both projections. */
+#surveyFields:not([hidden]){
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem .7rem;
+ padding:.65rem .75rem;margin-bottom:.7rem;border-block:1px solid #2f495b;background:#0d2332;
+}
+#surveyFields label{display:grid;min-width:0;gap:.26rem;color:#b6ccda;font:500 .8rem/1.35 var(--type)}
+#surveyFields :is(select,button){
+ min-width:0;width:100%;max-width:100%;border-radius:.33rem;border:1px solid #3c5b6e;
+ background-color:#102d40;color:#e5f2fa;font:500 .83rem/1.35 var(--type);
+ padding:.37rem .5rem;cursor:pointer;text-overflow:ellipsis;
+}
+#surveyFields select{padding-right:1.55rem}
+#surveyFields .surveyOptions{grid-column:1/-1;display:flex;gap:.72rem;align-items:center}
+#surveyFields .surveyModel{flex:1}
+#surveyFields .surveyEvents{display:flex;align-items:center;gap:.32rem;cursor:pointer}
+#surveyFields input{accent-color:#83dccc;width:1rem;height:1rem;margin:0}
+#surveyFields button{width:auto;color:#aeede1;border-color:#41766f;background-color:#173e41}
+#surveyFields :is(select,button):hover{background-color:#245063}
+#surveyFields :focus-visible{outline:2px solid #90e1d1;outline-offset:2px}
+@media(max-width:520px){
+ #surveyFields:not([hidden]){padding:.5rem 0;gap:.4rem}
+ #surveyFields .surveyOptions{gap:.5rem;display:grid;grid-template-columns:minmax(0,1fr) auto}
+ #surveyFields .surveyModel{grid-column:1/-1}
+ #surveyFields .surveyEvents{padding-left:.4rem}
+}
+
+#surveyBar #surveyExample{color:#c9e6fa;border-color:#48708a;width:clamp(13rem,19vw,17rem);max-width:100%;text-overflow:ellipsis}
+#surveyExample optgroup{font-style:normal}
+@media(min-width:1001px){
+ #observatory:not(.discovering,.directoryOpen) .rail{max-height:calc(100dvh - 2.45rem);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3d5c70 transparent;padding:2px .5rem .5rem .8rem;margin-left:-.8rem}
+}
+@media(max-width:1000px){
+ #panes.menuOpen{max-height:60dvh;overflow:auto;overscroll-behavior:contain}
+}
+
+/* The workspace already has a history tab beside the profiles tab. */
+.expGrid:has(#history:not([hidden])) #panes [data-viewlink="history"]{display:none}
+
+@media(max-width:580px){
+ #surveyBar #surveyExample{width:100%}
+ #surveyBar label{width:100%}
+ #surveyBar label select{max-width:none}
+}
